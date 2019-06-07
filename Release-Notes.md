@@ -21,7 +21,7 @@
   * Add strict cross-site header
   * Implement session timeout to 24 hours
 
-March 25 - 29, 2019
+### March 25 - 29, 2019
 
 * Service Manager can create a Service in Touchpoints
 
