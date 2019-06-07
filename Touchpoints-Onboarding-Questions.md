@@ -33,7 +33,7 @@ See the following for more information on
 [Permissions](https://github.com/GSA/touchpoints/blob/master/docs/PERMISSIONS.md)
   
 ### Existing Services?
-Have you identified a Servie to add a Touchpoint to? Or, are you already surveying customers?
+Have you identified a Service to add a Touchpoint to? Or, are you already surveying customers?
 
 * What is the name and/or description of the Service?
 * Is there a website URL associated w/ that Service? 
