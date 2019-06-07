@@ -1,11 +1,11 @@
-The purpose of this page is to share thinking about the future of Touchpoints.
+The purpose of this page is to share thinking about the future of Touchpoints. ⚠️ The items listed here are not necessarily committed to.
 
-⚠️ The items listed here are not necessarily work.
+The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1IYXF/feedback-product).
 
-The backlog for Touchpoints lives in Trello.
+### Upcoming work may include
 
-Upcoming
-* Email via Amazon SES
 * Pen-testing findings around Auth
 * Login.gov 
+* Email via Amazon SES
 * Internationalization (Mandarin, for CBP) also including Spanish in scope.
+
