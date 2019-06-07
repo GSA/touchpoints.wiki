@@ -1,6 +1,3 @@
-# Release Notes
-
-
 Friday, June 7, 2019
 
 * Service Manager can specify customizable Character Limit for a Touchpoint's Form
