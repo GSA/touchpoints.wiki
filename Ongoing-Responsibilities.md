@@ -8,7 +8,7 @@
 
 # Monthly
 
-*
+* Review all system warnings and notifications, including, but not limited to: Cloud.gov, New Relic, AWS Cloudtrail.
 
 # Weekly
 
