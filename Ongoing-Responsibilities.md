@@ -6,7 +6,7 @@
 
 # Quarterly
 
-* 
+*  Operating system and web application vulnerability assessment results are provided to the ISSO monthly, and are tracked by the TP ISSO in the TP POA&M, which is  submitted at least quarterly to the GSA OCISO. [RA-5 Part e](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit?ts=5cdcbdf4#)
 
 # Monthly
 
