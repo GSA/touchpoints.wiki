@@ -17,6 +17,7 @@
 
 * [ ] Update Data Portfolio program statistics reports
 * [ ] Review New Relic reports
+* [ ] Review Synk reports
 * [ ] Run Customer Count Reports - gives the Touchpoints team an indication of Customer Support related work
 * [ ] Run Customer Activity Reports - gives the Touchpoints team an indication of system usage and activity
 * [ ] Run Customer Reporting Reports - gives CX Cap team an indication of specific program progress (eg: A11 Onboarding)
