@@ -2,6 +2,7 @@
 
 * Ensure users for each Organization are valid - Touchpoints team sends a list of existing, active users in the system for an Organization to the Organization Manager. The Organization Manager is responsible for notifying the Touchpoints of invalid accounts.
 * Coordinate Pen-testing with GSA IT
+* Review and updates the information security architecture [at least annually] to reflect updates in the enterprise architecture. [Touchpoints LATO PL-8 Part b](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit?ts=5cdcbdf4#heading=h.4h042r0) (login required 🔐)
 
 # Quarterly
 
@@ -10,7 +11,16 @@
 # Monthly
 
 * Review all system warnings and notifications, including, but not limited to: Cloud.gov, New Relic, AWS Cloudtrail.
+* [ ] Review Google Analytics web traffic and usage
 
 # Weekly
 
-* Update Data Portfolio program statistics reports
+* [ ] Update Data Portfolio program statistics reports
+* [ ] Review New Relic reports
+* [ ] Run Customer Count Reports - gives the Touchpoints team an indication of Customer Support related work
+* [ ] Run Customer Activity Reports - gives the Touchpoints team an indication of system usage and activity
+* [ ] Run Customer Reporting Reports - gives CX Cap team an indication of specific program progress (eg: A11 Onboarding)
+
+# Daily
+
+* 
