@@ -1,4 +1,4 @@
-This assumes a [well-defined User Story]().
+This assumes a well-defined User Story [(reference)](https://18f.gsa.gov/2015/04/24/agile-developments-secret-weapon-transparency/).
 Stories are tracked in Trello.
 
 * feature implemented
