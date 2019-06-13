@@ -7,6 +7,7 @@ Stories are tracked in Trello.
 * push the code to `develop` when ready to deploy for Acceptance on Staging
 * push the code to `master` when ready to deploy to Demo
 * push the code to `production` when ready to deploy to Production
+* system changes are reflected in [system documentation & Diagrams](https://github.com/GSA/touchpoints/tree/master/docs)
 * feature noted in RELEASE NOTES
 * migration steps documented in the main description of the Pull Request
 * Story card moved to `Done` in Trello
