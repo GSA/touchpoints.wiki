@@ -1,6 +1,6 @@
 # Annually
 
-* Ensure users for each Organization are valid - Touchpoints team sends a list of existing, active users in the system for an Organization to the Organization Manager. The Organization Manager is responsible for notifying the Touchpoints of invalid accounts.
+* Ensure users for each Organization are valid - Touchpoints team sends a list of existing, active users in the system for an Organization to the Organization Manager. The Organization Manager is responsible for notifying the Touchpoints of invalid accounts. Sometimes, separation lists are available, and a separation list communicates staff that are no longer valid.
 * Coordinate Pen-testing with GSA IT
 * Review and updates the information security architecture [at least annually] to reflect updates in the enterprise architecture. [Touchpoints LATO PL-8 Part b](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit?ts=5cdcbdf4#heading=h.4h042r0) (login required 🔐)
 
