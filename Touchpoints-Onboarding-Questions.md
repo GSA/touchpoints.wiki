@@ -4,7 +4,7 @@ are prepared and ready to onboard as Touchpoints users.
 ---
 
 ### Stakeholders
-Who’s involved for the rollout of Touchpoints for A-11 Surveying?
+Who’s involved for the rollout of Touchpoints surveying?
 
 * Stakeholders - Who should attend the Onboarding calls? (required)
 * Who needs an account? Service Managers? Service Viewers? Webmaster or Technical Support?
