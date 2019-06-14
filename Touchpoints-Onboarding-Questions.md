@@ -39,9 +39,9 @@ Have you identified a Service to add a Touchpoint to? Or, are you already survey
 * Is there a website URL associated w/ that Service? 
   * What other URLs are relevant?
 
-### Touchpoint details
+### Delivery Channels
 
-Are you delivering your A11-Survey via the web, email, or both?
+Are you delivering your Survey via the web, email, or both?
 
 * Which Service Channels do you plan on using Touchpoints Surveys for?  
 * What is the traffic volume of each service channel?
@@ -51,7 +51,7 @@ eg: calls/day, ticket-counter transactions/week
 Does the Agency have a bulk email tool? (check with Marketing/Admin/Communications office if unsure)
   * If no, then no action is necessary.
 
-### A-11 Readiness
+### A-11 Readiness (if applicable)
 
 1. Have you customized the seven (7) A-11 questions and do you have additional questions?
 1. Want to complete the A-11 questions asap in Touchpoints? Complete this document to the best of your ability and contact us at feedback-analytics@gsa.gov and we'll  help get you going.
