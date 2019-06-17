@@ -1,3 +1,7 @@
+### Friday, June 14, 2019
+
+* No features shipped this week.
+
 ### Friday, June 7, 2019
 
 * Service Manager can specify customizable Character Limit for a Touchpoint's Form
