@@ -1,6 +1,6 @@
 ### Friday, June 14, 2019
 
-* No features shipped this week.
+* Service Manager can copy/paste Touchpoints .js script from the Touchpoints page
 
 ### Friday, June 7, 2019
 
