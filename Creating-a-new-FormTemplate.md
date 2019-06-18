@@ -19,6 +19,6 @@ Example Form Templates include:
 
 
 * [shared Form layout](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_custom_layout.html.erb) - a common view layout that all Forms are displayed within
-* Form display page (example)[https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_a11.html.erb]
-* Form edit page (example)[https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/edit/_a11.html.erb]
-* conditional validations on a Submission (example)[https://github.com/GSA/touchpoints/blob/master/app/models/submission.rb#L4]
+* Form display page [example](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_a11.html.erb)
+* Form edit page [example](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/edit/_a11.html.erb)
+* conditional validations on a Submission [example](https://github.com/GSA/touchpoints/blob/master/app/models/submission.rb#L4)
