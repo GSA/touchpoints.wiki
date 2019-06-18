@@ -4,6 +4,7 @@
 * Service Manager can indicate a Service is a `HISP` service
 * Submission Viewers can now flag an invalid Submission
   * CSV export now excludes flagged Submissions
+* Update how Privacy Text appears under a Touchpoint Form. Privacy Text also now supports `html` for users who include links.
 
 ### Friday, June 14, 2019
 
