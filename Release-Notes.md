@@ -1,3 +1,10 @@
+### Friday, June 21, 2019
+
+* Service Manager can select new delivery methods for a Touchpoint. The defaults were a `tab + modal` and `TP hosted form`. New methods include `custom modal button` and `inline` rendering to a `<div id="your-touchpoint-goes-here"></div>` with an id
+* Service Manager can indicate a Service is a `HISP` service
+* Submission Viewers can now flag an invalid Submission
+  * CSV export now excludes flagged Submissions
+
 ### Friday, June 14, 2019
 
 * Service Manager can copy/paste Touchpoints .js script from the Touchpoints page
