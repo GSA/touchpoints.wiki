@@ -17,7 +17,6 @@ Example Form Templates include:
 
 ### Anatomy of a FormTemplate
 
-https://github.com/GSA/touchpoints/tree/master/app/views/components/forms
 
 * [shared Form layout](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_custom_layout.html.erb) - a common view layout that all Forms are displayed within
 * Form display page (example)[https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_a11.html.erb]
