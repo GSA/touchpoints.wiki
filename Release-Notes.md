@@ -1,10 +1,15 @@
+### Friday, June 28, 2019
+
 ### Friday, June 21, 2019
 
-* Service Manager can select new delivery methods for a Touchpoint. The defaults were a `tab + modal` and `TP hosted form`. New methods include `custom modal button` and `inline` rendering to a `<div id="your-touchpoint-goes-here"></div>` with an id
+* Service Manager can select new [delivery methods](https://github.com/GSA/touchpoints/wiki/Ways-to-host-a-Touchpoint) for a Touchpoint. The defaults were a `tab + modal` and `TP hosted form`. New methods include `custom modal button` and `inline` rendering to a `<div id="your-touchpoint-goes-here"></div>` with an id
 * Service Manager can indicate a Service is a `HISP` service
 * Submission Viewers can now flag an invalid Submission
   * CSV export now excludes flagged Submissions
 * Update how Privacy Text appears under a Touchpoint Form. Privacy Text also now supports `html` for users who include links.
+* If a Touchpoint has an `OMB Approval Number` or an `Expiration Date` require both.
+* Service Manager can flag a Service as a HISP
+* Show email on PRA Contacts page
 
 ### Friday, June 14, 2019
 
