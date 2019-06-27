@@ -1,5 +1,7 @@
 ### Friday, June 28, 2019
 
+* no features shipped this week
+
 ### Friday, June 21, 2019
 
 * Service Manager can select new [delivery methods](https://github.com/GSA/touchpoints/wiki/Ways-to-host-a-Touchpoint) for a Touchpoint. The defaults were a `tab + modal` and `TP hosted form`. New methods include `custom modal button` and `inline` rendering to a `<div id="your-touchpoint-goes-here"></div>` with an id
