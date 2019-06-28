@@ -1,6 +1,22 @@
-Touchpoints can now be hosted in 4 different ways:
+Touchpoints can now be hosted in 4 different ways.
+
+Delivery methods include:
 
 * Touchpoints hosted - available from https://touchpoints.app.cloud.gov
 * Inline - with a script tag, render a Touchpoint inline into an element on an existing webpage
 * Modal - with a script tag, render a Tab button in the lower corner of an existing webpage that pops a modal with the Touchpoint
 * Custom Button modal - with a script tag, open a Touchpoint modal window via an existing button on a webpage
+
+## Deploy a Touchpoint inline in your website
+
+In Touchpoints:
+
+1. Create a Touchpoint, selecting `Inline` for the Delivery Method, and for Element Selector, enter the html id of an element on your webpage, eg: `touchpoint-goes-here` (see below).
+1. Copy the `<script>` on the Touchpoints page
+
+On your website:
+
+1. Create an html element with an id, eg: `<div id="touchpoint-goes-here"></div>`
+1. Add the `<script>` above to your website
+
+The script will load on your website, fetch the specific Touchpoint Forms's javascript from the Touchpoints server and render the Touchpoint into the html element on your page with an id that matches the Touchpoint's "Element Selector"
