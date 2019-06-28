@@ -20,3 +20,21 @@ On your website:
 1. Add the `<script>` above to your website
 
 The script will load on your website, fetch the specific Touchpoint Forms's javascript from the Touchpoints server and render the Touchpoint into the html element on your page with an id that matches the Touchpoint's "Element Selector"
+
+## Deploy a Touchpoint via Tab and Modal in your website
+
+In Touchpoints:
+
+1. Create a Touchpoint, selecting `Modal` for the Delivery Method
+1. Copy the `<script>` on the Touchpoints page
+
+On your website:
+
+1. Add the `<script>` above to your website
+
+The script will load on your website, fetch the specific Touchpoint Forms's javascript from the Touchpoints server and 1) render a tab in the bottom right corner of your webpage and 2) fetch the specific Touchpoint Forms's javascript from the Touchpoints server and render the Touchpoint into the a modal your page.
+
+Clicking the tab makes the modal appear and the user can complete the Touchpoint.
+
+
+
