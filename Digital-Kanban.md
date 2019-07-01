@@ -10,10 +10,13 @@
 
 # The Flow
 
-* things move left to right
-* anybody can add a card
-* people add themselves to card. don't assign somebody to a card unless on their behalf. people must take ownership for their work.
-* always to try to move a card forward
+* New cards are added to the Inbox. Anybody can add a card.
+* Cards move left toward `Done`.
+* People add themselves to card. Don't assign somebody to a card unless on their behalf. Team members take ownership for their work.
+* Inbox is groomed by the team at least weekly.
 * is a card clearly written?
-  * does it have acceptance criteria/a clear definition of done?
-  * does it have a checklist representing the work to be done to get from the current state to the desired `done` state?
+  * Does the Card have an Owner?
+  * If the Card has more than 1 member, is a specific member referenced in the Checklist?
+  * Does the Card have acceptance criteria/a clear definition of done?
+  * Does the Card have a checklist representing the work to be done to get from the current state to the desired `done` state? Is that work bite-sized enough? (Objectively complete-able?)
+* Always to try to move a card forward by adding clarity or taking action
