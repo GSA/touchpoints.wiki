@@ -15,3 +15,13 @@ which aid in identifying a suitable Service and what a specific Touchpoint looks
 The questions include identifying staff from your federal government agency
 that will use Touchpoints. Sending the completed Touchpoints Onboarding Questions,
 and the Feedback Analytics team will create Touchpoints accounts for your staff, and notify the requestor.
+
+## Demo Workflow
+
+1. login to Touchpoints
+1. create a Service
+1. create a Touchpoint (and select a FormTemplate)
+1. modify the Touchpoint's Form
+1. test the Touchpoint Form submission
+1. see the Touchpoint Form Submissions
+1. give us feedback
