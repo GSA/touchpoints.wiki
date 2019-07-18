@@ -1,6 +1,15 @@
+### Friday, July 19, 2019
+
+* Login.gov integration is in Staging and pending release to Demo shortly, then Production on 8/1/2019.
+* CSP (Content Security Policy) was implemented
+
+### Friday, July 12, 2019
+
+* Login.gov on Staging, with kinks to work out
+
 ### Friday, July 5, 2019
 
-*
+* Login.gov in progress
 
 ### Friday, June 28, 2019
 
