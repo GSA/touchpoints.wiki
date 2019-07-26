@@ -1,3 +1,12 @@
+### Friday, July 26, 2019
+
+* add My Dashboard page, which users arrive at after login
+* start to implement updated Designs:
+  * added Touchpoints logo to the site
+  * colored nav and link colors
+* expire sessions after 15 minutes
+* address remaining pen-test findings
+
 ### Friday, July 19, 2019
 
 * Login.gov integration is in Staging and pending release to Demo shortly, then Production on 8/1/2019.
