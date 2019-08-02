@@ -15,7 +15,7 @@ Agenda for the Calendar event:
 
 * Walk through [Touchpoints Demo](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment)
 * Answer any questions and gather feedback
-* Identify next action items
+* Identify next actions
 
 ###### Copy
 
