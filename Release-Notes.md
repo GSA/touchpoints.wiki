@@ -1,3 +1,11 @@
+### Friday, August 2, 2019
+
+* Touchpoints now uses Login.gov for user authentication
+  * User sessions timeout after 15 minutes (per ATO)
+* Add logo to header
+* Update A-11 Survey Design to a vertical format (better for accessibility). This replaces the grid/table layout.
+
+
 ### Friday, July 26, 2019
 
 * add My Dashboard page, which users arrive at after login
