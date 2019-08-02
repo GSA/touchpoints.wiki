@@ -2,7 +2,7 @@ The purpose of this page is track common Communications from the Touchpoints tea
 The templates can and should be modified per each Customer as deemed appropriate.
 
 ### Leads
-For response inquiries about Touchpoints from non-HISP agencies, non-government entities, etc before the first wave of A-11 surveys is deployed. If they respond with interest in getting email updates in future, please add them to this [document](https://docs.google.com/spreadsheets/d/1SDoqVcPTSSNQX46HEBzTTilcm_GHDgjhoFVg2xKlEH4/edit#gid=610254717).
+For response to inquiries about Touchpoints from non-HISP agencies, non-government entities, etc before the first wave of A-11 surveys is deployed. If they respond with interest in getting email updates in future, please add them to this [document](https://docs.google.com/spreadsheets/d/1SDoqVcPTSSNQX46HEBzTTilcm_GHDgjhoFVg2xKlEH4/edit#gid=610254717).
 
 ###### Copy
 
