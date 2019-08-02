@@ -12,7 +12,7 @@ Thank you for your inquiry about Touchpoints.
 We're in the pre-launch stage currently, completing review processes for regulatory compliance. 
 If they respond with interest in getting email updates in future, please add them to this [document](https://docs.google.com/spreadsheets/d/1SDoqVcPTSSNQX46HEBzTTilcm_GHDgjhoFVg2xKlEH4/edit#gid=610254717).
 
-The first wave of surveys will be launch with a small group of customers in October. Following a successful rollout, we're planning to begin taking on other customers in stages, as we determine demand and how we'll need to scale to support.
+The first wave of surveys will be launching with a small group of customers in October. Following a successful rollout, we're planning to begin taking on other customers in stages, as we determine demand and how we'll need to scale to support.
 
 Would you like to be added to a list of folks receiving updates on Touchpoints moving forward?
 
