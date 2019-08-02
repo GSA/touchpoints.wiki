@@ -2,7 +2,7 @@ The purpose of this page is track common Communications from the Touchpoints tea
 The templates can and should be modified per each Customer as deemed appropriate.
 
 ### Leads
-For response inquiries about Touchpoints from non-HISP agencies, non-government entities, etc before the first wave of A-11 surveys is deployed.
+For response inquiries about Touchpoints from non-HISP agencies, non-government entities, etc before the first wave of A-11 surveys is deployed. If they respond with interest in getting email updates in future, please add them to this [document](https://docs.google.com/spreadsheets/d/1SDoqVcPTSSNQX46HEBzTTilcm_GHDgjhoFVg2xKlEH4/edit#gid=610254717).
 
 ###### Copy
 
@@ -10,7 +10,6 @@ Hello {{Betsy}},
 
 Thank you for your inquiry about Touchpoints.
 We're in the pre-launch stage currently, completing review processes for regulatory compliance. 
-If they respond with interest in getting email updates in future, please add them to this [document](https://docs.google.com/spreadsheets/d/1SDoqVcPTSSNQX46HEBzTTilcm_GHDgjhoFVg2xKlEH4/edit#gid=610254717).
 
 The first wave of surveys will be launching with a small group of customers in October. Following a successful rollout, we're planning to begin taking on other customers in stages, as we determine demand and how we'll need to scale to support.
 
