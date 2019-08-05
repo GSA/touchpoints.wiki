@@ -4,6 +4,8 @@ to support Customer Experience.
 
 The Touchpoints Demo Environment is available at https://touchpoints-demo.app.cloud.gov.
 
+An account at the [Login.gov "Integration"](https://int.identitysandbox.gov) environment is also required to log into Touchpoints Demo environment.
+
 ⚠️ The data in Demo environment may be refreshed (deleted) at any given time. The environment is only for testing and feedback and is not to be used for Production purposes. ⚠️ 
 
 To get a Demo Account, please send an email to feedback-analytics@usa.gov,
