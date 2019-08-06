@@ -8,6 +8,8 @@
 * 👀 Acceptance - review to ensure work is delivered according to definition
 * ✅ Done - accepted work. work otherwise done. work otherwise decided not to do and is done being considered.
 
+Note: Additional _ad-hoc_ columns may be added and removed as necessary to track specific sets of work (example: many cards for a specific feature). The kanban board is designed to be adjusted to support the dynamic needs of the team.
+
 # The Flow
 
 * New cards are added to the Inbox. Anybody can add a card.
