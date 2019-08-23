@@ -1,3 +1,15 @@
+### Friday, August 23, 2019
+
+* design updates: using "wells" to improve layouts
+* enable Logos in Touchpoint Form headers
+* add custom form for OSHA New VPP
+* fix touchpoint link on /admin/services/:id page to point to /admin/touchpoints/:id (instead of the public page)
+* add Touchpoints Terms of Service link to the footer
+
+### Friday, August 16, 2019
+
+### Friday, August 9, 2019
+
 ### Friday, August 2, 2019
 
 * Touchpoints now uses Login.gov for user authentication
