@@ -1,3 +1,7 @@
+### Friday, August 30, 2019
+
+* sanitize output to prevent XSS issue
+
 ### Friday, August 23, 2019
 
 * design updates: using "wells" to improve layouts
