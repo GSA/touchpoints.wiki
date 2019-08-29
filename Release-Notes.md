@@ -5,6 +5,8 @@
 * support 3 and 4 fragment emails for active Organizations, like `@associates.example.gov` and `@associates.subdomain.example.gov`
 * update jquery
 * sanitize Submission output to improve handling of malicious Submissions
+* bug fixes
+* security updates
 
 ### Friday, August 23, 2019
 
