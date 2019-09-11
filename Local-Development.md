@@ -1,6 +1,7 @@
 # Getting Touchpoints up and running locally
 
 * git clone the Touchpoints repository
+* run `bundle` to install ruby dependencies
 * run `rails s` to start the server
   * pre-requisite: Install Login.gov
     * pre-req: git clone `identity-idp` at https://github.com/18f/identity-idp
