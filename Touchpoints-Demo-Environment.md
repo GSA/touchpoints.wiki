@@ -9,7 +9,7 @@ An account at the [Login.gov "Integration"](https://int.identitysandbox.gov) env
 ⚠️ The data in Demo environment may be refreshed (deleted) at any given time. The environment is only for testing and feedback and is not to be used for Production purposes. ⚠️ 
 
 To get a Demo Account for Touchpoints,
-please send an email to feedback-analytics@usa.gov,
+please send an email to feedback-analytics@gsa.gov,
 and a member of the Feedback Analytics team will get back to you.
 
 If your agency is interested in implementing Touchpoints,
