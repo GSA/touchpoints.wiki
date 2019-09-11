@@ -14,9 +14,12 @@
 * run through their instructions
 * get it running with `make run`
 
+Login.gov should be running at http://localhost:3000
+
 ### Install and configure Touchpoints
 
 * run `git clone git@github.com:GSA/touchpoints.git` the Touchpoints repository
 * run `bundle` to install ruby dependencies
-* run `rails s` to start the server
-* visit http://localhost:3000
+* run `rails s -3001` to start the server
+
+Touchpoints should be running at http://localhost:3001
