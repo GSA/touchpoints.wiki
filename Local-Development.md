@@ -3,7 +3,7 @@
 * git clone the Touchpoints repository
 * run `rails s` to start the server
   * pre-requisite: Install Login.gov
-    * pre-req: git clone `identity-idp`
+    * pre-req: git clone `identity-idp` at https://github.com/18f/identity-idp
     * run through their instructions
     * get it running with `make run`
 * visit http://localhost:3000
