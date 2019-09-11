@@ -1,5 +1,15 @@
 # Getting Touchpoints up and running locally
 
+### Ensure Postgres is installed
+
+* `brew install postgresql`
+
+### Ensure Redis is installed
+
+* `brew install redis`
+
+### Install and configure Touchpoints
+
 * run `git clone git@github.com:GSA/touchpoints.git` the Touchpoints repository
 * run `bundle` to install ruby dependencies
 * run `rails s` to start the server
