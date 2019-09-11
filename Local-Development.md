@@ -1,6 +1,6 @@
 # Getting Touchpoints up and running locally
 
-### Ensure Postgres is installed
+### Ensure PostgreSQL is installed
 
 * `brew install postgresql`
 
