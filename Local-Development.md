@@ -1,3 +1,5 @@
+These instructions assume running on OSX (the latest is Mojave)
+
 # Getting Touchpoints up and running locally
 
 ### Ensure PostgreSQL is installed
