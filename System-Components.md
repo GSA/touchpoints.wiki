@@ -6,7 +6,7 @@ The Touchpoints web application leverages several components; listed below.
 * postgresql database
 * redis
 * amazon s3
-* amazon SES
+* amazon Simple Email Service (SES)
 
 ## Supporting Services
 
