@@ -4,7 +4,7 @@ The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1I
 
 ### Upcoming work may include
 
-* Addressing pen-testing findings around Auth
+* Addressing pen-testing findings
 * Enabling email via Amazon SES to send non-PII notification style emails
 * Exploring Internationalization (Mandarin, for CBP) also including Spanish in scope.
 * Improving CX Reporting (adherence to data standards, and one-click CX reporting to performance.gov)
