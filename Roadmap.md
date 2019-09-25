@@ -10,5 +10,9 @@ The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1I
 * Improving CX Reporting (adherence to data standards, and one-click CX reporting to performance.gov)
 * Enabling agencies to track CX Maturity within the product
 * Integrating data across multiple Survey response providers
+* Dashboarding
+* Trends
+* Sentiment Analysis
+* Form Standardization/Interoperability
 
 
