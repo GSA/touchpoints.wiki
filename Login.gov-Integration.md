@@ -27,9 +27,16 @@ Touchpoints expires user sessions after 15 minutes of inactivity.
 * Add [Omniauth plugin for Login.gov](https://github.com/18f/omniauth_login_dot_gov) to the Touchpoints Rails app
 * See [Login.gov Identity Provider](https://github.com/18F/identity-idp) if doing local development with Login.gov
 
+##### Notes on Login.gov
+
+* if you get a `username` not found when creating the `upaya` databases, run `createdb`
+* install Node 8 with `brew install node@8` and put it in your path.
+* install Yarn with `npm install -g yarn`
+* then run `bundle` and the `make setup` steps outlined by `identity-idp`
+
 #### Generate Keys
 
-Run `openssl req -nodes -newkey rsa:2048 -x509 -keyout touchpoints-env.pem -out touchpoints-env.crt` to generate keys. This will gene
+Run `openssl req -nodes -newkey rsa:2048 -x509 -keyout touchpoints-env.pem -out touchpoints-env.crt` to generate keys. This will generate a `.crt` and a `.pem` file.
 
 * Copy the contents of `touchpoints-env.pem` to the env variable `LOGIN_GOV_PRIVATE_KEY` when running Touchpoints
 * Copy the contents of `touchpoints-env.crt` to login.gov's app, if using the web, or in the login.gov `service_providers.yml` configuration file, if developing locally.
