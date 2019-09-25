@@ -5,7 +5,7 @@ Touchpoints leverages Login.gov for authentication. This page outlines how the e
 * Touchpoints Production - Login.gov Production
 * Touchpoints Demo - Login.gov Integration
 * Touchpoints Staging - Login.gov Integration
-* Touchpoints Development - Login.gov Integration
+* Touchpoints Development - Login.gov local instance - `identity_idp`
 
 ### How the integration works
 
