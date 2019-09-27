@@ -1,3 +1,16 @@
+### Friday, September 27, 2019
+
+`Release 0.3.0`
+
+* Service Manager can create a form using a Custom Form Builder that supports: Radio Buttons, Input Text Field, Text Area
+* Service Manager can customize Success Text for a Form, that displays to the user when completing a form
+* Service Manager can use HTML for instruction text on a Form
+
+#### For Admins
+
+* Admins can see Admins and Org Manager flags when viewing users
+* User's can't delete themselves
+
 ### Friday, August 30, 2019
 
 `Release 0.2.0`
