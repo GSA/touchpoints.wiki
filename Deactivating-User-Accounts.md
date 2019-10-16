@@ -12,10 +12,10 @@ Based on the inactive user spreadsheets, the Touchpoints PMO will manually deact
 
 #### Action Items
 
-####### Phase 1
+###### Phase 1
 
 * [Touchpoints Admin can deactivate a user in Touchpoints](https://trello.com/c/HKoaygUz)
 
-####### Phase 2
+###### Phase 2
 
 * [Have Touchpoints deactivate users automatically via Login.gov inactivations](https://trello.com/c/cpjXgR9j)
