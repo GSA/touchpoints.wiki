@@ -1,5 +1,3 @@
-# Deactivating Touchpoints User Accounts
-
 ### Goal
 
 Ensure Touchpoint’s User Accounts are deactivated in a timely manner (within 1 week of receiving the list from CISO).
