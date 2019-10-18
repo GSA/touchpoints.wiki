@@ -1,3 +1,16 @@
+### Friday, October 18, 2019
+
+`Release 0.4.0`
+
+* add Form Builder support for Dropdowns and Radio Buttons
+* Service Manager can customize a Touchpoint's Modal Button text
+* remove Touchpoints header from public forms
+* add Submission.language to support internationalized responses
+* enable 342px wide * 80px tall organization logos OR 80px * 80px Organization logos to be displayed on a form
+* Admin can inactivate a User Account
+* remove PRA Contacts from the UI
+* update to Ruby 2.6.5
+
 ### Friday, September 27, 2019
 
 `Release 0.3.0`
