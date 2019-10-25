@@ -1,3 +1,11 @@
+### Friday, October 25, 2019
+
+`Release 0.5.0`
+
+* Pagination: Service Manager can create multiple page forms
+* Service Manager can copy a Form with its Questions and Question Options
+* Service Manager can specify "Early Submission" for a Form; allowing a user to submit the first page of a Form, or opt into completing the rest of a multi-page Form experience
+
 ### Friday, October 18, 2019
 
 `Release 0.4.0`
