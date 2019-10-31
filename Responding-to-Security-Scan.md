@@ -1,10 +1,11 @@
 
 Trigger:
 
-SecOps conducts the scans and then shares with the ISSO for tracking/distribution to team/POA&Ms.  I would just change that SecOps does the scans and ISSO shares and tracks results
-* On a regular basis, Security Scans are performed against Touchpoints by the ISSO. ISSO adds these items to the POA&M list
-* ISSO will share Security Scan results with the Touchpoints PMO and ensure POA&Ms reflect findings
-* Touchpoints PMO receives the results
+* On a monthly basis, Security Scans are performed against Touchpoints production by SecOps.
+* Security Scan results are shared to the ISSO. 
+* ISSO adds results to the Touchpoints POA&M list.
+* ISSO notifies the Touchpoints PMO of updated Touchpoints POA&M list.
+* Touchpoints PMO receives notification Touchpoints POA&M list is updated.
 
 Process: 
 * Touchpoints PMO creates user stories to be addressed (currently in the form of Trello cards)
