@@ -141,6 +141,26 @@ or with a click of a button (when 🚢 shipping software is a business decision)
 
 ---
 
+# Deployer Accounts
+
+Touchpoints uses Cloud.gov Service Accounts are used to deploy the application from the [Continuous Integration server]().
+
+### for Staging and Demo environments
+
+* `cf create-service cloud-gov-service-account space-deployer touchpoints-staging-deployer` - creates the Service Account service
+* `cf create-service-key touchpoints-staging-deployer staging-deploy-key` - creates the Service Account's Service Key
+* `cf service-key touchpoints-staging-deployer staging-deploy-key` - diplays the username & password of the Service Account's Service Key
+
+The Staging Service Account's username and password are used on CI to deploy to [Staging]() and [Demo]().
+
+### for Production environment
+
+* `cf create-service cloud-gov-service-account space-deployer touchpoints-deployer`
+* `cf create-service-key touchpoints-deployer staging-deploy-key`
+* `cf service-key touchpoints-deployer staging-deploy-key`
+
+---
+
 # Touchpoints Maintenance Page
 
 Touchpoints has a Maintenance Page
