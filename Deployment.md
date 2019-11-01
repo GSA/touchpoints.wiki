@@ -1,5 +1,3 @@
-# Deployment
-
 This document provides explanation of
 the Touchpoints agile development process
 and the production deployment process.
