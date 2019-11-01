@@ -37,11 +37,12 @@ the development process. The steps below represent the flow of code from a devel
 
 ##### How git branches are used
 
-* Code that is releasable lives in the `master` branch on GitHub
-* Code that is in-development lives in the `develop` branch
-* Developers work in feature-branches, created off the `develop` branch
+* Code that is releasable lives in the `production` branch on GitHub.
+* Code that is stable lives in the `master` branch.
+* Code that is in-development lives in the `develop` branch.
+* Developers work in feature-branches, created off the `develop` branch.
 
-##### How code flows from feature to develop to master
+##### How code flows from feature to develop to master to production
 
 * LOCAL DEVELOPMENT
 * feature branches are pushed to https://touchpoints-dev-name-of-dev.app.cloud.gov (each Dev has their own Dev environment)
@@ -63,7 +64,7 @@ the development process. The steps below represent the flow of code from a devel
 * CREATING A RELEASE:
 * releases are tagged using semantic versioning. for example: `git tag 0.0.1`
 * 🚢 TO PRODUCTION!
-  * [ ] green (passing) master builds can be deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
+  * [ ] green (passing) master builds can be merged to `production` and then deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
 
 ### Environment variables
 
@@ -138,6 +139,26 @@ Use the cloud.gov Service Accounts
 in CircleCI to push successful builds to environments
 automatically (continuous deployment),
 or with a click of a button (when 🚢 shipping software is a business decision).
+
+---
+
+# Deployer Accounts
+
+Touchpoints uses Cloud.gov Service Accounts are used to deploy the application from the [Continuous Integration server]().
+
+### for Staging and Demo environments
+
+* `cf create-service cloud-gov-service-account space-deployer touchpoints-staging-deployer` - creates the Service Account service
+* `cf create-service-key touchpoints-staging-deployer staging-deploy-key` - creates the Service Account's Service Key
+* `cf service-key touchpoints-staging-deployer staging-deploy-key` - diplays the username & password of the Service Account's Service Key
+
+The Staging Service Account's username and password are used on CI to deploy to [Staging]() and [Demo]().
+
+### for Production environment
+
+* `cf create-service cloud-gov-service-account space-deployer touchpoints-deployer`
+* `cf create-service-key touchpoints-deployer staging-deploy-key`
+* `cf service-key touchpoints-deployer staging-deploy-key`
 
 ---
 
