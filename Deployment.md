@@ -37,11 +37,12 @@ the development process. The steps below represent the flow of code from a devel
 
 ##### How git branches are used
 
-* Code that is releasable lives in the `master` branch on GitHub
-* Code that is in-development lives in the `develop` branch
-* Developers work in feature-branches, created off the `develop` branch
+* Code that is releasable lives in the `production` branch on GitHub.
+* Code that is stable lives in the `master` branch.
+* Code that is in-development lives in the `develop` branch.
+* Developers work in feature-branches, created off the `develop` branch.
 
-##### How code flows from feature to develop to master
+##### How code flows from feature to develop to master to production
 
 * LOCAL DEVELOPMENT
 * feature branches are pushed to https://touchpoints-dev-name-of-dev.app.cloud.gov (each Dev has their own Dev environment)
@@ -63,7 +64,7 @@ the development process. The steps below represent the flow of code from a devel
 * CREATING A RELEASE:
 * releases are tagged using semantic versioning. for example: `git tag 0.0.1`
 * 🚢 TO PRODUCTION!
-  * [ ] green (passing) master builds can be deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
+  * [ ] green (passing) master builds can be merged to `production` and then deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
 
 ### Environment variables
 
