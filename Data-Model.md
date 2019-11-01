@@ -1,6 +1,6 @@
 Below is a visual representation of [`db/schema.rb`](../../db/schema.rb).
 
-![](assets/erd.png)
+![](./assets/erd.png)
 
 The diagram was generated with [rails-erd](https://github.com/voormedia/rails-erd)
 
@@ -8,7 +8,7 @@ The diagram was generated with [rails-erd](https://github.com/voormedia/rails-er
 
 After making any changes to `db/schema.rb`,
 run `erd` to create `erd.pdf`. Convert that erd.pdf to .png (using OSX Preview).
-Then update assets/erd.png ✅
+Then update /assets/erd.png ✅
 
 ##### How can I install rails-erd?
 
