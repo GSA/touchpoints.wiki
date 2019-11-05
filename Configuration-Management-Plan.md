@@ -46,65 +46,70 @@ Executive Summary	iii
 5	Reviews	12
 6	Configuration Management Measures	13
 
+### Revision History
 
 
-Revision History
-Version Number
-Description
-Date
-Version 1.0
-Initial Configuration Management Plan
-
-
-Version 2.0
-Updated template
-
-
-Version 3.0
-Updated template to ensure NIST SP 800-53 security controls are addressed.
-
-
+| Version Number | Description | Date |
+|---|---|---|
+| 1.0 | Initial Version | November 3, 2019 |
 
 ### Executive Summary
 
-[Italicized text is guidance and reference only and should be deleted prior to completing the document. All sections identified in the Table of Contents must remain in the document. Additional subsections may be added as required]. 
 Configuration Management (CM) is a uniform practice for managing changes in software, hardware and documentation throughout the acquisition or development project. 
+
 The CM plan should be produced as part of the project planning phase of the Solutions Lifecycle (SLC). The CM activities should continue throughout the life of the delivered end-product, and therefore, at the project’s end, the adopted approach should be transferable to the organization responsible for operational maintenance. The executive summary should be an overview of the CM plan, highlighting the major points of each section in the plan. 
 
 ### Overview 
+
 Provide a statement that introduces the CM plan and describes, in general terms, its use in managing the configuration of the specific project, or system. Also, briefly discuss the roles and responsibilities of key participants and how CM will be applied. Below are representative paragraphs that can supplement the overview statement(s): 
+
 CM Concepts – CM is an integral part of acquisition, development and program management for all that constitutes a system: Documentation, Hardware and Software. That is, a system’s configuration represents its functional (performance) and physical (form and fit) characteristics. These characteristics are described in technical documentation, assessed and [dis]approved/verified in technical reviews and configuration audits, and achieved in the delivered and accepted product. The CM processes span all Solutions Lifecycle (SLC) phases and are driven more by program technical and CM events rather than fiscal periodic events. All configuration changes must be controlled to ensure that they are cost effective, necessary, safe, secure, and are properly documented so that all producers, users, and support personnel are aware of their current configuration status. 
 The Program Manager (PM) is responsible for the overall conduct of CM and technical data management for the program and will ensure that the following CM objectives are incorporated in business planning, and program planning, execution and support: 
 Functional and physical characteristics of components designated as configuration items (CIs) and associated work products throughout the Solutions Lifecycle (SLC), must be identified and documented. The product attributes should be defined, product configurations documented and a basis for making configuration changes established via the usage of configuration baselines. Products are labeled and correlated with their associated requirements, design and product information. 
+
 Changes to CIs and their related technical documentation should be controlled. Proposed configuration changes should be identified and evaluated for impact, including security impact, prior to making change decisions. Configuration change activity should be managed by a formally chartered Change Control Board (CCB) and a defined process for review and approval or disapproval. The PM is typically designated as the CCB Chair, responsible for approval or disapproval of all proposed configuration changes during the acquisition/development and implementation. CCB chair responsibility and authority may be transferred to another activity after the acquisition, development and full deployment completion. 
+
 Information needed to manage configuration items effectively, including the status of proposed configuration changes and implementation status of approved configuration changes, must be recorded and reported. The configuration information captured during product definition, configuration change management, product build, distribution and deployment, operation and sustainment, and disposal processes shall be organized for retrieval of key information and relationships, as needed. Configuration information should provide continuous traceability and status of all proposed configuration changes from initiation to implementation or rejection. 
 The complex aggregate of configuration items must meet the system specified and operational requirements. Actual product configuration should be verified against the required attributes and configuration documentation through functional and physical configuration audits. Incorporation of configuration changes should be verified and recorded throughout the life cycle. 
-Purpose 
+
+### Purpose 
+
 Describe why this CM plan was created, what it accomplishes, and how it is used. Explain, in simple straightforward terms, the processes required to ensure that the inevitable changes do occur within an identifiable and controlled environment. Mention that the CM plan is intended to be a living document. Consequently, its final version will, itself, be placed under CM control and the respective changes managed accordingly. 
-Scope 
+
+### Scope 
+
 Define the scope of CM planning.
 Define the scope of control – Is this a System/Project/Program level artifact?
 Provide a high description of the types of artifact that will be placed under CM Control, referencing the CI list.
 Identify the systems that are covered under CM control.
 Identify the process for adding or removing systems from CM control.
 Unique system characteristics or unique support concepts that require special CM attention.
-Program Description
+
+### Program Description
+
 Describe the system, its history and the enterprise architecture (EA) under which it operates. Identify interface(s) with other legacy or new systems. List the sites that are using the system. 
 Reference Documents 
 The documents listed below are referenced in this CM plan and provide guidance or additional information. The documents may also include additional standards to be followed for CM processes. 
-Required Documents: 
-Project Management Plan (PMP)
-Configuration Item List (CI List)
+
+### Required Documents: 
+
+* Project Management Plan (PMP)
+* Configuration Item List (CI List)
+
 Optional Documents: 
-Configuration Management Handbook
-Change Control Working instructions
-CCB Charter
-Glossary 
+* Configuration Management Handbook
+* Change Control Working instructions
+* CCB Charter
+
+### Glossary 
+
 Provide definitions for any unique or unusual terms and acronyms that appear in the CM plan. 
 Configuration Management Roles/Responsibilities 
 Provide a list of the specific groups or individuals involved in the program/project’s configuration management activities, and then describe their respective tasks and responsibilities. In some cases, the same individual may perform multiple roles across the organization. 
 Identify the organization where the CM resides and all other organizational units. Define the functional roles of these organizational units within the project. Describe any internal review and/or Change Control Board. For each board discuss membership (and their functional representatives) and the responsibilities of the board and that of each member.
-CM Responsibilities 
+
+###CM Responsibilities 
+
 Table 2-1 identifies the various CM roles and their corresponding responsibilities. 
 Role
 Responsibility / Task
@@ -190,40 +195,59 @@ User Manual
 Test Analysis Report
 Product Structure 
 Product structure, also referred to as system architecture, defines what constitutes the CI. It refers to the identifiers, internal structure, and relationship of CIs and associated documentation. The product structure may be depicted graphically as a tree structure or as an indented list. 
-Product Identification 
+
+### Product Identification 
+
 The following principles apply to the identification of CIs: 
 All CIs are assigned unique identifiers so that one CI can be distinguished from other CIs; one version of a CI can be distinguished from another; the source (e.g., software, hardware, database, documentation) of a CI can be determined; correct CI information can be retrieved; and the owning system can be determined; 
 Individual components (e.g., software files, database files, hardware components) of a CI are assigned unique identifiers when there is a need to distinguish one unit of a CI from another unit of a CI. These individual components are connected to the owning CI; 
 When a CI is modified, it retains its original CI identifier even though its part identifying number is altered to reflect a new configuration; 
+
 A series of like components of a CI is assigned a unique CI group identifier when it is unnecessary or impractical to identify individual units but necessary to correlate units to a process, date, event, or test. 
 The following list identifies the CIs for this <Program/Project> and the corresponding level of Control. 
 Identify the CIs to be controlled and specify a means of identifying changes to the CIs and related baselines. Identify the rules for including items as CI’s. 
 Naming Conventions 
 Provide details of the file naming convention to be used on the project and how file configuration integrity will be maintained. 
-Labeling 
+
+### Labeling 
+
 Describe the procedures and format for labeling all items under CM control, including code, documentation, and physical media. 
-Classification Requirements 
+
+### Classification Requirements 
 Describe the rules and documentation standards for classification guidance. 
-Configuration Baseline Management 
+
+### Configuration Baseline Management 
+
 A baseline is a comprehensive set of CIs (products, deliverables) developed during a specific phase of the development process that has been formally accepted. The baseline, usually tracked through a label or version, should incorporate all artifacts at that stage in the Solutions Lifecycle (SLC), to include, documents, code, and plans. Once the baseline is established, changes to the CIs can only be done through a formal change process, as documented in this plan. Baselines may also be established to signify the progress of work through passage of time. In this case, a baseline is a visible stake through an endured collective effort, e.g., a developmental baseline. 
+
 Define the baselines that will be created, the required artifacts/elements for each baseline and the trigger for the creation. The following sections describe typical baselines in a system’s life cycle.
 Functional Baseline 
+
 The functional baseline is established by the system specification or equivalent. It describes a system’s or top level CI’s functional, inter-operability, and interface characteristics and the verification required to demonstrate the system or CI meets these characteristics. 
 The functional baseline is normally established at the end of the system concept development phase. This initial baseline will be developed based upon the functional requirements. After system requirements review, additional information may be added. This baseline is subject to CM control. 
 The functional baseline is established by the system specification or equivalent. It describes a system’s or top level CI’s functional, inter-operability, and interface characteristics and the verification required to demonstrate the system or CI meets these characteristics. 
+
 The functional baseline is normally established at the end of the system concept development phase. This initial baseline will be developed based upon the functional requirements. After system requirements review, additional information may be added. This baseline is subject to CM control. 
 Allocated Baseline 
 The allocated baseline describes the functional and interface characteristics that are allocated from those of the higher lever CI and the verification required to demonstrate the CI meets these characteristics. The allocated baseline is established when a new development specification is authenticated. Authentication should take place before the preliminary design review. The allocated baseline is normally established at the end of the validation phase or at the beginning of the full-scale development phase. 
-Developmental Baseline 
+
+### Developmental Baseline 
+
 The development configuration is the design and associated technical documentation that defines the evolving design solution during development of the CI. The development configuration for a CI consists of internally released technical documentation for hardware and software that is under configuration control. 
 The Developmental Configuration may be subdivided into additional environments as required including Development, Integration Test, and Quality Assurance Test. 
-Production/Operational Baseline 
+
+### Production/Operational Baseline 
+
 The production/operational baseline is the approved technical documentation which describes the configuration of a CI during the production, fielding/deployment and operational support phases of its life cycle. The product baseline for a CI consists of all necessary physical or functional characteristics of a CI; selected functional characteristics for production acceptance testing; and production acceptance test requirements. 
 This section should be updated as more detailed information becomes available during the development and deployment of a new or modified system/equipment. Describe what baselines are to be established. Explain when and how they will be defined and controlled. 
-Change Control 
+
+### Change Control 
+
 Change control is systematic proposal, justification, evaluation, coordination, approval and implementation of changes after the formal establishment of a configuration baseline. The process ensures that all changes are authorized, documented, and coordinated. 
 Here, you can identify any provisions for establishing and maintaining configuration traceability to requirements. Describe the change control process. Reference the governing body that approves changes to the baselines. 
-Change Management 
+
+### Change Management 
+
 The goal of a change management process is to: 
 Predict and recognize changes
 Evaluate and understand the consequences of implementing the proposed changes
@@ -232,7 +256,9 @@ Control the consequences of the approved changes
 Prevent unauthorized and unintended deviations from approved baselines
 Ensure that every approved change is documented, tested, verified and, then implemented
 Define the mechanism(s) for initiation (proposal) and the processes for controlling, changes to the system baselines and for tracking the implementation of those changes. Provide a table listing the roles of the CCB the membership and the way it deals with change initiation, application and control. If appropriate, a separate CCB charter may be referenced. 
+
 If a program is a larger size, there may be a need for additional CCB layers to review and approve changes for individual projects and project phases. For example, the program CCB may be responsible for approving all scheduled work while a project level CCB is only responsible for reviewing and approving development/test cycle issues. For the largest programs, an additional layer may be required to review and prioritize issues that cross organizational boundaries or have cross-cutting impacts. 
+
 Table 3-1 shows the CCB roles and corresponding responsibilities. 
 Role
 Responsibility / Task
@@ -311,6 +337,7 @@ Describe the controls in place to manage the building of executable code.
 Version Description Document 
 The VDD is the primary configuration control document output of the build process. It is used to track and control versions of software being released to testing or to final implementation, The VDD provides a summary of the features and contents for a specific software build or release, and facilitates product implementation, testing, operations and maintenance. The VDD identifies and describes the version of the configuration items (CIs) that comprise the software build or release, including all changes to the CIs since the last VDD was issued, as well as installation and operating information unique to the version described. The VDD applies to any release of a product revision, and includes software, hardware, and firmware. 
 Reviews 
+
 All baseline operational components (including the support documentation), are subject to a final review (i.e., Users’ Manual, Computer Operations Manual, etc.) for conformance to the initial design. 
 Describe how the technical reviews relate to the establishment of baselines and explain the role of CM in these reviews. 
 Configuration Management Measures 
