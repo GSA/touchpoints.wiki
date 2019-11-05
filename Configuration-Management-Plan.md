@@ -48,7 +48,6 @@ Executive Summary	iii
 
 
 
-
 Revision History
 Version Number
 Description
@@ -66,15 +65,13 @@ Updated template to ensure NIST SP 800-53 security controls are addressed.
 
 
 
+### Executive Summary
 
-Executive Summary
 [Italicized text is guidance and reference only and should be deleted prior to completing the document. All sections identified in the Table of Contents must remain in the document. Additional subsections may be added as required]. 
 Configuration Management (CM) is a uniform practice for managing changes in software, hardware and documentation throughout the acquisition or development project. 
 The CM plan should be produced as part of the project planning phase of the Solutions Lifecycle (SLC). The CM activities should continue throughout the life of the delivered end-product, and therefore, at the project’s end, the adopted approach should be transferable to the organization responsible for operational maintenance. The executive summary should be an overview of the CM plan, highlighting the major points of each section in the plan. 
 
-
-
-Overview 
+### Overview 
 Provide a statement that introduces the CM plan and describes, in general terms, its use in managing the configuration of the specific project, or system. Also, briefly discuss the roles and responsibilities of key participants and how CM will be applied. Below are representative paragraphs that can supplement the overview statement(s): 
 CM Concepts – CM is an integral part of acquisition, development and program management for all that constitutes a system: Documentation, Hardware and Software. That is, a system’s configuration represents its functional (performance) and physical (form and fit) characteristics. These characteristics are described in technical documentation, assessed and [dis]approved/verified in technical reviews and configuration audits, and achieved in the delivered and accepted product. The CM processes span all Solutions Lifecycle (SLC) phases and are driven more by program technical and CM events rather than fiscal periodic events. All configuration changes must be controlled to ensure that they are cost effective, necessary, safe, secure, and are properly documented so that all producers, users, and support personnel are aware of their current configuration status. 
 The Program Manager (PM) is responsible for the overall conduct of CM and technical data management for the program and will ensure that the following CM objectives are incorporated in business planning, and program planning, execution and support: 
@@ -114,15 +111,15 @@ Responsibility / Task
 Government Project Manager
 Participates in and oversees the configuration management process
 
-Contractor Project Manager
+### Contractor Project Manager
 Coordinates CM activities in the project schedule as part of regular project management
 
-Project Team
+### Project Team
 Follows CM Procedures for document management
 Implements the required solution for changing and updating code
 Updates change control records as part of the documented processes
 
-CM Lead
+### CM Lead
 Production and Maintenance of the project’s CMP; 
 Management of CM organization (responsibilities, authorities, applicable policies, directives and procedures); 
 Performance of the CM-specific Activities (configuration identification, Change Control, Security, etc.);
@@ -130,7 +127,7 @@ Handling of the CM Schedules (coordination with other project activities);
 Management of the CM Resources (tools, physical, and human resources)
 Maintains change control records as part of the documented processes
 
-Configuration Control Board
+### Configuration Control Board
 Administering the CM process and approval of software and document baselines
 Approving and disapproving change requests to the approved baseline
 Prioritizing approved changes for implementation
