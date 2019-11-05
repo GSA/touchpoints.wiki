@@ -4,3 +4,21 @@ As open-source software, Touchpoints supports 2 OAuth providers to authenticate 
 2. [GitHub](https://github.com)
 
 For cloud.gov deployments, only Login.gov is used. But, GitHub is supported to allow other developers to contribute readily to this open-source project, outside of a Federal government context.
+
+
+## Configuring GitHub
+
+This is an example of configuring an application for your own development.
+
+* Visit https://github.com/settings/apps
+* Click "[OAuth Apps](https://github.com/settings/developers)"
+* Click "[New OAuth App](https://github.com/settings/applications/new)
+* Fill out the following information
+  * Application name = `my test app`
+  * Homepage URL = `http://localhost:3000`
+  * Application Decription = `a description of your choosing`
+  * Authorization Callback URL = `http://localhost:3000/users/auth/github/callback` (note the `github`)
+
+## Notes
+
+⚠ A user can only use 1 authentication provider, not both.
