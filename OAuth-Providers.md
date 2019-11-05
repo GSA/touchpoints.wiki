@@ -11,8 +11,8 @@ For cloud.gov deployments, only Login.gov is used. But, GitHub is supported to a
 This is an example of configuring an application for your own development.
 
 * Visit https://github.com/settings/apps
-* Click "[OAuth Apps](https://github.com/settings/developers)"
-* Click "[New OAuth App](https://github.com/settings/applications/new)
+* Click [OAuth Apps](https://github.com/settings/developers)
+* Click [New OAuth App](https://github.com/settings/applications/new)
 * Fill out the following information
   * Application name = `my test app`
   * Homepage URL = `http://localhost:3000`
