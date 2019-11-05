@@ -24,4 +24,4 @@ Set these _optional_ environment variables in your project environment. Touchpoi
 
 ## Notes
 
-⚠ A user can only use 1 authentication provider, not both.
+⚠ While Touchpoints can enable both Login.gov and GitHub as OAuth providers, each user can only use 1 authentication provider, not both. (For Developers **in development**, it is recommended to use 2 accounts, or delete your User account to test both providers.
