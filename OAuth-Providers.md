@@ -19,6 +19,9 @@ This is an example of configuring an application for your own development.
   * Application Decription = `a description of your choosing`
   * Authorization Callback URL = `http://localhost:3000/users/auth/github/callback` (note the `github`)
 
+After completing these steps, you will receive a GITHUB CLIENT ID and a GITHUB SECRET.
+Set these _optional_ environment variables in your project environment. Touchpoints looks for the `GITHUB_CLIENT_ID` to enable GitHub as an OAuth provider.
+
 ## Notes
 
 ⚠ A user can only use 1 authentication provider, not both.
