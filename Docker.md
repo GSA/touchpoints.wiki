@@ -32,9 +32,9 @@ I did the following to resolve this issue:
 1. open a rails console window: "docker-compose exec website rails c"
 1. get my db user object: ">> u = User.where(email: my_email_address).first
 1. update my organization_id and set my admin flag to super user
-1.1. u.organization_id =2
-1.1. u.admin = true
-1.1. u.save
+* *   u.organization_id =2
+* *   u.admin = true
+* *   u.save
 
 ### Other useful commands
 * Enter bash shell within any container: "docker-compose exec website/postgres/redis bash"
