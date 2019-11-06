@@ -14,7 +14,7 @@ Touchpoints can be run in a docker containers ( via docker-compose ) to provide 
 1. edit .env and enter values for GITHUB_CLIENT_ID, GITHUB_SECRET, S3_AWS_ACCESS_KEY_ID, S3_AWS_SECRET_ACCESS_KEY, S3_BUCKET_NAME & S3_REGION captured above
 1. edit config/database.yml and uncomment host and user variables for development and test
 
-## Build project
+### Build project
 1. build docker images: "docker-compose up --build"
 1. run db:create: "docker-compose exec website rails db:create"
 1. run db:setup: "docker-compose exec website rails db:setup"
