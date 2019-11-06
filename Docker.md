@@ -27,8 +27,11 @@ Touchpoints can be run in a docker containers ( via docker-compose ) to provide 
 1. The webapp can be accessed at "http://localhost:3000"
 1. The postgres port is exposed and can be accessed at localhost:5432
 
-### First Time Setup Note:  The first time you log into the webapp using your github credentials you will get an error stating your user has not been setup with an organization.
+#### First Time Setup Note:  
+The first time you log into the webapp using your github credentials you will get an error stating your user has not been setup with an organization.
+
 I did the following to resolve this issue:
+
 1. open a rails console window: "docker-compose exec website rails c"
 1. get my db user object: ">> u = User.where(email: my_email_address).first
 1. update my organization_id and set my admin flag to super user
