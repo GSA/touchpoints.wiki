@@ -1,14 +1,45 @@
 > WORK IN PROGRESS ⚠️
 
-Touchpoints can be run in a Docker container to provide a way for developers to get up and running easily, by handling many of the project's dependencies.
+Touchpoints can be run in a docker containers ( via docker-compose ) to provide a way for developers to get up and running easily, by handling many of the project's dependencies.
 
-### Steps:
+### Preconfig:
+1. Create an oauth app on Github and capture github_client_id & github_secret ( https://developer.github.com/apps/building-oauth-apps/creating-an-oauth-app/ )
+1. Create S3 bucket on AWS and capture AWS_ACCESS_KEY, AWS_SECRET, S3_BUCKET_NAME & AWS_REGION ( https://medium.com/@shamnad.p.s/how-to-create-an-s3-bucket-and-aws-access-key-id-and-secret-access-key-for-accessing-it-5653b6e54337 )
 
-1. clone touchpoints
+### configure project
+1. clone touchpoints ( git clone git@github.com:GSA/touchpoints.git )
 1. cd touchpoints
-1. checkout github-auth branch
+1. checkout github-auth branch ( git checkout github-auth )
+1. copy .env.sample .env
+1. edit .env and enter values for GITHUB_CLIENT_ID, GITHUB_SECRET, S3_AWS_ACCESS_KEY_ID, S3_AWS_SECRET_ACCESS_KEY, S3_BUCKET_NAME & S3_REGION captured above
+1. edit config/database.yml and uncomment host and user variables for development and test
+
+## build project
 1. build docker images: "docker-compose up --build"
 1. run db:create: "docker-compose exec website rails db:create"
 1. run db:setup: "docker-compose exec website rails db:setup"
-1. launch app at http://localhost:3000 and attempt to signin with github
-1. You will get an org not found error. You will need to login to the rails console and find your github user and set his organization_id and admin flag. Then all will be good to run locally.
+
+### Start/stop container services
+1. start "docker-compose up"
+1. stop "docker-compose down"
+
+### Accessing services
+1. The webapp can be accessed at "http://localhost:3000"
+1. The postgres port is exposed and can be accessed at localhost:5432
+
+### First Time Setup Note:  The first time you log into the webapp using your github credentials you will get an error stating your user has not been setup with an organization.
+I did the following to resolve this issue:
+1. open a rails console window: "docker-compose exec website rails c"
+1. get my db user object: ">> u = User.where(email: my_email_address).first
+1. update my organization_id and set my admin flag to super user
+1. 1. u.organization_id =2
+1. 1. u.admin = true
+1. 1. u.save
+
+### Other useful commands
+* Enter bash shell within any container: "docker-compose exec website/postgres/redis bash"
+* list running containers "docker-compose ps"
+* documentation: ( https://docs.docker.com/compose/reference/overview/ )
+
+
+
