@@ -6,7 +6,7 @@ Touchpoints can be run in a docker containers ( via docker-compose ) to provide 
 1. Create an oauth app on Github and capture github_client_id & github_secret ( https://developer.github.com/apps/building-oauth-apps/creating-an-oauth-app/ )
 1. Create S3 bucket on AWS and capture AWS_ACCESS_KEY, AWS_SECRET, S3_BUCKET_NAME & AWS_REGION ( https://medium.com/@shamnad.p.s/how-to-create-an-s3-bucket-and-aws-access-key-id-and-secret-access-key-for-accessing-it-5653b6e54337 )
 
-### configure project
+### Configure project
 1. clone touchpoints ( git clone git@github.com:GSA/touchpoints.git )
 1. cd touchpoints
 1. checkout github-auth branch ( git checkout github-auth )
@@ -14,7 +14,7 @@ Touchpoints can be run in a docker containers ( via docker-compose ) to provide 
 1. edit .env and enter values for GITHUB_CLIENT_ID, GITHUB_SECRET, S3_AWS_ACCESS_KEY_ID, S3_AWS_SECRET_ACCESS_KEY, S3_BUCKET_NAME & S3_REGION captured above
 1. edit config/database.yml and uncomment host and user variables for development and test
 
-## build project
+## Build project
 1. build docker images: "docker-compose up --build"
 1. run db:create: "docker-compose exec website rails db:create"
 1. run db:setup: "docker-compose exec website rails db:setup"
