@@ -1,6 +1,8 @@
-### Friday, October 31, 2019
+### Friday, November 8, 2019
 
-(still in progress)
+* 
+
+### Friday, October 31, 2019
 
 * update USWDS from 1.0 - 2.0
 * Touchpoint must now belong to a Service
