@@ -1,9 +1,10 @@
 > These 4 question areas are designed to ensure federal agency clients
-are prepared and ready to onboard as Touchpoints users.
+are prepared and ready to onboard as Touchpoints users for the A-11 CX CAP Goal.
 
 ---
 
 ### Stakeholders
+
 Who’s involved for the rollout of Touchpoints surveying?
 
 * Stakeholders - Who should attend the Onboarding calls? (required)
@@ -33,6 +34,7 @@ See the following for more information on
 [Permissions](https://github.com/GSA/touchpoints/blob/master/docs/PERMISSIONS.md)
   
 ### Existing Services?
+
 Have you identified a Service to add a Touchpoint to? Or, are you already surveying customers?
 
 * What is the name and/or description of the Service?
