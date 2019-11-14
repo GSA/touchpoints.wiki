@@ -1,6 +1,11 @@
 The purpose of this page is to share thinking about the future of Touchpoints. 
 ⚠️ The items listed here are not necessarily committed to.
 
+The Roadmap is the highest-level thinking about the product.
+Roadmap items are reflected in the Backlog as "Epics", which are represented by labels in Trello.
+Each Roadmap item has a label, and the labels are assigned to related stories.
+Detailed User Stories exist in the Backlog and are tagged with a label for the Epic/Roadmap item.
+
 The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1IYXF/feedback-product).
 
 ## The Big Picture
@@ -20,11 +25,11 @@ Upcoming work may include:
 * Exploring Internationalization (Mandarin, for CBP) also including Spanish in scope.
 * Enabling agencies to track CX Maturity within the product
 * Improving CX Reporting (adherence to data standards, and one-click CX reporting to performance.gov)
-* Integrating data across multiple Survey response providers
-* Form Standardization/Interoperability
-* Dashboarding
-* Trends
+* ~~Integrating data across multiple Survey response providers~~
+* ~~Form Standardization/Interoperability~~
+* Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
 * Sentiment Analysis
-
+* Export PRA documents
+* New Survey models, features, and widgets (thumbs up and down, Uber-style feedback)
 
 
