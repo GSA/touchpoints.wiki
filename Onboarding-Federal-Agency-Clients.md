@@ -1,0 +1,17 @@
+### Scope
+
+This process outlines how to handle federal agency customers from initial contact through successful onboarding of the Touchpoints product.
+
+### Trigger
+
+A federal agency staff person inquires about using the Touchpoints product.
+
+### Process Steps/Events
+
+* Touchpoints team acknowledges the inquiry
+* An introductory call is scheduled to elicit more information about PRA and use cases
+  * Share a link to the [Product website](https://touchpoints.digital.gov)
+  * include a link to a product slideshow or demo. 
+* Touchpoints team get user account info from Onboarding Questions sheet
+* Touchpoints team ensures an Organization is created for the user's org in the Touchpoints Demo environment
+* Touchpoints team follows up with users after 1 week to see if there are any questions and determine if/how to move forward
