@@ -20,16 +20,16 @@ The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1I
 
 Upcoming work may include:
 
-* Addressing pen-test findings
-* Enabling email via Amazon SES to send non-PII notification style emails
-* Exploring Internationalization (Mandarin, for CBP) also including Spanish in scope.
-* Enabling agencies to track CX Maturity within the product
-* Improving CX Reporting (adherence to data standards, and one-click CX reporting to performance.gov)
+* `pentest` - Addressing pen-test findings
+* `notifications` - Enabling email via Amazon SES to send non-PII notification style emails
+* `CX maturity` - Enabling agencies to track CX Maturity within the product
+* `a11` - Improving CX Reporting (adherence to data standards, and one-click CX reporting to performance.gov)
+* `dashboard` - Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
+* `sentiment analysis` - Sentiment Analysis
+* `pra` - Export PRA documents
+* `new features` - New Survey models, features, and widgets (thumbs up and down, Uber-style feedback)
+* `design` - Improving product usability and delightfulness
 * ~~Integrating data across multiple Survey response providers~~
 * ~~Form Standardization/Interoperability~~
-* Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
-* Sentiment Analysis
-* Export PRA documents
-* New Survey models, features, and widgets (thumbs up and down, Uber-style feedback)
 
 
