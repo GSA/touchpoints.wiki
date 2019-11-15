@@ -1,6 +1,6 @@
 ### Scope
 
-This process outlines how to handle federal agency customers from initial contact through successful onboarding of the Touchpoints product.
+This process outlines how to handle federal agency customers from initial contact through successful onboarding of the Touchpoints product. This process is related to what is often known as CRM (customer relationship management) or a "user funnel".
 
 ### Trigger
 
@@ -9,9 +9,9 @@ A federal agency staffer inquires about using the Touchpoints product.
 ### Process Steps/Events
 
 * Touchpoints team acknowledges the inquiry by responding to the person who inquired and cc's feedback-analytics@gsa.gov.
-* An introductory call is scheduled to elicit more information about PRA and use cases
+* An introductory call is scheduled to elicit more information about PRA and use cases.
   * Share a link to the [Product website](https://touchpoints.digital.gov)
-  * Share a link to a product slidedeck.
+  * Share a link to the Product Slidedeck
   * Share a link to [Demo instructions](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment)
 * Touchpoints team get user account info from Onboarding Questions sheet
 * Touchpoints team ensures an Organization is created for the user's org in the Touchpoints Demo environment
