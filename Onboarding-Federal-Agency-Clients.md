@@ -9,6 +9,7 @@ A federal agency staffer inquires about using the Touchpoints product.
 ### Process Steps/Events
 
 * Touchpoints team acknowledges the inquiry by responding to the person who inquired and cc's feedback-analytics@gsa.gov.
+  * Touchpoints Team ensures the client is created on the [Touchpoints Onboarding board](https://trello.com/b/u81M5NoV/touchpoints-onboarding).
 * An introductory call is scheduled to [elicit more information](https://github.com/GSA/touchpoints/wiki/Touchpoints-Onboarding-Questions).
   * Share a link to the [Product website](https://touchpoints.digital.gov)
   * Share a link to the Product Slidedeck
