@@ -1,6 +1,11 @@
-### Friday, November 8, 2019
+### Friday, November 15, 2019
 
-* 
+`Release 0.4.0`
+
+* add GitHub OAuth for non federal users
+* add Spanish support for public forms
+* add Mandarin support for public forms
+* add buildpacks for cloud.gov environments
 
 ### Friday, October 31, 2019
 
