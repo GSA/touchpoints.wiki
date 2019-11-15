@@ -32,6 +32,14 @@ as well as permissions-related Role in Touchpoints.
 See the following for more information on
 [Personas](https://github.com/GSA/touchpoints/blob/master/docs/PERSONAs.md) and
 [Permissions](https://github.com/GSA/touchpoints/blob/master/docs/PERMISSIONS.md)
+
+### Anticipated Usage
+
+* How many survey responses do you anticipate (per week, month, quarter, or year?)
+  * Do these come in bursts? Or are they spread out over time?
+* Do you monitor SLA?
+  * If yes, what tool do you use, and at what frequency do you check?
+  * Note: GSA uses Uptrends every 5 minutes.
   
 ### Existing Services?
 
