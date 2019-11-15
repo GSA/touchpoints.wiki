@@ -4,14 +4,15 @@ This process outlines how to handle federal agency customers from initial contac
 
 ### Trigger
 
-A federal agency staff person inquires about using the Touchpoints product.
+A federal agency staffer inquires about using the Touchpoints product.
 
 ### Process Steps/Events
 
-* Touchpoints team acknowledges the inquiry
+* Touchpoints team acknowledges the inquiry by responding to the person who inquired and cc's feedback-analytics@gsa.gov.
 * An introductory call is scheduled to elicit more information about PRA and use cases
   * Share a link to the [Product website](https://touchpoints.digital.gov)
-  * include a link to a product slideshow or demo. 
+  * Share a link to a product slidedeck.
+  * Share a link to [Demo instructions](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment)
 * Touchpoints team get user account info from Onboarding Questions sheet
 * Touchpoints team ensures an Organization is created for the user's org in the Touchpoints Demo environment
 * Touchpoints team follows up with users after 1 week to see if there are any questions and determine if/how to move forward
