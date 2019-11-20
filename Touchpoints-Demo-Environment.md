@@ -18,7 +18,7 @@ and the Feedback Analytics team can create Touchpoints accounts for your staff.
 ## Demo Workflow
 
 1. Login to [Touchpoints Demo environment](https://touchpoints-demo.app.cloud.gov).
-1. Create a [Service](https://touchpoints-demo.app.cloud.gov/admin/services).
+1. Create a Service.
 1. Create a Touchpoint.
 1. Create a Form.
 1. Edit the Touchpoint's Form (title, instructions, question text).
