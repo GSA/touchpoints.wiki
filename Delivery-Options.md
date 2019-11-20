@@ -20,7 +20,7 @@ The "Modal" option renders a tab in the bottom right corner of an existing web p
 When the tab button is clicked, a modal form is displayed that includes the Touchpoint.
 The Touchpoint can be completed and submitted from within that modal window.
 
-##### Custom button modal
+##### Custom button Modal
 
 A Touchpoint can be included on an existing web property by including it via a `<script>` tag.
 The "Custom button modal" option requires the webmaster to add a custom element to an existing web page that has a specified `id` tag (eg: `<button id="open-my-touchpoint">Open the Touchpoint in a Modal</button>`).
