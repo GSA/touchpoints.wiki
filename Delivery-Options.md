@@ -33,3 +33,14 @@ A Touchpoint can be included on an existing web property by including it via a `
 The "Inline" option requires the webmaster to add a custom element to an existing web page that has a specified `id` tag (eg: `<div id="insert-my-touchpoint-here">Javascript is required to see the Touchpoint</div>`).
 When the page is rendered, the Touchpoint is inserted into the custom element.
 The Touchpoint can be completed and submitted from where it is rendered on the existing page.
+
+---
+
+⚠️ Touchpoints requires javascript to be enabled in the browser.
+
+If javascript is disabled in the browser, the user experiences the following:
+
+* For the Touchpoints hosted version, the user sees a message indicating Javascript is required.
+* For the Modal version, the user would not see the modal rendered
+* For the Custom button Modal, the user may click the button and not see any action
+* For the Inline option, the user would not see the form inserted into the element on the page
