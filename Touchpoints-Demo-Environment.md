@@ -25,5 +25,5 @@ and the Feedback Analytics team can create Touchpoints accounts for your staff.
 1. Continue to edit the Form by adding Form Sections, Questions, and optionally Question Options.
 1. Go back to the Touchpoint and assign the Form to the Touchpoint.
 1. Test the Touchpoint's Form by submitting a response.
-1. View the Touchpoint's Form Submissions.
+1. View the Touchpoint's Form Submissions (at the bottom of the Touchpoints page)
 1. Provide feedback to the Feedback Analytics team about your experience via [GitHub issues](https://github.com/GSA/touchpoints/issues), or by emailing feedback-analytics@gsa.gov.
