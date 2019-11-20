@@ -1,11 +1,12 @@
 Touchpoints can be delivered in a few different ways:
 
-1. Touchpoints hosted 
-1. Modal
-1. Custom button Modal
-1. Inline
+1. On the Touchpoints website
+1. On your Website
+  1. Modal
+  1. Custom button Modal
+  1. Inline
 
-### Touchpoints hosted
+### On the Touchpoints website
 
 By default, a Touchpoint is available via the Touchpoints website.
 The URL to the Touchpoint (eg: https://touchpoints-demo.app.cloud.gov/touchpoints/40/submit) is shared with a user, who clicks on the link, arrives at the Touchpoints site, and completes the form.
