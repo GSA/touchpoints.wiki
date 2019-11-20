@@ -2,9 +2,9 @@ Touchpoints can be delivered in a few different ways:
 
 1. On the Touchpoints website
 1. On your Website
-  1. Modal
-  1. Custom button Modal
-  1. Inline
+    1. Modal
+    1. Custom button Modal
+    1. Inline
 
 ### On the Touchpoints website
 
