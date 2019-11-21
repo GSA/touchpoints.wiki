@@ -2,5 +2,21 @@ For Federal Agencies onboarding to Touchpoints, the following guidance is provid
 Given that Touchpoints includes a Form builder that can be used to create many types of Form instruments,
 the A-11 form must conform to a specific set of requirements as detailed in the [Federal Register A-11 Guidance](https://www.federalregister.gov/documents/2019/07/03/2019-14217/information-collection-improving-customer-experience-implementation-of-section-280-of-omb-circular).
 
+### A-11 Reporting
 
-Tags: A11
+Once a Touchpoint Form is live and accepting Submissions, the Submissions are stored in a database table. This is very standard.
+
+Submissions can be viewed at any time in Touchpoints, and the data can be exported to .CSV for review and analysis.
+
+At the end of the quarterly reporting period, the Touchpoints Team will be in touch immediately after (and within the 2 week reporting window).
+
+In Touchpoints, there are 2 buttons that allow for the exporting of the 2 files required for A-11 reporting:
+
+1. Service Metadata Report (details about the Service)
+1. Service Submission Details Report (a quantitative summary of the 7 questions
+
+Contingent upon an Agency's review, the Touchpoints Team can submit those files to OMB Max, or the Agency can elect to do it on their own.
+
+---
+
+Tags: A11, A-11
