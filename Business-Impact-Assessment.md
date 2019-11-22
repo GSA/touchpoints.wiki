@@ -1,3 +1,5 @@
+# ⚠️ DRAFT ⚠️
+
 ## U.S. General Services Administration
 
 ## Technology Transformation Services
@@ -64,3 +66,68 @@ The current version of the Touchpoints application is live at https://touchpoint
 Touchpoint’s architecture is represented as follows:
 
 ![](./assets/touchpoints-system-architecture.png)
+
+# 3. BIA Data Collection
+
+The Touchpoints application team collected the information in this BIA.  
+No client communication was needed; all pertinent information was gathered internally.
+
+## 3.1 Determine Process and System Criticality
+
+**Step one of the BIA process** - Working with input from users, managers, mission/business process owners, and other internal or external points of contact (POC), identify the specific mission/business processes that depend on or support the information system.
+
+Table 3-1 lists the mission/business processes dependent upon Touchpoints for support.
+
+###### Table 3-1
+
+| Mission/Business Process | Description     |
+|--------------------------|-----------------|
+| Public users can submit feedback | Public users provide feedback based on public services they've experienced | 
+| Users can manage a list of Services | Organization Managers can manage a list of Services |
+| Users can manage a list of Touchpoints | Service Managers can manage a list of Touchpoints |
+| Users can create Forms for customer feedback | **Primary use of Touchpoints.** Forms are displayed at a Touchpoint, which is a defined location within a defined digital public Service. Public users submit feedback on forms. |
+| Users can review feedback Submissions | Service Managers review Submission responses in full. |
+| Users can analyze feedback Submissions | Service Managers can export .CSV files for detailed analysis. |
+| Users can generate CX reports of feedback Submissions | Service Managers can export .CSV files that comply with CX Service Design specification for CX CAP Goal A-11 Reporting. |
+
+## 3.1.1 Identify Outage Impacts and Estimated Downtime
+
+This section identifies and characterizes the types of impact categories that a system disruption is likely to create in addition to those identified by the FIPS 199 impact level, as well as the estimated downtime that the organization can tolerate for a given process. 
+Impact categories should be created and values assigned to these categories in order to measure the level or type of impact a disruption may cause.
+
+##### Outage Impacts
+
+The following impact categories represent important areas for consideration in the event of a disruption or impact.
+
+| Impact Category | Severe | Moderate | Minimal |
+|-----------------|--------|----------|---------|
+| Public users can submit feedback                      | |   | x |
+| Users can manage a list of Services                   | | x |   | 
+| Users can manage a list of Touchpoints                | | x |   |
+| Users can create Forms for customer feedback          | |   | x |
+| Users can review feedback Submissions                 | | x |   |
+| Users can analyze feedback Submissions                | | x |   |
+| Users can generate CX reports of feedback Submissions | | x |   |
+
+The table below summarizes the impact on each mission/business process if Touchpoints were unavailable, based on the following criteria:
+
+### Table 3-1. Mission/Business Impact Category Table
+
+| Mission/Business Process | User Satisfaction | Policy Compliance | Reputational Impact | Impact |
+|--------------------------|-------------------|-------------------|---------------------|--------|
+| Public users can submit feedback                      | Minimal | Moderate | Minimal | Moderate |
+| Users can manage a list of Services                   | Minimal | Minimal  | Minimal | Moderate |
+| Users can manage a list of Touchpoints                | Minimal | Minimal  | Minimal | Minimal  |
+| Users can create Forms for customer feedback          | Minimal | Moderate | Minimal | Moderate |
+| Users can review feedback Submissions                 | Minimal | Moderate | Minimal | Moderate |
+| Users can analyze feedback Submissions                | Minimal | Moderate | Minimal | Moderate |
+| Users can generate CX reports of feedback Submissions | Minimal | Moderate | Minimal | Moderate |
+
+### 3.1.2 Estimated Downtime 
+
+Working directly with mission/business process owners, departmental staff, managers, and other stakeholders, estimate the downtime factors for consideration as a result of a disruptive event.
+
+* **Maximum Tolerable Downtime (MTD).** The MTD represents the total amount of time leaders/managers are willing to accept for a mission/business process outage or disruption and includes all impact considerations. Determining MTD is important because it could leave continuity planners with imprecise direction on (1) selection of an appropriate recovery method, and (2) the depth of detail which will be required when developing recovery procedures, including their scope and content.
+* **Recovery Time Objective (RTO).** RTO defines the maximum amount of time that a system resource can remain unavailable before there is an unacceptable impact on other system resources, supported mission/business processes, and the MTD. Determining the information system resource RTO is important for selecting appropriate technologies that are best suited for meeting the MTD.
+* **Recovery Point Objective (RPO).** The RPO represents the point in time, prior to a disruption or system outage, to which mission/business process data must be recovered (given the most recent backup copy of the data) after an outage.
+
