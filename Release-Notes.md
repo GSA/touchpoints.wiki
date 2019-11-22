@@ -1,6 +1,11 @@
+### Friday, November 22, 2019
+
+`Release 0.8.0`
+* 
+
 ### Friday, November 15, 2019
 
-`Release 0.4.0`
+`Release 0.8.0`
 
 * add GitHub OAuth for non federal users
 * add Spanish support for public forms
