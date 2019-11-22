@@ -182,22 +182,7 @@ the 3 maintenance pages exist as:
 * touchpoints-staging-maintenance-page
 * touchpoints-prod-maintenance-page
 
+---
 
-### Commands
-
-These commands assume we're using Touchpoints' Staging environment,
-with `touchpoints-staging-maintenance` as the Maintenance Page app name,
-and `touchpoints-staging` as the web application app name.
-We're also assuming our Cloud Foundry instance is `app.cloud.gov`.
-Be sure to update your app names and CF instance accordingly.
-
-To create a Maintenance Page, run the following command from the [maintenance repo](https://github.com/gsa/touchpoints-maintenance-page).
-`cf push touchpoints-staging-maintenance -m 64M --no-route`
-
-To toggle a page on
-`cf map-route touchpoints-staging-maintenance app.cloud.gov --hostname touchpoints-staging`
-
-To toggle a page off
-`cf unmap-route touchpoints-staging-maintenance app.cloud.gov --hostname touchpoints-staging`
-Then,
-`cf map-route touchpoints-staging app.cloud.gov --hostname touchpoints-staging`
+See the README at https://github.com/gsa/touchpoints-maintenance-page for information
+about the specific commands to create and use the maintenance page.
