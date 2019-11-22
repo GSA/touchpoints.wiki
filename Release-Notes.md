@@ -1,7 +1,18 @@
 ### Friday, November 22, 2019
 
-`Release 0.8.0`
-* 
+`Release 0.9.0`
+
+* Questions can now be required and are enforced using client-side validation
+* Export 2 .CSV files that conform the CX Service Design specification: 1) Service Metadata and 2) Submission details
+* Inform users that javascript is required for Touchpoints
+* fix: Question Options can now be deleted
+* add styled Maintenance Page
+* enforce numeric values for Touchpoint `anticipated delivery count` and `meaningful response size`
+* cleanups: 
+  * removing hard-code question_text from Form
+  * removing remnants of hard coded forms
+  * remove Form Template references on the Touchpoints. (Form Templating will be revisited)
+  * remove links from /admin Index pages (eg: Touchpoints list now just links to Touchpoints, not the Service and the Form)
 
 ### Friday, November 15, 2019
 
