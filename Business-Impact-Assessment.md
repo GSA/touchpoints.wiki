@@ -3,9 +3,9 @@
   U.S. General Services Administration
   <br>
   Technology Transformation Services
+  <br>
+  Touchpoints
 </h2>
-
-## Touchpoints
 
 ![](https://github.com/GSA/touchpoints/raw/master/app/assets/images/touchpoints-logo-@2x.png?raw=true)
 
