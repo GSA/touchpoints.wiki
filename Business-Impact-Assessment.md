@@ -158,3 +158,27 @@ The following table identifies the resources that compose Touchpoints including 
 #### Table 3-4. System Resource Requirements Table
 
 Reference the [Table 10-2 Software Assets](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit#heading=h.49x2ik5) in the Touchpoints LATO SSP.
+
+A complete list of plugins, extensions, and third party libraries 
+can be reviewed under the Touchpoints repository on Github: https://github.com/gsa/touchpoints.   
+Touchpoints uses a 3rd party dependency scanning service called Snyk to identify CVEs, Versions, and for 3rd party packages and libraries. 
+Access to which can be granted on a need to know basis.
+
+It is assumed that all identified resources support the mission/business processes 
+identified in Section 3.1 unless otherwise stated.
+
+### 3.3 Identify Recovery Priorities for System Resources
+
+The table below lists the order of recovery for Touchpoints resources. 
+The table also identifies the expected time for recovering the resource following a "worst case" (complete rebuild/repair or replacement) disruption.
+
+### Table 3-5. RTO Priority Table
+
+| Priority | System Resource/Component | Recovery Time Objective |
+|----------|---------------------------|-------------------------|
+| Web app  | Web app |  |
+|          | Database |  |
+|          | Database |  |
+|          | Database |  |
+|          | Database |  |
+|          | Database |  |
