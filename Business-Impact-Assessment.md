@@ -35,22 +35,38 @@ Document Prepared by
 
 ## Table of Contents
 
-* 1. Overview
-* 1.1 Purpose
-* 2. System Description
-* 2.1 Touchpoints System Architecture Diagram
-* 3. BIA Data Collection
-* 3.1 Determine Process and System Criticality
-* 3.1.1 Table - Mission/Business Process Description
-* 3.2 Identify Outage Impacts and Estimated Downtime
-* 3.2.1 Table - Outage Impacts
-* 3.2.2 Table - Mission/Business Impact Category Table
-* 3.3 Estimated Downtime
-* 3.3.1 Table - Estimated Downtime Table
-* 3.4 Identify Resource Requirements
-* 3.4.1 Table - System Resource Requirements Table
-* 3.5 Identify Recovery Priorities for System Resources
-* 3.5.1 Table - RTO Priority Table
+1. Overview
+<br>
+1.1 Purpose
+<br>
+2. System Description
+<br>
+2.1 Touchpoints System Architecture Diagram
+<br>
+3. BIA Data Collection
+<br>
+3.1 Determine Process and System Criticality
+<br>
+3.1.1 Table - Mission/Business Process Description
+<br>
+3.2 Identify Outage Impacts and Estimated Downtime
+<br>
+3.2.1 Table - Outage Impacts
+<br>
+3.2.2 Table - Mission/Business Impact Category
+<br>
+3.3 Estimated Downtime
+<br>
+3.3.1 Table - Estimated Downtime
+<br>
+3.4 Identify Resource Requirements
+<br>
+3.4.1 Table - System Resource Requirements
+<br>
+3.5 Identify Recovery Priorities for System Resources
+<br>
+3.5.1 Table - RTO Priority Table
+
 
 ---
 
@@ -80,6 +96,8 @@ Touchpoints is managed and operated by the GSA’s Federal Acquisition Service (
 The current version of the Touchpoints application is live at https://touchpoints.app.cloud.gov.
 
 Touchpoint’s architecture is represented as follows:
+
+## 2.1 Touchpoints System Architecture Diagram
 
 ![](./assets/touchpoints-system-architecture.png)
 
@@ -127,7 +145,7 @@ The following impact categories represent important areas for consideration in t
 
 The table below summarizes the impact on each mission/business process if Touchpoints were unavailable, based on the following criteria:
 
-##### Table 3.2.2 Mission/Business Impact Category Table
+##### Table 3.2.2 Mission/Business Impact Category
 
 | Mission/Business Process | User Satisfaction | Policy Compliance | Reputational Impact | Impact |
 |--------------------------|-------------------|-------------------|---------------------|--------|
@@ -149,7 +167,7 @@ Working directly with mission/business process owners, departmental staff, manag
 
 The table below identifies the MTD, RTO, and RPO (as applicable) for the organizational mission/business processes that rely on Touchpoints. Values for MTDs and RPOs are expected to be specific time frames, identified in hourly increments (i.e., 8 hours, 36 hours, 97 hours, etc.).
 
-##### Table 3.3.1. Estimated Downtime Table
+##### 3.3.1 Table - Estimated Downtime
 
 | Mission/Business Process | MTD | RTO | RPO |
 |--------------------------|-----|-----|-----|
@@ -165,11 +183,11 @@ The estimated downtime objectives mentioned above are performance metrics and ma
 
 Federal Agency customers can use latest downloaded .csv files to fulfill reporting obligations.
 
-### 3.4 Identify Resource Requirements
+## 3.4 Identify Resource Requirements
 
 The following table identifies the resources that compose Touchpoints including hardware, software, and other resources such as data files.
 
-#### Table 3.4.1 System Resource Requirements Table
+###### 3.4.1 Table - System Resource Requirements
 
 Reference the [Table 10-2 Software Assets](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit#heading=h.49x2ik5) in the Touchpoints LATO SSP.
 
@@ -181,12 +199,12 @@ Access to which can be granted on a need to know basis.
 It is assumed that all identified resources support the mission/business processes 
 identified in Section 3.1 unless otherwise stated.
 
-### 3.5 Identify Recovery Priorities for System Resources
+## 3.5 Identify Recovery Priorities for System Resources
 
 The table below lists the order of recovery for Touchpoints resources. 
 The table also identifies the expected time for recovering the resource following a "worst case" (complete rebuild/repair or replacement) disruption.
 
-### Table 3.5.1 RTO Priority Table
+##### 3.5.1 Table - RTO Priority
 
 | Priority | System Resource/Component | Recovery Time Objective |
 |----------|---------------------------|-------------------------|
