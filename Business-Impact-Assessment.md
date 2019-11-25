@@ -138,7 +138,7 @@ The table below identifies the MTD, RTO, and RPO (as applicable) for the organiz
 ### Table 3-3. Estimated Downtime Table
 
 | Mission/Business Process | MTD | RTO | RPO |
-|--------------------------|----------|---------|
+|--------------------------|-----|-----|-----|
 | Public users can submit feedback                      | 48 hours | 24 hours | 24 hours |
 | Users can manage a list of Services                   | 48 hours | 24 hours | 24 hours |
 | Users can manage a list of Touchpoints                | 48 hours | 24 hours | 24 hours |
