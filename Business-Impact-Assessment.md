@@ -176,9 +176,10 @@ The table also identifies the expected time for recovering the resource followin
 
 | Priority | System Resource/Component | Recovery Time Objective |
 |----------|---------------------------|-------------------------|
-| Web app  | Web app |  |
-|          | Database |  |
-|          | Database |  |
-|          | Database |  |
-|          | Database |  |
-|          | Database |  |
+| 1        | Cloud.gov                 | 24 hours                |
+| 2        | Login.gov                 | 24 hours                |
+| 3        | Database                  | 12 hours                |
+| 4        | Web app 1-4               | 4 hours                 |
+| 5        | Redis                     | 6 hours                 |
+| 6        | Amazon S3                 | 12 hours                |
+| 7        | Amazon SES                | 12 hours                |
