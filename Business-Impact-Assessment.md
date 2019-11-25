@@ -1,5 +1,3 @@
-# ⚠️ DRAFT ⚠️
-
 ## U.S. General Services Administration
 
 ## Technology Transformation Services
@@ -10,7 +8,7 @@
 
 # Business Impact Analysis
 
-November 22, 2018
+November 25, 2018
 
 ---
 
@@ -28,15 +26,23 @@ Document Prepared by
 
 | Date       | Description     |     |                             |
 |------------|-----------------|-----|-----------------------------|
-| 2019-11-22 | Initial Version | 0.1 | Ryan Wold, Lynnette Jackson |
+| 2019-11-25 | Initial Version | 0.1 | Ryan Wold, Lynnette Jackson |
 
 ---
 
 ## Table of Contents
 
-1. Overview
-1.1 Purpose
-
+* 1. Overview
+* 1.1 Purpose
+* 2. System Description
+* 3. BIA Data Collection
+* 3.1 Determine Process and System Criticality
+* Table 3.1.1 Mission/Business Process Description
+* 3.1.1 Identify Outage Impacts and Estimated Downtime
+* 3.2 Identify Resource Requirements
+* Table 3.2.1 System Resource Requirements Table
+* 3.3 Identify Recovery Priorities for System Resources
+* Table 3.3.1 RTO Priority Table
 ---
 
 # 1. Overview
@@ -77,9 +83,9 @@ No client communication was needed; all pertinent information was gathered inter
 
 **Step one of the BIA process** - Working with input from users, managers, mission/business process owners, and other internal or external points of contact (POC), identify the specific mission/business processes that depend on or support the information system.
 
-Table 3-1 lists the mission/business processes dependent upon Touchpoints for support.
+Table 3.1.1 lists the mission/business processes dependent upon Touchpoints for support.
 
-###### Table 3-1
+###### Table 3.1.1 Mission/Business Process Description
 
 | Mission/Business Process | Description     |
 |--------------------------|-----------------|
@@ -91,12 +97,12 @@ Table 3-1 lists the mission/business processes dependent upon Touchpoints for su
 | Users can analyze feedback Submissions | Service Managers can export .CSV files for detailed analysis. |
 | Users can generate CX reports of feedback Submissions | Service Managers can export .CSV files that comply with CX Service Design specification for CX CAP Goal A-11 Reporting. |
 
-## 3.1.1 Identify Outage Impacts and Estimated Downtime
+## 3.2 Identify Outage Impacts and Estimated Downtime
 
 This section identifies and characterizes the types of impact categories that a system disruption is likely to create in addition to those identified by the FIPS 199 impact level, as well as the estimated downtime that the organization can tolerate for a given process. 
 Impact categories should be created and values assigned to these categories in order to measure the level or type of impact a disruption may cause.
 
-##### Outage Impacts
+##### Table 3.2.1 Outage Impacts
 
 The following impact categories represent important areas for consideration in the event of a disruption or impact.
 
@@ -112,7 +118,7 @@ The following impact categories represent important areas for consideration in t
 
 The table below summarizes the impact on each mission/business process if Touchpoints were unavailable, based on the following criteria:
 
-### Table 3-1. Mission/Business Impact Category Table
+##### Table 3.2.2 Mission/Business Impact Category Table
 
 | Mission/Business Process | User Satisfaction | Policy Compliance | Reputational Impact | Impact |
 |--------------------------|-------------------|-------------------|---------------------|--------|
@@ -124,7 +130,7 @@ The table below summarizes the impact on each mission/business process if Touchp
 | Users can analyze feedback Submissions                | Minimal | Moderate | Minimal | Moderate |
 | Users can generate CX reports of feedback Submissions | Minimal | Moderate | Minimal | Moderate |
 
-### 3.1.2 Estimated Downtime 
+### 3.3 Estimated Downtime 
 
 Working directly with mission/business process owners, departmental staff, managers, and other stakeholders, estimate the downtime factors for consideration as a result of a disruptive event.
 
@@ -132,11 +138,9 @@ Working directly with mission/business process owners, departmental staff, manag
 * **Recovery Time Objective (RTO).** RTO defines the maximum amount of time that a system resource can remain unavailable before there is an unacceptable impact on other system resources, supported mission/business processes, and the MTD. Determining the information system resource RTO is important for selecting appropriate technologies that are best suited for meeting the MTD.
 * **Recovery Point Objective (RPO).** The RPO represents the point in time, prior to a disruption or system outage, to which mission/business process data must be recovered (given the most recent backup copy of the data) after an outage.
 
----
-
 The table below identifies the MTD, RTO, and RPO (as applicable) for the organizational mission/business processes that rely on Touchpoints. Values for MTDs and RPOs are expected to be specific time frames, identified in hourly increments (i.e., 8 hours, 36 hours, 97 hours, etc.).
 
-### Table 3-3. Estimated Downtime Table
+##### Table 3.3.1. Estimated Downtime Table
 
 | Mission/Business Process | MTD | RTO | RPO |
 |--------------------------|-----|-----|-----|
@@ -152,11 +156,11 @@ The estimated downtime objectives mentioned above are performance metrics and ma
 
 Federal Agency customers can use latest downloaded .csv files to fulfill reporting obligations.
 
-### 3.2 Identify Resource Requirements
+### 3.4 Identify Resource Requirements
 
 The following table identifies the resources that compose Touchpoints including hardware, software, and other resources such as data files.
 
-#### Table 3-4. System Resource Requirements Table
+#### Table 3.4.1 System Resource Requirements Table
 
 Reference the [Table 10-2 Software Assets](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit#heading=h.49x2ik5) in the Touchpoints LATO SSP.
 
@@ -168,12 +172,12 @@ Access to which can be granted on a need to know basis.
 It is assumed that all identified resources support the mission/business processes 
 identified in Section 3.1 unless otherwise stated.
 
-### 3.3 Identify Recovery Priorities for System Resources
+### 3.5 Identify Recovery Priorities for System Resources
 
 The table below lists the order of recovery for Touchpoints resources. 
 The table also identifies the expected time for recovering the resource following a "worst case" (complete rebuild/repair or replacement) disruption.
 
-### Table 3-5. RTO Priority Table
+### Table 3.5.1 RTO Priority Table
 
 | Priority | System Resource/Component | Recovery Time Objective |
 |----------|---------------------------|-------------------------|
