@@ -1,6 +1,9 @@
-## U.S. General Services Administration
 
-## Technology Transformation Services
+<h2>
+  U.S. General Services Administration
+  <br>
+  Technology Transformation Services
+</h2>
 
 ## Touchpoints
 
