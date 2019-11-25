@@ -5,9 +5,9 @@
   Technology Transformation Services
   <br>
   Touchpoints
-  <br>
-  ![](https://github.com/GSA/touchpoints/raw/master/app/assets/images/touchpoints-logo-@2x.png?raw=true)
 </h2>
+
+![](https://github.com/GSA/touchpoints/raw/master/app/assets/images/touchpoints-logo-@2x.png?raw=true)
 
 # Business Impact Analysis
 
