@@ -131,3 +131,30 @@ Working directly with mission/business process owners, departmental staff, manag
 * **Recovery Time Objective (RTO).** RTO defines the maximum amount of time that a system resource can remain unavailable before there is an unacceptable impact on other system resources, supported mission/business processes, and the MTD. Determining the information system resource RTO is important for selecting appropriate technologies that are best suited for meeting the MTD.
 * **Recovery Point Objective (RPO).** The RPO represents the point in time, prior to a disruption or system outage, to which mission/business process data must be recovered (given the most recent backup copy of the data) after an outage.
 
+---
+
+The table below identifies the MTD, RTO, and RPO (as applicable) for the organizational mission/business processes that rely on Touchpoints. Values for MTDs and RPOs are expected to be specific time frames, identified in hourly increments (i.e., 8 hours, 36 hours, 97 hours, etc.).
+
+### Table 3-3. Estimated Downtime Table
+
+| Mission/Business Process | MTD | RTO | RPO |
+|--------------------------|----------|---------|
+| Public users can submit feedback                      | 48 hours | 24 hours | 24 hours |
+| Users can manage a list of Services                   | 48 hours | 24 hours | 24 hours |
+| Users can manage a list of Touchpoints                | 48 hours | 24 hours | 24 hours |
+| Users can create Forms for customer feedback          | 48 hours | 24 hours | 24 hours |
+| Users can review feedback Submissions                 | 48 hours | 24 hours | 24 hours |
+| Users can analyze feedback Submissions                | 48 hours | 24 hours | 24 hours |
+| Users can generate CX reports of feedback Submissions | 48 hours | 24 hours | 24 hours |
+
+The estimated downtime objectives mentioned above are performance metrics and may relate to Service Level Agreements specified in Terms of Service agreements.
+
+Federal Agency customers can use latest downloaded .csv files to fulfill reporting obligations.
+
+### 3.2 Identify Resource Requirements
+
+The following table identifies the resources that compose Touchpoints including hardware, software, and other resources such as data files.
+
+#### Table 3-4. System Resource Requirements Table
+
+Reference the [Table 10-2 Software Assets](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit#heading=h.49x2ik5) in the Touchpoints LATO SSP.
