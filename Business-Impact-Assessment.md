@@ -38,14 +38,20 @@ Document Prepared by
 * 1. Overview
 * 1.1 Purpose
 * 2. System Description
+* 2.1 Touchpoints System Architecture Diagram
 * 3. BIA Data Collection
 * 3.1 Determine Process and System Criticality
-* Table 3.1.1 Mission/Business Process Description
-* 3.1.1 Identify Outage Impacts and Estimated Downtime
-* 3.2 Identify Resource Requirements
-* Table 3.2.1 System Resource Requirements Table
-* 3.3 Identify Recovery Priorities for System Resources
-* Table 3.3.1 RTO Priority Table
+* 3.1.1 Table - Mission/Business Process Description
+* 3.2 Identify Outage Impacts and Estimated Downtime
+* 3.2.1 Table - Outage Impacts
+* 3.2.2 Table - Mission/Business Impact Category Table
+* 3.3 Estimated Downtime
+* 3.3.1 Table - Estimated Downtime Table
+* 3.4 Identify Resource Requirements
+* 3.4.1 Table - System Resource Requirements Table
+* 3.5 Identify Recovery Priorities for System Resources
+* 3.5.1 Table - RTO Priority Table
+
 ---
 
 # 1. Overview
