@@ -17,6 +17,7 @@ November 22, 2018
 Document Prepared by
 
 | Organization Name | GSA/TTS              |
+|-------------------|----------------------|
 | Address Line 1    | 1800 F St            |
 | Address Line 2    | Suite 4100           |
 | City, State Zip   | Washington, DC 20405 |
