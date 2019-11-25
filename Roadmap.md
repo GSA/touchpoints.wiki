@@ -22,9 +22,9 @@ Upcoming work may include:
 
 * `pentest` - Addressing pen-test findings
 * `design` - Improving product usability and self-serve features
-* `dashboard` - Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
-* `notifications` - Enabling email via Amazon SES to send non-PII notification style emails
 * `pra` - Export PRA documents
+* `notifications` - Enabling email via Amazon SES to send non-PII notification style emails
+* `dashboard` - Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
 * `new features` - New Survey models, features, and widgets (thumbs up and down, Uber-style feedback)
 * `sentiment analysis` - Sentiment Analysis
 
