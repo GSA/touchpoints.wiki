@@ -133,3 +133,20 @@ This ensures that every new change will work with the most recent updates to the
 The small size of the team means there is minimal overlap in the areas of the code any one developer is working on, so conflicts are relatively rare.
 In the event that a code change affects the System Security Plan (SSP), 
 the affected control response is updated, and the ISSO and ISSM are alerted to the change by the PM.
+
+# 5. Configuration Management Tools
+
+Touchpoints uses GitHub to manage the product life cycle.  
+This section identifies these tools and their purpose:
+* Git and GitHub – Uses Git to control versions of Touchpoints code. GSA has an organizational account on GitHub, which stores all code repositories for Touchpoints applications. Git and GitHub track code changes at the commit level. Code branches for work in progress are synced to Github at least daily to minimize the risk for lost work.
+
+# 6. Change Workflow
+
+1. Any change/fix/feature is initiated and discussed, during Touchpoints Sprint Planning which can be tracked here in the [Backlog](https://trello.com/c/cXVOKBc9). Every change will have agreed on prioritization and acceptance criteria before work is started and referenced when a Pull Request for any item that is submitted for review.
+1. All configuration change requests must be represented in GitHub.
+1. Steps taken from a Pull Request for any change to application within our Production environment consist of the following workflow:
+  * A continuous integration (CI) server handles automated tests of the committed changes to application code repositories or remote codebases.
+  * That Pull Request is run in CircleCI to ensure tests pass. If tests pass and a Touchpoints PMO or Developer reviews and approves the Pull Request it can be merged into the `develop` branch.
+  * All changes are deployed from the develop branch to staging environment automatically, and manual testing is performed by the Touchpoints PM.
+  * Proposed changes are then discussed within the Touchpoints PMO, any uptime concerns or timing preferences on deployment to production are communicated.
+  * After inter-team communication occurs, code changes can be applied to production. Then, the system is actively monitored and logs are reviewed briefly to ensure there are no visible issues after deployment. If issues exist, changes can be reverted to previous state.
