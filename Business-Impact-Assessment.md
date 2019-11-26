@@ -27,9 +27,9 @@ Document Prepared by
 
 # Document Revision History
 
-| Date       | Description     |     |                             |
-|------------|-----------------|-----|-----------------------------|
-| 2019-11-25 | Initial Version | 0.1 | Ryan Wold, Lynnette Jackson |
+| Version Number | Date       | Description     | Authors                     |
+|----------------|------------|-----------------|-----------------------------|
+| 1.0            | 2019-11-25 | Initial Version | Ryan Wold, Lynnette Jackson |
 
 ---
 
