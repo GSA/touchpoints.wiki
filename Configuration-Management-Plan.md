@@ -10,58 +10,29 @@
 
 # Configuration Management Plan
 
-November 3, 2019
-
 ---
 
 ### Table of Contents
 
-Revision History - (see this repository's git history)
-
-Executive Summary	iii
-
-1	Overview	1
-1.1	Purpose	2
-1.2	Scope	2
-1.3	Program Description	2
-1.4	Reference Documents	2
-1.5	Glossary	2
-2	Configuration Management Roles and Responsibilities	3
-2.1	CM Responsibilities	3
-3	CM Activities	4
-3.1	Configuration Identification	4
-3.1.1	Configuration Item Identification	4
-3.1.2	Configuration Documentation	5
-3.1.3	Product Structure	5
-3.1.4	Product Identification	6
-3.1.5	Naming Conventions	6
-3.1.6	Labeling	6
-3.1.7	Classification Requirements	6
-3.2	Configuration Baseline Management	6
-3.2.1	Functional Baseline	7
-3.2.2	Allocated Baseline	7
-3.2.3	Developmental Baseline	7
-3.2.4	Production/Operational Baseline	8
-3.3	Change Control	8
-3.3.1	Change Management	8
-3.3.2	Communications	9
-3.4	Configuration Status Accounting	9
-3.5	Configuration Auditing	10
-4	Build and Release Management	11
-4.1	Libraries	11
-4.2	Automated Tools	11
-4.3	Version Control	11
-4.4	Build Management	11
-4.5	Version Description Document	11
-5	Reviews	12
-6	Configuration Management Measures	13
+* Revision History
+* Executive Summary
+* 1.0 Introduction
+* 2.0 Configuration Management (CM) Roles and Responsibilities
+* 3.0 CM Items
+* 4.0 Configuration Management Activities
+* 4.1 Common Source Control
+* 4.2 Build Automation
+* 4.3 Test Automation
+* 4.4 Continuous Integration
+* 5.0 Configuration Management Tools
+* 6.0 Change workflow	
 
 ### Revision History
 
 
-| Version Number | Description     | Date       |
-|----------------|-----------------|------------|
-| 1.0            | Initial Version | 2019-11-26 |
+| Version Number | Date       | Description     | Authors                     |
+|----------------|------------|-----------------|-----------------------------|
+| 1.0            | 2019-11-26 | Initial Version | Ryan Wold, Lynnette Jackson |
 
 # Executive Summary
 
@@ -70,7 +41,7 @@ Configuration Management (CM) is a uniform practice for managing changes in soft
 The CM plan should be produced as part of the project planning phase of the Solutions Lifecycle (SLC). 
 The CM activities should continue throughout the life of the delivered end-product, and therefore, at the project’s end, the adopted approach should be transferable to the organization responsible for operational maintenance. The executive summary should be an overview of the CM plan, highlighting the major points of each section in the plan. 
 
-# 1. Introduction
+# 1.0 Introduction
 
 Touchpoints is a government wide service provided by the Office of Products and Programs, of the General Services Administration. 
 The core service is run on Cloud.gov. 
@@ -78,13 +49,13 @@ Touchpoints PMO uses Agile development methodologies, and this configuration man
 
 This CM Plan documents Touchpoints' development processes, configuration management policies and practices, roles and responsibilities, and the tools used to support these workflows.
 
-# 2. Configuration Management (CM) Roles and Responsibilities
+# 2.0 Configuration Management (CM) Roles and Responsibilities
 
 * Program Management Office (PMO) – serves as Product Owner (PO) and is collectively responsible for the system’s operation and maintenance. The PMO sets development priorities, reviews and approves all requested changes prior to development, and gives final approval prior to changes being pushed to production. The PO also performs acceptance testing for user-facing changes and deployment scheduling.
 * Developers – create code changes and tests, provide code reviews, and prepare Pull Requests for deployment after changes have been accepted/approved. Developers also perform acceptance testing for back-end changes.
 * System Administrators – deploy code changes to production.
 
-# 3. CM Items
+# 3.0 CM Items
 
 The entire Touchpoints system should be under configuration management throughout the Software Development Lifecycle (SDLC): 
 
@@ -99,7 +70,7 @@ This CM Plan describes policies and practices for common source control, build a
 All changes must be reflected in GitHub. 
 As an agile team, all development cycles are incremental, there is no final push to production followed by a maintenance phase, as in waterfall style software development.
 
-# 4. Configuration Management Activities
+# 4.0 Configuration Management Activities
 
 ## 4.1 Common Source Control
 
@@ -134,13 +105,13 @@ The small size of the team means there is minimal overlap in the areas of the co
 In the event that a code change affects the System Security Plan (SSP), 
 the affected control response is updated, and the ISSO and ISSM are alerted to the change by the PM.
 
-# 5. Configuration Management Tools
+# 5.0 Configuration Management Tools
 
 Touchpoints uses GitHub to manage the product life cycle.  
 This section identifies these tools and their purpose:
 * Git and GitHub – Uses Git to control versions of Touchpoints code. GSA has an organizational account on GitHub, which stores all code repositories for Touchpoints applications. Git and GitHub track code changes at the commit level. Code branches for work in progress are synced to Github at least daily to minimize the risk for lost work.
 
-# 6. Change Workflow
+# 6.0 Change Workflow
 
 1. Any change/fix/feature is initiated and discussed, during Touchpoints Sprint Planning which can be tracked here in the [Backlog](https://trello.com/c/cXVOKBc9). Every change will have agreed on prioritization and acceptance criteria before work is started and referenced when a Pull Request for any item that is submitted for review.
 1. All configuration change requests must be represented in GitHub.
