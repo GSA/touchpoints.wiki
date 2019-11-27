@@ -1,5 +1,14 @@
 ### Friday, November 22, 2019
 
+`Release 0.11.0`
+
+* Add QuestionOption.value for radio buttons, dropdowns, and check boxes
+* Add Character limit for text area and inputs
+* Remove PRA Contacts
+* Cache Touchpoints to reduce database calls
+
+### Friday, November 22, 2019
+
 `Release 0.9.0`
 
 * Questions can now be required and are enforced using client-side validation
