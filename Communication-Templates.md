@@ -1,7 +1,7 @@
-The purpose of this page is track common Communications from the Touchpoints team.
-The templates can and should be modified per each Customer as deemed appropriate.
+The purpose of this page is track common communications from the Touchpoints team.
+The templates can and should be modified per each customer as deemed appropriate.
 
-### Leads
+### Inbound Leads
 For response to inquiries about Touchpoints from non-HISP agencies, non-government entities, etc before the first wave of A-11 surveys is deployed. If they respond with interest in getting email updates in future, please add them to this [document](https://docs.google.com/spreadsheets/d/1SDoqVcPTSSNQX46HEBzTTilcm_GHDgjhoFVg2xKlEH4/edit#gid=610254717).
 
 ###### Copy
@@ -17,17 +17,18 @@ Would you like to be added to a list of folks receiving updates on Touchpoints m
 
 - {{Lauren}}
 
+***
 
 ### Onboarding
 
 * Coming soon
 
+***
+
 ### Demo email
 
 ###### Audience: Federal agencies that have requested more information about Touchpoints
-
 ###### Subject: Your Touchpoints demo
-
 ###### Create a Google Calendar event
 
 Invite 1) the CX Lead (as required) and 2) any team members (as optional). Also invite the Touchpoints team (as optional).
@@ -44,29 +45,54 @@ Hi {{Abe Lincoln}},
 
 I sent an invite for {{tomorrow}} at {{1:30pm EST}} to walk through Touchpoints.
 
-I plan to share my screen via Google Hangouts. If Hangouts does not work for your agency, please let me know an alternative.
-During the [Demo](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment), we will walk through creating a Touchpoint for the A-11 form and what a public Submission looks like for staff who are managing Customer feedback.
+I plan to share my screen via Google Hangouts. If Hangouts does not work for your agency, please let me know an alternative video chat that works for you.
+During the [Demo](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment), we will walk through creating a Touchpoint for the A-11 form and what a public Submission looks like for staff who are managing Customer Feedback.
 
 If you have any questions at all, please let me know.
 
 - {{Ryan}}
 
+***
 
-### PRA Document Ready for Approval Notification email
+### Notification email: PRA Document Ready for Approval
 
-###### Audience: Customers using TP's A-11 Form under GSA's Generic Clearance
-
+###### Audience: Customers using TP's A-11 Form under GSA's Generic PRA Clearance
 ###### Subject: Please approve your Touchpoints Survey PRA Documentation 
-
+###### Attachment: {{touchpoint_name}}: A-11 PRA Supporting Statement.docx
 ###### Copy
 
 Hello {{Rosa}},
 
-Please review and respond with approval of the attached Supporting Statement document. This document will be submitted for OIRA review under [GSA's Generic A-11 Clearance](https://www.reginfo.gov/public/do/PRAViewIC?ref_nbr=201911-3090-002&icID=238359). This document has been generated based on information you configured on your Touchpoint A-11 Survey, {{touchpoint_name}} {{link_to_touchpoint_page}}.
+Please review and respond with approval of the attached PRA Supporting Statement, which will be submitted on your behalf to OIRA for review under [GSA's Generic A-11 Clearance](https://www.reginfo.gov/public/do/PRAViewIC?ref_nbr=201911-3090-002&icID=238359). This document was generated based on information entered in your {{touchpoint_name}} A-11 survey configuration here: {{link_to_touchpoint_page}}.
 
-The review process takes approximately 1 week from submission. The Touchpoints team will coordinate resolution of any issues raised by OIRA. Once OIRA approves the Supporting Statement, we'll send you the link to the approved document on the Federal Register for your records, and let you know it's okay to make your survey available to respondents. 
+The review process takes approximately 1 week from submission. The Touchpoints team will coordinate resolution of any issues raised by OIRA. Once OIRA approves your survey for use, we'll send you the corresponding Federal Register link for your records. At that time, it will be okay to make your survey publicly available to respondents. 
 
 **Note that any changes made to the form questions after this approval will require a new review by OIRA.**
 
 Thank you,
 - {{Dominique}}
+
+***
+
+### Notification email: A-11 Survey has been approved
+
+###### Audience: Customers using TP's A-11 Form under GSA's Generic PRA Clearance
+###### Subject: Good news! Your Touchpoints survey is PRA-approved
+###### Attachment: {{touchpoint_name}}: A-11 PRA Supporting Statement.docx
+###### Copy
+
+Hello {{Rosa}},
+
+Your Touchpoints survey, {{touchpoint_name}}, has been approved by OIRA.
+Here's the link for your records: {{link_to_Federal_register}}.
+ 
+The Touchpoints team will contact you 6 months prior to the expiration of this approval on {{omb_expiration_date}} to review and renew your survey's PRA approval. 
+
+You may now share your survey publicly with respondents.
+
+**Note that any changes made to the form after this approval will require a new review by OIRA.**
+
+Please don't hesitate to contact us with any questions [feedback-analytics@gsa.gov](mailto:feedback-analytics@gsa.gov).
+
+Thank you,
+{{Ryan}}
