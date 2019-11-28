@@ -24,7 +24,9 @@ Would you like to be added to a list of folks receiving updates on Touchpoints m
 
 ### Demo email
 
-#### Audience: Federal agencies that have requested more information about Touchpoints
+###### Audience: Federal agencies that have requested more information about Touchpoints
+
+###### Subject: Your Touchpoints demo
 
 ###### Create a Google Calendar event
 
@@ -52,9 +54,9 @@ If you have any questions at all, please let me know.
 
 ### PRA Document Ready for Approval Notification email
 
-#### Audience: Customers using TP's A-11 Form under GSA's Generic Clearance
+###### Audience: Customers using TP's A-11 Form under GSA's Generic Clearance
 
-#### Subject: Please approve your Touchpoints Survey PRA Documentation 
+###### Subject: Please approve your Touchpoints Survey PRA Documentation 
 
 ###### Copy
 
@@ -67,4 +69,4 @@ The review process takes approximately 1 week from submission. The Touchpoints t
 **Note that any changes made to the form questions after this approval will require a new review by OIRA.**
 
 Thank you,
-{{Dominique}}
+- {{Dominique}}
