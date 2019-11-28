@@ -84,7 +84,7 @@ Thank you,
 Hello `{{Rosa}}`,
 
 Your Touchpoints survey, `{{touchpoint_name}}`, has been approved by OIRA.
-Here's the link for your records: {{link_to_Federal_register}}.
+Here's the link for your records: `{{link_to_Federal_register}}`.
  
 The Touchpoints team will contact you 6 months prior to the expiration of this approval on `{{omb_expiration_date}}` to review and renew your survey's PRA approval. 
 
