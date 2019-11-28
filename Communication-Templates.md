@@ -6,7 +6,7 @@ For response to inquiries about Touchpoints from non-HISP agencies, non-governme
 
 ###### Copy
 
-Hello {{Betsy}},
+Hello `{{Betsy}}`,
 
 Thank you for your inquiry about Touchpoints.
 We're in the pre-launch stage currently, completing review processes for regulatory compliance. 
@@ -15,7 +15,7 @@ The first wave of surveys will be launching with a small group of customers in O
 
 Would you like to be added to a list of folks receiving updates on Touchpoints moving forward?
 
-- {{Lauren}}
+- `{{Lauren}}`
 
 ***
 
@@ -41,16 +41,16 @@ Agenda for the Calendar event:
 
 ###### Copy
 
-Hi {{Abe Lincoln}},
+Hi `{{Abe Lincoln}}`,
 
-I sent an invite for {{tomorrow}} at {{1:30pm EST}} to walk through Touchpoints.
+I sent an invite for `{{tomorrow}}` at `{{1:30pm EST}}` to walk through [Touchpoints](https://touchpoints.digital.gov).
 
 I plan to share my screen via Google Hangouts. If Hangouts does not work for your agency, please let me know an alternative video chat that works for you.
 During the [Demo](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment), we will walk through creating a Touchpoint for the A-11 form and what a public Submission looks like for staff who are managing Customer Feedback.
 
 If you have any questions at all, please let me know.
 
-- {{Ryan}}
+- `{{Ryan}}`
 
 ***
 
@@ -61,16 +61,16 @@ If you have any questions at all, please let me know.
 ###### Attachment: {{touchpoint_name}}: A-11 PRA Supporting Statement.docx
 ###### Copy
 
-Hello {{Rosa}},
+Hello `{{Rosa}}`,
 
-Please review and respond with approval of the attached PRA Supporting Statement, which will be submitted on your behalf to OIRA for review under [GSA's Generic A-11 Clearance](https://www.reginfo.gov/public/do/PRAViewIC?ref_nbr=201911-3090-002&icID=238359). This document was generated based on information entered in your {{touchpoint_name}} A-11 survey configuration here: {{link_to_touchpoint_page}}.
+Please review and respond with approval of the attached PRA Supporting Statement, which will be submitted on your behalf to OIRA for review under [GSA's Generic A-11 Clearance](https://www.reginfo.gov/public/do/PRAViewIC?ref_nbr=201911-3090-002&icID=238359). This document was generated based on information entered in your `{{touchpoint_name}}` A-11 survey configuration here: `{{link_to_public_touchpoint_page}}`.
 
 The review process takes approximately 1 week from submission. The Touchpoints team will coordinate resolution of any issues raised by OIRA. Once OIRA approves your survey for use, we'll send you the corresponding Federal Register link for your records. At that time, it will be okay to make your survey publicly available to respondents. 
 
 **Note that any changes made to the form questions after this approval will require a new review by OIRA.**
 
 Thank you,
-- {{Dominique}}
+- `{{Dominique}}`
 
 ***
 
@@ -81,12 +81,12 @@ Thank you,
 ###### Attachment: {{touchpoint_name}}: A-11 PRA Supporting Statement.docx
 ###### Copy
 
-Hello {{Rosa}},
+Hello `{{Rosa}}`,
 
-Your Touchpoints survey, {{touchpoint_name}}, has been approved by OIRA.
+Your Touchpoints survey, `{{touchpoint_name}}`, has been approved by OIRA.
 Here's the link for your records: {{link_to_Federal_register}}.
  
-The Touchpoints team will contact you 6 months prior to the expiration of this approval on {{omb_expiration_date}} to review and renew your survey's PRA approval. 
+The Touchpoints team will contact you 6 months prior to the expiration of this approval on `{{omb_expiration_date}}` to review and renew your survey's PRA approval. 
 
 You may now share your survey publicly with respondents.
 
@@ -95,4 +95,4 @@ You may now share your survey publicly with respondents.
 Please don't hesitate to contact us with any questions [feedback-analytics@gsa.gov](mailto:feedback-analytics@gsa.gov).
 
 Thank you,
-- {{Ryan}}
+- `{{Ryan}}`
