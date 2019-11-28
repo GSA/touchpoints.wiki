@@ -24,6 +24,8 @@ Would you like to be added to a list of folks receiving updates on Touchpoints m
 
 ### Demo email
 
+#### Audience: Federal agencies that have requested more information about Touchpoints
+
 ###### Create a Google Calendar event
 
 Invite 1) the CX Lead (as required) and 2) any team members (as optional). Also invite the Touchpoints team (as optional).
@@ -41,8 +43,28 @@ Hi {{Abe Lincoln}},
 I sent an invite for {{tomorrow}} at {{1:30pm EST}} to walk through Touchpoints.
 
 I plan to share my screen via Google Hangouts. If Hangouts does not work for your agency, please let me know an alternative.
-At tomorrow's [Demo](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment), we will walk through creating a Touchpoint for the A-11 form and what a public Submission looks like for staff who are managing Customer feedback.
+During the [Demo](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment), we will walk through creating a Touchpoint for the A-11 form and what a public Submission looks like for staff who are managing Customer feedback.
 
 If you have any questions at all, please let me know.
 
 - {{Ryan}}
+
+
+### PRA Document Ready for Approval Notification email
+
+#### Audience: Customers using TP's A-11 Form under GSA's Generic Clearance
+
+#### Subject: Please approve your Touchpoints Survey PRA Documentation 
+
+###### Copy
+
+Hello {{Rosa}},
+
+Please review and respond with approval of the attached Supporting Statement document. This document will be submitted for OIRA review under [GSA's Generic A-11 Clearance](https://www.reginfo.gov/public/do/PRAViewIC?ref_nbr=201911-3090-002&icID=238359). This document has been generated based on information you configured on your Touchpoint A-11 Survey, {{touchpoint_name}} {{link_to_touchpoint_page}}.
+
+The review process takes approximately 1 week from submission. The Touchpoints team will coordinate resolution of any issues raised by OIRA. Once OIRA approves the Supporting Statement, we'll send you the link to the approved document on the Federal Register for your records, and let you know it's okay to make your survey available to respondents. 
+
+**Note that any changes made to the form questions after this approval will require a new review by OIRA.**
+
+Thank you,
+{{Dominique}}
