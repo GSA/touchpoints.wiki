@@ -20,6 +20,10 @@ In Touchpoints, there are 2 buttons that allow for the exporting of the 2 files 
 
 Contingent upon an Agency's review, the Touchpoints Team can submit those files to OMB Max, or the Agency can elect to do it on their own.
 
+### Other PRA Guidance
+
+* Start here: https://pra.digital.gov/do-i-need-clearance/
+
 ---
 
 Tags: A11, A-11
