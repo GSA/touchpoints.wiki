@@ -1,3 +1,11 @@
+### Friday, December 6, 2019
+
+`Release 0.12.0`
+
+* Fix Form Copy feature
+* Hide text character counter if character limit is set
+* Fix Question Option Value
+
 ### Friday, November 22, 2019
 
 `Release 0.11.0`
