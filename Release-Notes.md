@@ -1,3 +1,9 @@
+### Friday, December 13, 2019
+
+* Add User email Notifications, but keep them disabled for now while email is setup
+* change .remove() call due to IE11 incompatibility
+* add USWDS style footer to Form
+
 ### Friday, December 6, 2019
 
 `Release 0.12.0`
