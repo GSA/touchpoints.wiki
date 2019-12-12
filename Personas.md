@@ -16,39 +16,40 @@ Generally, Personas are a place to collect and display information related to us
 * Manage Form Templates
 * Inactivate Users
 
-##### Organization Manager - User who manages an Organization, and its Services and Touchpoints
+##### Organization Manager - User who manages an Organization and its Touchpoints
 
-* Manage Services and Touchpoints for an Organization
-* Assigns Service Managers and Submissions Viewers to Services
+* Manage an Organization
+* Manage Touchpoints for an Organization
+* Assigns Touchpoints Managers and Submissions Viewers to Touchpoints
 
-##### Service Manager - User who manages one or more Services and Touchpoints
+##### Touchpoint Manager - User who manages one or more Touchpoints
 
-* Manage an Organization's Services, Touchpoints, Submissions.
+* Manage an Organization's Touchpoints and Submissions.
 
 Roles include: 1) .gov Webmaster
 
 ##### Submission Viewer
 
-* Read-only access to a Service and its Touchpoints, Submissions
+* Read-only access to a Touchpoints and its Submissions
 
 ##### Public users
 
-* a non logged-in public user who uses a .gov website to access and or complete a Touchpoint for a Service
+* a non logged-in public user who uses a .gov website to access and or complete a Touchpoint
 
 ---
 
 ### Assumptions
 
 * Users can only belong to 1 Organization at a time
-* A User can only be added to a Service that belongs to the same Organization as the User
+* A User can only be added to a Touchpoint that belongs to the same Organization as the User
 
 ### How do Personas map to Roles & [Permissions](PERMISSIONS.md)?
 
 * Admin has `admin` flag set
 * Organization Manager has `organization_manager` flag set, and permissions apply for the Organization the user belongs to
-* Webmaster & Service Manager & Submission Viewer can login and do not have `admin` flag set
-* Service Manager can login and has `ServiceManager` relation in a `UserService` record
-* Submission Viewer can login and has `SubmissionViewer` relation in a `UserService` record
+* Webmaster & Touchpoint Manager & Submission Viewer can login and do not have `admin` flag set
+* Touchpoint Manager can login and has `TouchpointManager` relation in a `UserRole` record
+* Submission Viewer can login and has `SubmissionViewer` relation in a `UserRole` record
 * Public users do not login
 
 ---
