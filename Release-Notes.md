@@ -1,4 +1,22 @@
+### Friday, December 27, 2019
+
+Releases: `0.14.0`, `0.15.0`
+
+* Remove Services navigation and paths. `/admin/services` no longer exists. Touchpoints are no longer required to belong to a Service.
+* Service Manager permissions are now replaced with Touchpoint Manager permissions on the Touchpoint.
+* UserRoles has replaced the UserService permissions table
+* Any user can create a Touchpoint and a Form
+* A user who creates a Form is the Form's "owner"
+* Touchpoint is now marked as a HISP, instead of the Service
+* A Form can be marked as a Template by an Admin. Forms that are Templates can be viewed and copied by all users.
+* Form Templates scaffold removed
+* Programs scaffold removed
+
+Known issue: Touchpoint Managers cannot yet edit another user's Form, even if they are a Touchpoint Manager on the Touchpoint the Form belongs to. The owner of the Form must make the updates for now. Update coming soon.
+
 ### Friday, December 13, 2019
+
+`Release 0.13.0`
 
 * Add User email Notifications, but keep them disabled for now while email is setup
 * change .remove() call due to IE11 incompatibility
