@@ -1,3 +1,5 @@
+This page covers common terminology and concepts used when interacting with Touchpoints, which is designed to support Customer Experience via Service Design.
+
 ### Organizational Mapping & Service Design
 
 * Organization - a .gov Agency
