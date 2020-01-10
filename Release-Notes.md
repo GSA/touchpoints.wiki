@@ -1,3 +1,16 @@
+### Friday, January 10, 2020
+
+Releases: `0.16.0`, `0.17.0, 0.18.0`
+
+* redesign touchpoint page
+* add "State" to each Touchpoint (in development, pra sumbmitted, approved, denied, live, archived)
+* deactivate users from Login.gov
+* download CSV's asynchronously
+* unflag a Response
+* start to move toward "Responses" over "Submissions"
+* improve style namespacing to avoid style collisions on websites that embed a Touchpoint
+* add a Favicon
+
 ### Friday, December 27, 2019
 
 Releases: `0.14.0`, `0.15.0`
