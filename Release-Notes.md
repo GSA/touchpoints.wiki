@@ -1,6 +1,6 @@
 ### Friday, January 10, 2020
 
-Releases: `0.16.0`, `0.17.0, 0.18.0`
+Releases: `0.16.0`, `0.17.0`, `0.18.0`
 
 * redesign touchpoint page
 * add "State" to each Touchpoint (in development, pra sumbmitted, approved, denied, live, archived)
