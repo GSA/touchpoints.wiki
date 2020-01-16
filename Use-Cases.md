@@ -14,19 +14,16 @@ are not available for public Users.
 
 * System Administrator can manage (CRUD) Organizations
 * System Administrator can manage Users
-* System Administrator can manage Programs
 * System Administrator can manage Services
 * System Administrator can manage Touchpoints
-* System Administrator can manage PRA Contacts
 * System Administrator can manage Form Templates
-* System Administrator can perform all the functions of a Webmaster, Service Manager, and Submission Viewer
-* Webmaster can modify Triggering in Google Tag Manager
+* System Administrator can perform all the functions of a Webmaster, Touchpoints Manager, and Submission Viewer
 
 ### Organization Manager `organization_manager`
 
 * Organization Manager can manage an Organization
-* Organization Manager can create a Service
-* Organization Manager can add another User from the same Organization to a Service
+* Organization Manager can create a Touchpoint
+* Organization Manager can add another User from the same Organization to a Touchpoint
 
 ### Webmaster `service_manager`
 
@@ -35,23 +32,16 @@ are not available for public Users.
 * [outside Touchpoints] Webmaster can verify the Embed Code is working
 * Webmaster to deploy website with Touchpoints embed code
 
-### Service Manager `service_manager`
+### Touchpoint Manager `service_manager`
 
-* Service Manager can edit an existing Service
-* Service Manager can add another User from the same Organization as a Service Manager to a Service
-* Service Manager can add another User from the same Organization as a Submission Viewer to a Service
-* Service Manager can remove other Service Managers and Submissions Viewers from a Service
+* Touchpoint Manager can edit an existing Touchpoint
+* Touchpoint Manager can add another User from the same Organization as a Touchpoint Manager to a Touchpoint
+* Touchpoint Manager can add another User from the same Organization as a Submission Viewer to a Touchpoint
+* Touchpoint Manager can remove other Touchpoint Managers and Submissions Viewers from a Touchpoint
 
-Within the scope a Service:
-
-* Service Manager can create a Touchpoint
-* Service Manager can edit a Touchpoint
-* Service Manager can destroy a Touchpoint
-
-* Service Manager can see a Submission
-* Service Manager is notified via email when a Submission is created
-* [outside Touchpoints] Service Manager to deploy Touchpoints URL via tool of choice
-* Service Manager can flag a Submission
+* Touchpoint Manager can see a Submission
+* Touchpoint Manager is notified via email when a Submission is created
+* [outside Touchpoints] Touchpoint Manager to deploy Touchpoints URL via tool of choice
 
 ### Submission Viewer `submission_viewer`
 
@@ -72,8 +62,8 @@ Within the scope a Service:
 A Public user does not login.
 
 * Public User visits a public Touchpoints URL
-* Public User experiences a Touchpoint delivered to a page via Google Tag Manager
+* Public User experiences a Touchpoint delivered to an external website, via javascript
   * Public User clicks a tab to see a Touchpoint
     * or Public User clicks a button to see a Touchpoint
     * or Public User *somehow triggers* an event to see a Touchpoint
-* Public User creates a Submission via a Touchpoint Form
+* Public User creates a Response via a Touchpoint Form
