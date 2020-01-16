@@ -7,7 +7,7 @@ are not available for public Users.
 
 ### General User with Account
 
-* A .gov or .mil staffer for an Organization existing in Touchpoints can create an Account
+* A .gov or .mil employee for an Organization existing in Touchpoints can create an Account
 * User with a Touchpoints Account can login
 
 ### System Administrator
