@@ -4,7 +4,7 @@ to support Customer Experience for federal agencies and their CX staff.
 
 An account at the [Login.gov "Integration"](https://int.identitysandbox.gov) environment is required to log into the Touchpoints Demo environment.
 
-The Touchpoints Demo Environment is available at https://touchpoints-demo.app.cloud.gov.
+The Touchpoints Demo Environment is available at https://touchpoints-demo.app.cloud.gov/index.
 
 ⚠️ The data in Demo environment may be refreshed (deleted) at any given time. The environment is only for testing and feedback and is not to be used for Production purposes. ⚠️ 
 
