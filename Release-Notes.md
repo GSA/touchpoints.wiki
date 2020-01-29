@@ -1,6 +1,14 @@
+### Friday, January 31, 2020
+
+Release 0.20.0
+
+* update copy from "Submission" to "Responses"
+* add Admin Program Reporting figures, for weekly reporting
+* use 8-character UUID for Touchpoints, instead of integer IDs
+
 ### Friday, January 10, 2020
 
-Releases: `0.16.0`, `0.17.0`, `0.18.0`
+Releases: `0.16.0`, `0.17.0`, `0.18.0`, `0.19.0`
 
 * redesign touchpoint page
 * add "State" to each Touchpoint (in development, pra sumbmitted, approved, denied, live, archived)
