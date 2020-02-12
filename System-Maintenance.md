@@ -5,6 +5,8 @@ are inherited by the product team.
 Tasks are split out by how often the task recurs.
 Tasks should be assigned an owner.
 
+Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdceee0ca40319fd20233f48f5a88), provided by Uptrends.
+
 ## Weekly
 
 * Review New Relic statistics for errors and performance issues. Backlog findings.
