@@ -1,10 +1,11 @@
 ### Friday, February 14, 2020
 
-Release 0.22.0, 0.23.0, 0.24.0
+Release 0.22.0, 0.23.0, 0.24.0, 0.25.0
 
 * Consolidate Touchpoints and Forms
   * Support legacy routes
   * Migrate Touchpoint Managers to Form Managers
+  * Enable Form `publish` button
 
 ### Friday, January 31, 2020
 
