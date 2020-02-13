@@ -1,6 +1,14 @@
+### Friday, January 14, 2020
+
+Release 0.22.0, 0.23.0, 0.24.0
+
+* Consolidate Touchpoints and Forms
+  * Support legacy routes
+  * Migrate Touchpoint Managers to Form Managers
+
 ### Friday, January 31, 2020
 
-Release 0.20.0
+Release 0.20.0, 0.21.0
 
 * update copy from "Submission" to "Responses"
 * add Admin Program Reporting figures, for weekly reporting
