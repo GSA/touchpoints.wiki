@@ -28,4 +28,5 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 
 ## Ad-hoc
 
+* With each commit to `master`, document [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
 * Respond to system issues/outages
