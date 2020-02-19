@@ -1,6 +1,15 @@
+### Friday, February 21, 2020
+
+Releases `0.26.0`, `0.27.0`
+
+* Improve Login.gov authentication flow
+* Forms with Responses can not be deleted. To delete a Form, delete each of its Responses first.
+* Admin can view System Events for audit purposes.
+* Ensure User Roles are deleted if a User or a Form is deleted.
+
 ### Friday, February 14, 2020
 
-Release 0.22.0, 0.23.0, 0.24.0, 0.25.0
+Releases `0.22.0`, `0.23.0`, `0.24.0`, 0.25.0
 
 * Consolidate Touchpoints and Forms
   * Support legacy routes
@@ -9,7 +18,7 @@ Release 0.22.0, 0.23.0, 0.24.0, 0.25.0
 
 ### Friday, January 31, 2020
 
-Release 0.20.0, 0.21.0
+Releases `0.20.0`, `0.21.0`
 
 * update copy from "Submission" to "Responses"
 * add Admin Program Reporting figures, for weekly reporting
@@ -46,7 +55,7 @@ Known issue: Touchpoint Managers cannot yet edit another user's Form, even if th
 
 ### Friday, December 13, 2019
 
-`Release 0.13.0`
+Release `0.13.0`
 
 * Add User email Notifications, but keep them disabled for now while email is setup
 * change .remove() call due to IE11 incompatibility
@@ -54,7 +63,7 @@ Known issue: Touchpoint Managers cannot yet edit another user's Form, even if th
 
 ### Friday, December 6, 2019
 
-`Release 0.12.0`
+Release `0.12.0`
 
 * Fix Form Copy feature
 * Hide text character counter if character limit is set
