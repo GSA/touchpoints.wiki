@@ -17,12 +17,11 @@ and the Feedback Analytics team can create Touchpoints accounts for your staff.
 
 ## Demo Workflow
 
-1. Login to [Touchpoints Demo environment](https://touchpoints-demo.app.cloud.gov).
-1. Create a Touchpoint.
-1. Create a Form.
-1. Edit the Touchpoint's Form (title, instructions, question text).
+1. Login to [Touchpoints Demo environment](https://touchpoints-demo.app.cloud.gov). As a .gov staff user, you will arrive at /admin.
+  * Note: This will require a Login.gov Sandbox account.
+1. Create a Form; by copying a template or creating a Form and its Questions from scratch.
+1. Edit the Form (title, instructions, question text).
 1. Continue to edit the Form by adding Form Sections, Questions, and optionally Question Options.
-1. Go back to the Touchpoint and assign the Form to the Touchpoint.
-1. Test the Touchpoint's Form by submitting a response.
-1. View the Touchpoint's Form Responses (at the bottom of the Touchpoints page)
+1. Test the Form by submitting a response.
+1. View the Form Responses (at the bottom of the Forms page)
 1. Provide feedback to the Feedback Analytics team about your experience via [GitHub issues](https://github.com/GSA/touchpoints/issues), or by emailing feedback-analytics@gsa.gov.
