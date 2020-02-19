@@ -10,7 +10,7 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 ## Weekly
 
 * Review New Relic statistics for errors and performance issues. Backlog findings.
-* Update Data Portfolio summary with key statistics
+* Update [Data Portfolio summary](https://docs.google.com/spreadsheets/d/1ycx8Fu7qMBAX8WBnkeL6PqwXfGS9iA_xcChbQzPZJoM/edit?ts=5c9a3f0c#gid=1291299776) with [key statistics](https://touchpoints.app.cloud.gov/admin)
 
 ## Monthly
 
@@ -28,4 +28,5 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 
 ## Ad-hoc
 
+* With each commit to `master`, document [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
 * Respond to system issues/outages

@@ -18,20 +18,20 @@ Any staff currently responsible for surveying *   customers or other stakeholder
   * optional: Can you use Google Hangouts or Zoom (or other?) for screen-sharing & demos?
 
 Please fill in and edit the table below,
-adding all Stakeholders and intended Touchpoints
-users to the table below. Be sure to indicate the authorized staffperson's Role for the Project,
+adding all Stakeholders and intended Touchpoints users to the table below. 
+Indicate the authorized staffperson's Role for the Project,
 as well as permissions-related Role in Touchpoints.
 
 | Name | Email | Role in Project |  Role in Touchpoints |
 |---|---|---|---|
 |   |   |   | Organization Manager |
-|   |   |   | Service Manager  |
-|   |   |   | Submission Viewer |
+|   |   |   | Form Manager  |
+|   |   |   | Response Viewer |
 |   |   | stakeholder | n/a |
 
 See the following for more information on
-[Personas](https://github.com/GSA/touchpoints/blob/master/docs/PERSONAs.md) and
-[Permissions](https://github.com/GSA/touchpoints/blob/master/docs/PERMISSIONS.md)
+[Personas](https://github.com/GSA/touchpoints/wiki/Personas) and
+[Permissions](https://github.com/GSA/touchpoints/wiki/Permissions)
 
 ### Anticipated Usage
 
@@ -51,7 +51,7 @@ Have you identified a Service to add a Touchpoint to? Or, are you already survey
 
 ### Delivery Channels
 
-Are you delivering your Survey via the web, email, or both?
+Are you delivering your survey via the web, email, or both?
 
 * Which Service Channels do you plan on using Touchpoints Surveys for?  
 * What is the traffic volume of each service channel?
