@@ -18,7 +18,11 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 
 ## Rolling 90 day window
 
-* De-activate inactive accounts
+* De-activate users who haven't logged in within 3 months
+
+## Every 6 months
+
+* Rotate certs
 
 ## Annually
 
@@ -30,3 +34,5 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 
 * With each commit to `master`, document [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
 * Respond to system issues/outages
+* De-activate users from Login.gov (Login.gov notifies Touchpoints via webhook)
+* De-activate users based on Separations Report from CISO
