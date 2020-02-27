@@ -16,40 +16,39 @@ Generally, Personas are a place to collect and display information related to us
 * Manage Form Templates
 * Inactivate Users
 
-##### Organization Manager - User who manages an Organization and its Touchpoints
+##### Organization Manager - User who manages an Organization and its Forms
 
 * Manage an Organization
-* Manage Touchpoints for an Organization
-* Assigns Touchpoints Managers and Submissions Viewers to Touchpoints
+* Manage Users for an Organization
+* Manage Forms for an Organization
+* Assigns Form Managers and Response Viewers to Forms
 
-##### Touchpoint Manager - User who manages one or more Touchpoints
+##### Form Manager - User who manages one or more Forms
 
-* Manage an Organization's Touchpoints and Submissions.
+* Manage an Organization's Forms and Responses.
 
-Roles include: 1) .gov Webmaster
+##### Response Viewer
 
-##### Submission Viewer
-
-* Read-only access to a Touchpoints and its Submissions
+* Read-only access to a Form and its Responses
 
 ##### Public users
 
-* a non logged-in public user who uses a .gov website to access and or complete a Touchpoint
+* a non logged-in public user who uses a .gov website to access and or complete a Touchpoint form
 
 ---
 
 ### Assumptions
 
 * Users can only belong to 1 Organization at a time
-* A User can only be added to a Touchpoint that belongs to the same Organization as the User
+* A User can only be added to a Form that belongs to the same Organization as the User
 
 ### How do Personas map to Roles & [Permissions](PERMISSIONS.md)?
 
 * Admin has `admin` flag set
 * Organization Manager has `organization_manager` flag set, and permissions apply for the Organization the user belongs to
-* Webmaster & Touchpoint Manager & Submission Viewer can login and do not have `admin` flag set
-* Touchpoint Manager can login and has `TouchpointManager` relation in a `UserRole` record
-* Submission Viewer can login and has `SubmissionViewer` relation in a `UserRole` record
+* Form Manager & Response Viewer can login and do not have `admin` flag set
+* Form Manager can login and has `FormManager` relation in a `UserRole` record
+* Response Viewer can login and has `ResponseViewer` relation in a `UserRole` record
 * Public users do not login
 
 ---
