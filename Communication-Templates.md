@@ -107,24 +107,22 @@ Subject: Maintain an active Touchpoints account
 
 Body:
 
-Hi ______,
+Hi `@User who hasn't logged in`,
 
 You are receiving this email because you are a [Touchpoints](https://touchpoints.digital.gov) user who has not logged in at least 3 months.
 
 As part of standard system maintenance for the Touchpoints web application, we are required to 
 deactivate accounts for users who are inactive (who have not signed in) for 3 months or longer.
 
-To maintain an active Touchpoints account, please login at https://touchpoints.digital.gov by end of day EST this Friday, @Month @Date. 
+To maintain an active Touchpoints account, please login at https://touchpoints.digital.gov by end of day EST this Friday, `@Month` `@Date`. 
 
 
-Inactive accounts will be deactivated Friday evening, @Month @Date.
-
+Inactive accounts will be deactivated Friday evening, `@Month` `@Date`.
 
 When an account is deactivated, it remains in the Touchpoints system, flagged as inactive. Forms and responses remain for users who remain in your organization. An inactive user will be informed when logging into Touchpoints. To reactivate your account, contact the Touchpoints team.
 
 Please contact us feedback-analytics@gsa.gov for any questions.
 
-@Name
+`@Name`
 
-_________
 
