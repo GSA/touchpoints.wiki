@@ -101,7 +101,11 @@ Thank you,
 
 ### Touchpoints Account de-activation Warning Email
 
+This email is required as part of the SSP.
+
 Subject: Maintain an active Touchpoints account
+
+Body:
 
 Hi ______,
 
@@ -113,12 +117,14 @@ deactivate accounts for users who are inactive (who have not signed in) for 3 mo
 To maintain an active Touchpoints account, please login at https://touchpoints.digital.gov by end of day EST this Friday, @Month @Date. 
 
 
-Inactive accounts will be deactivated Friday evening, March 6.
+Inactive accounts will be deactivated Friday evening, @Month @Date.
 
 
 When an account is deactivated, it remains in the Touchpoints system, flagged as inactive. Forms and responses remain for users who remain in your organization. An inactive user will be informed when logging into Touchpoints. To reactivate your account, contact the Touchpoints team.
 
-Please contact us feedback-analytics@gsa.gov for any questions,
+Please contact us feedback-analytics@gsa.gov for any questions.
+
+@Name
 
 _________
 
