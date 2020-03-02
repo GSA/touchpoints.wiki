@@ -182,6 +182,14 @@ the 3 maintenance pages exist as:
 * touchpoints-staging-maintenance-page
 * touchpoints-prod-maintenance-page
 
+### Disabling Health Checks for Workers
+
+Because Worker instances do not have publicly accessible HTTP endpoints, health checks should be disabled for the app. Otherwise, cloud.gov will kill the application instance when it fails a health check.
+
+* Staging - `cf set-health-check touchpoints-staging-sidekiq-worker none`
+* Demo - `cf set-health-check touchpoints-demo-sidekiq-worker none`
+* Production - `cf set-health-check touchpoints-production-sidekiq-worker none`
+
 ---
 
 See the README at https://github.com/gsa/touchpoints-maintenance-page for information
