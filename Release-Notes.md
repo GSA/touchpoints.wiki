@@ -1,6 +1,6 @@
 ### Monday, March 30, 2020
 
-Releases `0.33.0`
+Release `0.33.0`
 
 * (beta feature, for testing) For admins only: 
   * Add support for Star radio buttons
@@ -10,10 +10,15 @@ Releases `0.33.0`
   * Add support for custom text display
 * Ensure html settings are specified if embedding a form
 
+### Friday, February 28, 2020
+
+Release `0.32.0`
+
+* specify viewport to improve how forms display on mobile devices
 
 ### Friday, February 21, 2020
 
-Releases `0.26.0`, `0.27.0`
+Releases `0.26.0` - `0.31.0`
 
 * Improve Login.gov authentication flow
 * Forms with Responses can not be deleted. To delete a Form, delete each of its Responses first.
