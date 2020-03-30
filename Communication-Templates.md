@@ -127,7 +127,7 @@ Please contact us feedback-analytics@gsa.gov for any questions.
 
 ## Touchpoints Account de-activation
 
-Hi `@username or email`, I wanted to let you know your Touchpoints account has been de-activated due to more than 3 months of inactivity.
+Hi `@username or email`, I wanted to let you know your Touchpoints account has been de-activated due to more than 3 months of inactivity, due to standard System Security policies.
 
 Please contact feedback-analytics@gsa.gov to have your account re-activated.
 
