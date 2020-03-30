@@ -1,3 +1,16 @@
+### Monday, March 30, 2020
+
+Releases `0.33.0`
+
+* (beta feature, for testing) For admins only: 
+  * Add support for Star radio buttons
+  * Add support for Thumbs up/down buttons
+  * Add support for Yes/no buttons
+  * Add support for matrix buttons
+  * Add support for custom text display
+* Ensure html settings are specified if embedding a form
+
+
 ### Friday, February 21, 2020
 
 Releases `0.26.0`, `0.27.0`
