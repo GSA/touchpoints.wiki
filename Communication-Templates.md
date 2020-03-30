@@ -123,6 +123,16 @@ When an account is deactivated, it remains in the Touchpoints system, flagged as
 
 Please contact us feedback-analytics@gsa.gov for any questions.
 
-`@Name`
+---
+
+## Touchpoints Account de-activation
+
+Hi `@username or email`, I wanted to let you know your Touchpoints account has been de-activated due to more than 3 months of inactivity.
+
+Please contact feedback-analytics@gsa.gov to have your account re-activated.
+
+Thank You!
+
+`@SenderName`
 
 
