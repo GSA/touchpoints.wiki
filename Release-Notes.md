@@ -1,3 +1,14 @@
+### Friday, April 10, 2020
+
+Releases `0.34.0`, `0.35.0`
+
+* use classes instead of inline styles everywhere; and specifically, to toggle form hide/show -- in response to strict CORS settings
+* add a text_display form element that shows static text (as opposed to a question)
+* add a page for admins to see which Organizations don't have managers, and which Form's don't have managers.
+* set a Form's notification email to the user who creates the form
+* add an environment variable to specify whether Touchpoints sends emails or not. It currently does not.
+* fix bug: prevent the deletion of a Form's only page. A form requires at least one page (Form Section).
+
 ### Monday, March 30, 2020
 
 Release `0.33.0`
