@@ -1,3 +1,9 @@
+### Monday, April 13, 2020
+
+Release `0.37.0`
+
+* bug fix: fix modal window closing
+
 ### Friday, April 10, 2020
 
 Releases `0.34.0`, `0.35.0`
