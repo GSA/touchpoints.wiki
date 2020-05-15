@@ -2,4 +2,4 @@ Touchpoints uses [CircleCI](https://circleci.com/gh/GSA/touchpoints/) for [Conti
 
 * CircleCI pushes successful `develop` builds to `touchpoints-staging`.
 * CircleCI pushes successful `master` builds to `touchpoints-demo`.
-* CircleCI pushes successful `develop` builds to `touchpoints`.
+* CircleCI pushes successful `production` builds to `touchpoints`.
