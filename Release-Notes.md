@@ -1,3 +1,14 @@
+### Thursday, June 11, 2020
+
+Release `0.41.0`
+
+* Form supports logo upload (in lieu of the logo on Organization)
+* Distinguish between Forms and FormTemplates in queries
+* Set UUID for each Submission response
+* Set REDIS and S3 from VCAP_SERVICES
+* Default Form.load_css to true (users can toggle it off after creation)
+* Publish test coverage in /coverage using SimpleCov
+
 ### Monday, April 13, 2020
 
 Release `0.37.0`
