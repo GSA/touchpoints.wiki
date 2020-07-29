@@ -1,3 +1,20 @@
+### Wednesday, July 29, 2020
+
+Release `0.42.0`
+
+* simplify application flow; focusing on Survey forms
+* permissions, questions, and responses are their own tab now
+* reports for forms with kind `a11` are available for each quarter
+* admin features:
+  * export active users; to use for maintenance and communications
+  * see a summary report for all A-11/CX forms
+  * see a summary report for an individual A-11/CX form
+  * admin can add a user role for a user from a different org than the form's org
+  * update New Relic host
+  * update robots.txt
+* fixes:
+  * fix star-rating style for preview
+
 ### Thursday, June 11, 2020
 
 Release `0.41.0`
