@@ -1,3 +1,9 @@
+### Thursday, July 29, 2020
+
+Release `0.43.0`
+
+* improve accessibility of the tab used as the modal delivery-option for a form - as seen on https://touchpoints.digital.gov
+
 ### Wednesday, July 29, 2020
 
 Release `0.42.0`
