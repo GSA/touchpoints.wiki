@@ -1,3 +1,20 @@
+### Monday, August 31, 2020
+
+Release `0.45.0`
+
+* move a form's PRA information section to its own page
+* show A-11 charts for A-11 forms
+* show responses per day for all forms (an Admins)
+* log authentication failure events
+* improve form delivery option instructions
+* show element selector fields on for the form delivery methods of "custom modal button" and "inline". Don't show the element selector's otherwise. Also, conditionally show the "modal button" tab text if modal button option is selected.
+
+### August 21, 2020
+
+Release `0.44.0`
+
+* improve namespacing and markup for a Touchpoint. Now, 2 or more Touchpoints can be added to a page.
+
 ### Thursday, July 29, 2020
 
 Release `0.43.0`
