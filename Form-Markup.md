@@ -24,3 +24,6 @@ var formOptions = {
 
 var touchpointFormName = new FBAform(document, window).init(formOptions);
 ```
+
+The following markup is appended onto the current page:
+
