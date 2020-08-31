@@ -5,7 +5,7 @@ Alternatively, a Touchpoint can be hosted on the site itself, alleviating the ne
 ### How to include a Toucphoint form on my web page?
 
 After publishing a form, a script will be displayed. Copy the script to your page. When your webpage loads, this script will also load. Read the next section learn about what happens in the script.
- 
+
 ```
 <script src="https://touchpoints-demo.app.cloud.gov/touchpoints/776439e8/js" async></script>
 ```
@@ -27,3 +27,4 @@ var touchpointFormName = new FBAform(document, window).init(formOptions);
 
 The following markup is appended onto the current page:
 
+![](./assets/touchpoints-form-markup.jpg)
