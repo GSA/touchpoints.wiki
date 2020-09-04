@@ -1,5 +1,10 @@
 ### Friday, September 4, 2020
 
+Release `0.47.0`
+
+* update USA banner text per USWDS 2.8
+* fix .csv exports
+
 Release `0.46.0`
 
 * move toward SPA form builder
