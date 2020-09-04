@@ -1,3 +1,13 @@
+### Friday, September 4, 2020
+
+Release `0.46.0`
+
+* move toward SPA form builder
+  * order questions by drag and drop
+  * order sections by drag and drop
+  * update form builder styles
+* export CSV with date range by GET
+
 ### Monday, August 31, 2020
 
 Release `0.45.0`
