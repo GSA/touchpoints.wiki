@@ -1,3 +1,14 @@
+### Monday, September 14, 2020
+
+Release `0.48.0`
+
+* update Form Title, Instructions, and Disclaimer Text inline
+* drag and drop questions between Form Sections
+* improve IE11 compatibility
+* for admins:
+  * list inactive users for system maintenance
+  * log user updates, deactivation, and deletion events
+
 ### Friday, September 4, 2020
 
 Release `0.47.0`
