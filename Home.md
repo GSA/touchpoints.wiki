@@ -1,6 +1,8 @@
 # Touchpoints Product Documentation
 
-Touchpoints product documentation is loosely based on the `The Product Cycle`, which embraces living documentation, and the concept of blueprints as a shared abstraction to design and discuss product decisions.
+Touchpoints product docs are loosely based on what our team calls `The Product Cycle`. 
+The Product Cycle embraces living documentation and 
+the concept of blueprints as a shared abstraction to discuss and document product decisions.
 
 * [Personas](./Personas)
 * [Use Cases](./Use-Cases)
@@ -8,8 +10,8 @@ Touchpoints product documentation is loosely based on the `The Product Cycle`, w
 * Lightweight design sketches
 * Pixel-level design, on-brand, with interactions
 * Working Software:
-  * [Staging](https://touchpoints-staging.app.cloud.gov)
-  * [Demo](https://touchpoints-demo.app.cloud.gov)
+  * [Staging](https://touchpoints-staging.app.cloud.gov/index)
+  * [Demo](https://touchpoints-demo.app.cloud.gov/index)
   * [Production](https://touchpoints.app.cloud.gov)
 
 In practice, to gauge whether these artifacts are valuable, ask:
