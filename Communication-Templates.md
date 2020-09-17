@@ -6,7 +6,7 @@ For response to inquiries about Touchpoints from non-HISP agencies, non-governme
 
 ###### Copy
 
-Hello `{{Betsy}}`,
+Hello `{{RECIPIENT}}`,
 
 Thank you for your inquiry about Touchpoints.
 We're in the pre-launch stage currently, completing review processes for regulatory compliance. 
@@ -15,13 +15,19 @@ The first wave of surveys will be launching with a small group of customers in O
 
 Would you like to be added to a list of folks receiving updates on Touchpoints moving forward?
 
-- `{{Lauren}}`
-
 ***
 
 ### Onboarding
 
-* Coming soon
+
+Thank you for your interest in [Touchpoints](https://touchpoints.digital.gov).
+
+Touchpoints offers federal agencies a simple, PRA-friendly way to start collecting customer feedback so you can focus on serving the public instead of managing surveys. 
+
+You have a few options to get started:
+
+* Checkout the [Touchpoints Product Website](https://touchpoints.digital.gov)
+* Or, you can try the [Demo environment](https://github.com/GSA/touchpoints/wiki/Touchpoints-Demo-Environment)
 
 ***
 
