@@ -1,3 +1,15 @@
+### Wednesday, September 22, 2020
+
+Release `0.49.0`
+
+* add a Datepicker component
+* add Checkbox support
+* fix User.last_sign_in_at date
+* don't load GA in development and test environments
+* don't show Question answer fields that have already been used
+* set focus automatically when creating a Question Option
+* set Question Option's "value" field to the value of "name", to start (saving the user some duplicative typing)
+
 ### Monday, September 14, 2020
 
 Release `0.48.0`
