@@ -1,3 +1,13 @@
+### Friday, September 24, 2020
+
+Release `0.50.0`
+
+* remove Form Numbers
+* restyle Form Questions 
+* update character counter to latest USWDS markup and styling
+* add Recent Forms activity for Admins
+
+
 ### Wednesday, September 22, 2020
 
 Release `0.49.0`
