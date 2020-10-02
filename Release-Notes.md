@@ -1,3 +1,11 @@
+### Friday, October 2, 2020
+
+Release `0.51.0`
+
+* drag and drop the ordering of questions
+* don't refresh after deleting a Question Option. delete it inline.
+* edit Question Option text by clicking on it and pressing enter to save
+
 ### Friday, September 24, 2020
 
 Release `0.50.0`
