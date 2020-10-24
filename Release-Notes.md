@@ -1,3 +1,29 @@
+### Friday, October 23, 2020
+
+Release `0.53.0`
+
+* User can select timezone and display response timestamps accordingly
+* fix: reset form activations to 0 when copying a Form
+
+
+### Thursday, October 15, 2020
+
+Release `0.52.0`
+
+* Stub-in /api/v1/responses.json for upcoming api.data.gov integration
+* Improve `fieldset` by rendering question text, for better accessibility
+* Queue Responses by ID. It is okay if the background job looks up the object by ID. Preferable to queuing the entire Response object.
+* Allow the copy/pasting of multiple line Question Options, to create multiple Question options (see code sample below)
+
+```
+option 1
+option 2
+option 3
+```
+
+
+** 
+
 ### Friday, October 2, 2020
 
 Release `0.51.0`
