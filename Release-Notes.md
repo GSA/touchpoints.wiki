@@ -31,8 +31,6 @@ option 3
 ```
 
 
-** 
-
 ### Friday, October 2, 2020
 
 Release `0.51.0`
