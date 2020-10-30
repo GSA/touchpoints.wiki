@@ -1,3 +1,12 @@
+### Friday, October 30, 2020
+
+Release `0.54.0`
+
+* Internationalize yes/no buttons
+* Support "other" text for Question Options with a value of "Other" or "Otro"
+* set INDEX_URL per environment, to handle custom home pages (external URL or app path) per env
+* fix: 500 error when valid Login.gov user logs in with a non .gov or .mil email address
+
 ### Friday, October 23, 2020
 
 Release `0.53.0`
