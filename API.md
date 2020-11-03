@@ -7,7 +7,8 @@ If you have an existing [api.data.gov](https://api.data.gov) API key, Touchpoint
 Or, you can create a new api.data.gov API key from Touchpoints.
 
 The api.data.gov endpoint is currently: https://api.data.gov/TEST/touchpoints/
-Request through this gateway are routed to the Touchpoints app at /api/v1/*.
+
+Requests through this gateway are routed to the Touchpoints app at /api/v1/*.
 
 ##### Available endpoints
 
