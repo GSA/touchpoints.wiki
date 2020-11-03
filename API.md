@@ -14,4 +14,8 @@ Requests through this gateway are routed to the Touchpoints app at /api/v1/*.
 
 * `GET /api/v1/responses`
 
+##### Example Requests
+
+https://api.data.gov/TEST/touchpoints/responses.json?API_KEY=YOUR-API-DATA-GOV-KEY
+
 
