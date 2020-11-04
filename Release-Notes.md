@@ -1,3 +1,12 @@
+### Thursday, November 4, 2020
+
+Release `0.55.0`
+
+* User can generate an API key and access Forms and their Responses
+* Add "other" question option logic for Radio buttons
+* support multiple New Relic app names when running an app in production mode
+* translate "Enter other text"
+
 ### Friday, October 30, 2020
 
 Release `0.54.0`
