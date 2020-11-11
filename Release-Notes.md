@@ -1,3 +1,12 @@
+### TBD, November 2020
+
+Release `0.56.0`
+
+* enable production environments to point to different homepages (for example: production and demo environments)
+* See the 100 latest responses. Add pagination for responses. paginate every 100 responses, reverse sort by date received.
+* remove the Organization Manager role. Rely on Form Manager permissions for access to forms.
+* edit Question Option text and values inline (rather than triggering a page reload)
+
 ### Thursday, November 4, 2020
 
 Release `0.55.0`
