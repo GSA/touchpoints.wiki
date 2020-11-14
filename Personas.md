@@ -11,17 +11,13 @@ Generally, Personas are a place to collect and display information related to us
 
 ##### System Administrator
 
-* Manage all aspects of Touchpoints.
-* Manage Organizations
-* Manage Form Templates
-* Inactivate Users
-
-##### Organization Manager - User who manages an Organization and its Forms
-
-* Manage an Organization
-* Manage Users for an Organization
-* Manage Forms for an Organization
-* Assigns Form Managers and Response Viewers to Forms
+Manages all aspects of Touchpoints, including:
+* Users
+  * Inactivate Users
+* Organizations
+* Form Templates
+* Forms
+* Manage Background Jobs
 
 ##### Form Manager - User who manages one or more Forms
 
@@ -45,7 +41,6 @@ Generally, Personas are a place to collect and display information related to us
 ### How do Personas map to Roles & [Permissions](PERMISSIONS.md)?
 
 * Admin has `admin` flag set
-* Organization Manager has `organization_manager` flag set, and permissions apply for the Organization the user belongs to
 * Form Manager & Response Viewer can login and do not have `admin` flag set
 * Form Manager can login and has `FormManager` relation in a `UserRole` record
 * Response Viewer can login and has `ResponseViewer` relation in a `UserRole` record
