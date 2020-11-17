@@ -1,4 +1,12 @@
-### TBD, November 2020
+### Monday, November 16, 2020
+
+* fix yes/no button values
+* fix error when deleting a Response
+* fix CSS asset references for embedded forms (for example: now shows dropdown arrow icons, as intended)
+
+Release `0.57.0`
+
+### Thursday November 11, 2020
 
 Release `0.56.0`
 
