@@ -3,20 +3,20 @@
 * Touchpoints Privacy Impact Assessment document
 * [Touchpoints Terms of Service](https://touchpoints.digital.gov/terms.html#data-use)
 
-# Touchpoints Privacy Risks and Mitigations
+# Feedback Privacy Risks and Mitigations
 
-For this document, “customers” refers to federal agencies utilizing Touchpoints for collecting user feedback on public services, and “users” refers to members of the public. 
+For this document, “customers” refers to federal agencies utilizing survey tools for collecting user feedback on public services, and “users” refers to members of the public. 
 
 ---
 
 ##### Risk
 
-Unauthorized information collection
+* Unauthorized information collection
 
 ##### Mitigations
 
 * Feedback Analytics Program maintains Privacy Impact Assessment documentation
-* Provide training for Touchpoints’ agency customers 
+* Provide training for Feedback Analytics agency customers 
   * Use of approved sampling protocols
   * Structured information collections (PRA)
 * Training/in-application affordances for Touchpoints users:
@@ -27,23 +27,22 @@ Unauthorized information collection
 
 ##### Risk
 
-Inappropriate information collection
+* Inappropriate information collection
 
 ##### Mitigations
 
-* Training for Touchpoints’ agency customers
+* Training for Feedback Analytics Program agency customers
   * The PRA approval process for new form instruments are required to explain the nature and purpose of their information collection from survey respondents
 
 ---
 
 ##### Risk
 
-Inappropriate information disclosure
-(e.g. a survey respondent includes their social security number in a free-text response field)
+* Inappropriate information disclosure (e.g. a survey respondent includes their social security number in a free-text response field)
 
 ##### Mitigations
 
-* Training for Touchpoints’ agency customers 
+* Training for Feedback Analytics Program agency customers 
   * Appropriate information disclosures on form instruments
   * Ensuring the OMB PRA clearance under which collection occurs allows for publication or release before distributing, publishing, or otherwise sharing 
   * De-identification as a risk mitigation
@@ -53,20 +52,20 @@ Inappropriate information disclosure
 
 ##### Risk
 
-Misuse of information
+* Misuse of information
 
 ##### Mitigations
 
-* Training for Touchpoints’ agency customers
+* Training for Feedback Analytics Program agency customers
   * Partner agency administrative user data is never shared.
-  * Access to survey response data in Touchpoints is shared on a need-to-know basis, as determined by agency’s Organization Manager.
+  * Access to survey response data in Touchpoints is shared on a need-to-know basis, as determined by each survey's Form Manager.
   * Customers are informed of the application of records retention rules for all Touchpoints records (currently via Touchpoints’ Terms of Service).
 
 ---
 
 ##### Risk
 
-Use limitation
+* Use limitation
 
 ##### Mitigations
 
