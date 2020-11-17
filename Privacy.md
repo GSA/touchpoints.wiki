@@ -7,9 +7,7 @@
 
 For this document, “customers” refers to federal agencies utilizing Touchpoints for collecting user feedback on public services, and “users” refers to members of the public. 
 
-##### Risk
-
-##### Mitigations
+---
 
 ##### Risk
 
