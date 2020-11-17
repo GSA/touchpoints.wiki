@@ -14,39 +14,31 @@ are not available for public Users.
 
 * System Administrator can manage (CRUD) Organizations
 * System Administrator can manage Users
-* System Administrator can manage Services
-* System Administrator can manage Touchpoints
-* System Administrator can manage Form Templates
+* System Administrator can manage Forms and Form Templates
+* System Administrator can monitor Sidekiq and its background jobs
 * System Administrator can perform all the functions of a Webmaster, Touchpoints Manager, and Submission Viewer
 
-### Organization Manager `organization_manager`
+### Form Manager `form_manager`
 
-* Organization Manager can manage an Organization
-* Organization Manager can create a Touchpoint
-* Organization Manager can add another User from the same Organization to a Touchpoint
-
-### Touchpoint Manager `touchpoint_manager`
-
-* Touchpoint Manager  can get a .js Embed Code snippet
-* Touchpoint Manager  can add embed code to their website
+* Form Manager can get a .js Embed Code snippet
+* Form Manager can add embed code to their website
 * [outside Touchpoints] Webmaster can verify the Embed Code is working
-* Touchpoint Manager  to deploy website with Touchpoints embed code
-* Touchpoint Manager can edit an existing Touchpoint
-* Touchpoint Manager can add another User from the same Organization as a Touchpoint Manager to a Touchpoint
-* Touchpoint Manager can add another User from the same Organization as a Submission Viewer to a Touchpoint
-* Touchpoint Manager can remove other Touchpoint Managers and Submissions Viewers from a Touchpoint
+* Form Manager can deploy website with Touchpoints embed code
+* Form Manager can edit an existing Touchpoint
+* Form Manager can add another User from the same Organization as a Form Manager to a Form
+* Form Manager can add another User from the same Organization as a Response Viewer to a Form
+* Form Manager can remove other Form Managers and Response Viewers from a Form
+* Form Manager can see Responses
+* Currently disabled: Form Manager is notified via email when a Response is created
+* [outside Touchpoints] Form Manager cam share a Touchpoints form URL via their tool of choice
 
-* Touchpoint Manager can see a Response
-* Touchpoint Manager is notified via email when a Response is created
-* [outside Touchpoints] Touchpoint Manager to deploy Touchpoints URL via tool of choice
+### Response Viewer `response_viewer`
 
-### Submission Viewer `submission_viewer`
+* Response Viewer can view list of Forms they have permission to
 
-* Submission Viewer can view list of Touchpoints they have permission to
+Within the scope a Form:
 
-Within the scope a Service:
-
-* Submission Viewer receives access by being added
+* Submission Viewer receives access by being added by 
 * Submission Viewer can view a Touchpoint and its Submissions
 * Submission Viewer can see a Response
 
