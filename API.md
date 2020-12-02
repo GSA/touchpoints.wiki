@@ -16,9 +16,12 @@ Requests through this gateway are routed to the Touchpoints app at /api/v0/*.
 
 ##### Example Requests
 
-https://api.data.gov/TEST/touchpoints/forms.json?API_KEY=YOUR-API-DATA-GOV-KEY
+https://api.gsa.gov/analytics/touchpoints/forms.json
+https://api.gsa.gov/analytics/touchpoints/forms/FORM-SHORT-UUID.json
 
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
+
+For a quick test, try https://api.gsa.gov/analytics/touchpoints/forms.json?API_KEY=YOUR-API-DATA-GOV-KEY
 
 ### Feedback regarding this API
 
