@@ -1,4 +1,16 @@
+### Friday, December 4, 2020
+
+Release `0.59.0`
+
+* remove matrix checkboxes
+* use new USWDS tab-friendly buttons
+* add copy button to survey info page
+* improve responsive styling for yes/no buttons
+* Count form responses and track the last submitted response
+
 ### Monday, November 16, 2020
+
+Release `0.58.0`
 
 * fix yes/no button values
 * fix error when deleting a Response
