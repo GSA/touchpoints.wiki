@@ -1,5 +1,10 @@
 ### Friday, December 4, 2020
 
+Release `0.60.0`
+
+* Flag/unflag responses without refreshing
+* improve responsive styling for yes/no buttons (again)
+
 Release `0.59.0`
 
 * remove matrix checkboxes
