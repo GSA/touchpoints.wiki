@@ -1,4 +1,4 @@
-### Friday, December 9, 2020
+### Wednesday, December 9, 2020
 
 Release `0.61.0`
 
