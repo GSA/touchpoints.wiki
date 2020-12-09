@@ -1,3 +1,11 @@
+### Friday, December 9, 2020
+
+Release `0.61.0`
+
+* Update form builder field styles with contenteditables
+* Log invalid host requests
+* Fix alert stylings in embedded forms (affecting p.gov)
+
 ### Friday, December 4, 2020
 
 Release `0.60.0`
