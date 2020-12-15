@@ -17,4 +17,4 @@ Stories are tracked in Trello.
 ### Related Processes
 
 * [Deployment](https://github.com/GSA/touchpoints/blob/master/docs/DEPLOYMENT.md)
-* Communication - [Weekly Ship]()
+* Communication - [Release notes](https://github.com/GSA/touchpoints/wiki/Operations)
