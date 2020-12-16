@@ -10,10 +10,6 @@ Roles based on a User's `admin` flag
 
 * `Admin` - access to all aspects of Touchpoints System
 
-Roles based on a User's `organization_admin` flag
-
-* `Organization Admin`
-
 Roles based on Service Permissions
 
 * `Form Manager` - access to all aspects of a Form and its Responses
