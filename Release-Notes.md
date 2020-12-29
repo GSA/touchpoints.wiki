@@ -1,5 +1,15 @@
 ### Wednesday, December 9, 2020
 
+Release `0.62.0`
+
+* Display a message for a Form that is archived, on the Touchpoints-hosted form
+* Improve handling of HTML for Form Instructions and Disclaimer text when editing a form
+* Add location_code to csv export
+* fix: updating a Form with the current user's organization (rather than retaining its Org)
+* update from Ruby 2.6.5 to 2.6.6
+
+### Wednesday, December 9, 2020
+
 Release `0.61.0`
 
 * Update form builder field styles with contenteditables
