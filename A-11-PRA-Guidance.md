@@ -2,6 +2,7 @@ For Federal Agencies onboarding to Touchpoints, the following guidance is provid
 Given that Touchpoints includes a Form builder that can be used to create many types of Form instruments,
 the A-11 form must conform to a specific set of requirements as detailed in the following documents:
 
+* [Public Law 104–13, The Paperwork Reduction Act of 1995](https://www.congress.gov/104/plaws/publ13/PLAW-104publ13.pdf)
 * [OMB Circular No. A-11 Section 280](https://www.whitehouse.gov/wp-content/uploads/2018/06/s280.pdf)
 * [Federal Register A-11 Guidance](https://www.federalregister.gov/documents/2019/07/03/2019-14217/information-collection-improving-customer-experience-implementation-of-section-280-of-omb-circular)
 
