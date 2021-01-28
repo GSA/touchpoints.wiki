@@ -1,36 +1,43 @@
 ## Touchpoints API
 
-##### Setup: Specify your api.data.gov API key in Touchpoints
+Touchpoints makes customer feedback easier for federal agencies,
+and Touchpoints API provides an convenient, programmatic way to access the data for your `Forms` and `Responses`.
+
+#### Setup: Specify your api.data.gov API key in Touchpoints
 
 To access the Touchpoints API, an api.data.gov API Key is required.
 If you have an existing [api.data.gov](https://api.data.gov) API key, enter it on your Touchpoints [profile](https://touchpoints.app.cloud.gov/profile) page.
 
-##### Using the Test/Development Touchpoints API
+#### Using the Test/Development Touchpoints API
 
 There are 2 versions of the API:
 
-1. Version 0 (BETA) - https://api.gsa.gov/test/analytics/touchpoints/v0/
-1. Version 1 - https://api.gsa.gov/test/analytics/touchpoints/v1/
+1. Version 0 (BETA) - https://api.gsa.gov/test/analytics/touchpoints/v0/*
+1. Version 1 - https://api.gsa.gov/test/analytics/touchpoints/v1/*
 
 Requests to api.gsa.gov/test/ are routed to touchpoints-staging.app.cloud.gov app at `/api/v0/` and `/api/v1/` respectively.
 
-##### Using the Production Touchpoints API
+#### Using the Production Touchpoints API
 
 There are 2 versions of the API:
 
-1. Version 0 (BETA) - https://api.gsa.gov/analytics/touchpoints/v0/
-1. Version 1 - https://api.gsa.gov/analytics/touchpoints/v1/
+1. Version 0 (BETA) - https://api.gsa.gov/analytics/touchpoints/v0/*
+1. Version 1 - https://api.gsa.gov/analytics/touchpoints/v1/*
 
 Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/api/v0/` and `/api/v1/` respectively.
 
-##### Available API endpoints
+#### Available API endpoints
 
 * `GET /api/v1/forms`
-* `GET /api/v1/forms/:id` - also returns responses
+* `GET /api/v1/forms/:id` - also returns an array of Responses, or "submissions"
 
-##### Example Requests
+#### Example Requests
+
+For the `/v0` api:
 
 https://api.gsa.gov/analytics/touchpoints/v0/forms.json
+
+For the `/v1` api:
 
 https://api.gsa.gov/analytics/touchpoints/v1/forms.json
 https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json
