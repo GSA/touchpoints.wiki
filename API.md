@@ -1,16 +1,20 @@
 ## Touchpoints API
 
-Touchpoints API requires an api.data.gov API Key.
-If you have an existing [api.data.gov](https://api.data.gov) API key, enter it on your Touchpoints profile page. 
+##### Setup: Specify your api.data.gov API key in Touchpoints
 
-The API gateway is: https://api.gsa.gov/analytics/touchpoints/
+To access the Touchpoints API, an api.data.gov API Key is required.
+If you have an existing [api.data.gov](https://api.data.gov) API key, enter it on your Touchpoints [profile](https://touchpoints.app.cloud.gov/profile) page.
+
+##### Using the Touchpoints API
+
+The API gateway is: https://api.gsa.gov/analytics/touchpoints/v0/
 
 There are 2 versions of the API:
 
-1. Version 0 (BETA) - /api/v0/
-1. Version 1 - /api/v1/
+1. Version 0 (BETA) - https://api.gsa.gov/analytics/touchpoints/v0/
+1. Version 1 - https://api.gsa.gov/analytics/touchpoints/v1/
 
-Requests through this gateway are routed to the Touchpoints app at /api/v0/*.
+Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/api/v0/` and `/api/v1/` respectively.
 
 ##### Available API endpoints
 
@@ -19,12 +23,14 @@ Requests through this gateway are routed to the Touchpoints app at /api/v0/*.
 
 ##### Example Requests
 
-https://api.gsa.gov/analytics/touchpoints/forms.json
-https://api.gsa.gov/analytics/touchpoints/forms/FORM-SHORT-UUID.json
+https://api.gsa.gov/analytics/touchpoints/v0/forms.json
+
+https://api.gsa.gov/analytics/touchpoints/v1/forms.json
+https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json
 
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
 
-For a quick test, try https://api.gsa.gov/analytics/touchpoints/forms.json?API_KEY=YOUR-API-DATA-GOV-KEY
+For a quick test, try https://api.gsa.gov/analytics/touchpoints/v1/forms.json?API_KEY=YOUR-API-DATA-GOV-KEY
 
 ### Feedback regarding this API
 
