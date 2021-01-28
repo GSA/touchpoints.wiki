@@ -1,11 +1,14 @@
-# ⚠️ DRAFT (not in production)⚠️
-
 ## Touchpoints API
 
 Touchpoints API requires an api.data.gov API Key.
 If you have an existing [api.data.gov](https://api.data.gov) API key, enter it on your Touchpoints profile page. 
 
 The API gateway is: https://api.gsa.gov/analytics/touchpoints/
+
+There are 2 versions of the API:
+
+1. Version 0 (BETA) - /api/v0/
+1. Version 1 - /api/v1/
 
 Requests through this gateway are routed to the Touchpoints app at /api/v0/*.
 
