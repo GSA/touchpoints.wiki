@@ -43,9 +43,11 @@ The CM activities should continue throughout the life of the delivered end-produ
 
 # 1.0 Introduction
 
-Touchpoints is a government wide service provided by the Office of Products and Programs, of the General Services Administration. 
-The core service is run on Cloud.gov. 
-Touchpoints PMO uses Agile development methodologies, and this configuration management plan outlines the manner in which the team establishes and maintains consistency and reliability of the system’s performance and its functional attributes as they relate to requirements, design, and operational maintenance throughout the systems lifecycle. 
+[Touchpoints](https://touchpoints.digital.gov) is a government wide service provided by the Technology Transformation Services division of the [General Services Administration](https://gsa.gov). 
+The core web application service is run on [Cloud.gov](https://www.cloud.gov). 
+
+The Touchpoints PMO practices agile development, 
+and this configuration management (CM) plan outlines the manner in which the team establishes and maintains consistency and reliability of the system’s performance and its functional attributes as they relate to requirements, design, and operational maintenance throughout the systems lifecycle. 
 
 This CM Plan documents Touchpoints' development processes, configuration management policies and practices, roles and responsibilities, and the tools used to support these workflows.
 
@@ -63,11 +65,11 @@ The entire Touchpoints system should be under configuration management throughou
 * The Cloud.gov infrastructure for infrastructure related changes
 * Connections to relevant components managed by GSA IT and Cloud.gov, such as Nessus vulnerability scanners, Firewalls, DNS, OS logging, etc. 
 
-Specifically, the Configuration Items identified for Touchpoints are identified in Table 10-2 of [Section 10.2 of the Touchpoints LATO SSP](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/).
+Specifically, the Configuration Items identified for Touchpoints are identified in Table 10-2 of [Section 10.2 of the Touchpoints SSP](https://docs.google.com/document/d/1qXapEduvOT5ScXpvU18_0qHqziv-G83zV4HumQvVaG8/).
 
-This CM Plan describes policies and practices for common source control, build automation, automated migration and deployment, test automation, and continuous integration. The workflow for change scoping, requests, testing/approvals, and deployment is described. This is also described in the [SSP in Section 13.4 Configuration Management](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit#heading=h.sqyw64).
+This CM Plan describes policies and practices for common source control, build automation, automated migration and deployment, test automation, and continuous integration. The workflow for change scoping, requests, testing/approvals, and deployment is described. This is also described in the [SSP in Section 13.4 Configuration Management](https://docs.google.com/document/d/1qXapEduvOT5ScXpvU18_0qHqziv-G83zV4HumQvVaG8/).
 
-All changes must be reflected in GitHub. 
+All code changes must be reflected in GitHub. 
 As an agile team, all development cycles are incremental, there is no final push to production followed by a maintenance phase, as in waterfall style software development.
 
 # 4.0 Configuration Management Activities
@@ -83,7 +85,7 @@ Continuous Integration is performed by CircleCI and all Pull Requests are review
 
 None of the servers in the production or staging environments are created by the Touchpoints PMO. 
 All physical hardware and networking is managed by Cloud.gov and/or GSA IT SecOps. 
-Configuration management for these static assets/inventories of hosts is accomplished through the use of Cloud Foundry manifest files and Cloud.gov configurations maintained in a GSA controlled [GitHub repository](https://github.com/gsa/touchpoints).
+Configuration management for these static assets/inventories of hosts is accomplished through the use of Cloud Foundry manifest files and Cloud.gov configurations maintained in a GSA controlled [GitHub repository](https://github.com/gsa/touchpoints/).
 
 By automating the configuration of application(s) and baseline OS configuration, 
 we are able to provision and audit the (re-)deployment to servers during routine maintenance or a failure scenario.
