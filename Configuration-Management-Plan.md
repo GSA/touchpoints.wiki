@@ -30,9 +30,10 @@
 ### Revision History
 
 
-| Version Number | Date       | Description     | Authors                     |
-|----------------|------------|-----------------|-----------------------------|
-| 1.0            | 2019-11-26 | Initial Version | Ryan Wold, Lynnette Jackson |
+| Version Number | Date       | Description     | Authors                                       |
+|----------------|------------|-----------------|-----------------------------------------------|
+| 1.0            | 2019-11-26 | Initial Version | Ryan Wold, Lynnette Jackson                   |
+| 1.1            | 2021-02-05 | Initial Version | [Ryan Wold](https://github.com/ryanwoldatwork)|
 
 # Executive Summary
 
