@@ -26,6 +26,8 @@ There are 2 versions of the API:
 
 Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/api/v0/` and `/api/v1/` respectively.
 
+## OpenAPI Documentation
+
 #### Available API endpoints
 
 * `GET /api/v1/forms`
@@ -45,6 +47,10 @@ https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
 
 For a quick test, try https://api.gsa.gov/analytics/touchpoints/v1/forms.json?API_KEY=YOUR-API-DATA-GOV-KEY
+
+---
+
+Complete OpenAPI documentation is available via https://touchpoints.digital.com/api/.
 
 ### Feedback regarding this API
 
