@@ -50,7 +50,7 @@ For a quick test, try https://api.gsa.gov/analytics/touchpoints/v1/forms.json?AP
 
 ---
 
-Complete OpenAPI documentation is available via https://touchpoints.digital.gov/api/.
+Complete OpenAPI documentation is available via https://touchpoints.app.cloud.gov/api/.
 
 ### Feedback regarding this API
 
