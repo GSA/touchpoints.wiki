@@ -11,15 +11,15 @@ Touchpoints can be run in a docker containers ( via docker-compose ) to provide 
 1. clone touchpoints with `git clone git@github.com:GSA/touchpoints.git`
 1. `cd touchpoints`
 1. checkout github-auth branch ( git checkout github-auth )
-1. copy .env.sample .env
+1. `cp .env.sample .env`
 1. edit .env and enter values for GITHUB_CLIENT_ID, GITHUB_SECRET, S3_AWS_ACCESS_KEY_ID, S3_AWS_SECRET_ACCESS_KEY, S3_BUCKET_NAME & S3_REGION captured above
 1. edit config/database.yml and uncomment host and user variables for development and test
 
 ### Build project
 
-1. build docker images: "docker-compose up --build"
-1. run db:create: "docker-compose exec website rails db:create"
-1. run db:setup: "docker-compose exec website rails db:setup"
+1. build docker images: `docker-compose up --build`
+1. run db:create: `docker-compose exec website rails db:create`
+1. run db:setup: `docker-compose exec website rails db:setup`
 
 ### Starting and stopping Docker container services
 
@@ -29,7 +29,7 @@ Touchpoints can be run in a docker containers ( via docker-compose ) to provide 
 ### Accessing services
 
 1. The webapp can be accessed at http://localhost:3000
-1. The postgres port is exposed and can be accessed at localhost:5432
+1. The postgresql port is exposed and can be accessed at localhost:5432
 
 #### Note about First-time Setup
 
@@ -37,7 +37,7 @@ The first time you log into the webapp using your github credentials you will ge
 
 I did the following to resolve this issue:
 
-1. open a rails console window: "docker-compose exec website rails c"
+1. open a rails console window: `docker-compose exec website rails c`
 1. get my db user object: ">> u = User.where(email: my_email_address).first
 1. update my organization_id and set my admin flag to super user
 * *   u.organization_id =2
