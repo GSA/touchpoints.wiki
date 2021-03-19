@@ -28,7 +28,15 @@ In practice, to gauge whether these artifacts are valuable, ask:
 * Analytics
 * Backlog
 
-## Technical Reference
+## Technical Reference for Touchpoints users
+
+* [API](./API)
+
+## Policy and feedback processes for for Touchpoints users
+
+* [A-11 PRA Guidance](./A-11-PRA-Guidance) 
+
+## Technical Reference for Developers who contribute
 
 * [Testing](./Testing)
 * [Deployment](./Deployment)
