@@ -2,7 +2,7 @@
 
 Touchpoints product docs are loosely based on what our team calls `The Product Cycle`. 
 The Product Cycle embraces living documentation and 
-the concept of blueprints as a shared abstraction to discuss and document product decisions.
+the concept of blueprints as a shared artifacts to discuss and document product decisions.
 
 * [Personas](./Personas)
 * [Use Cases](./Use-Cases)
