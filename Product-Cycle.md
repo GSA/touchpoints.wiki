@@ -6,14 +6,10 @@ Software projects invariably work through the following steps to greater-or-less
 These common product design artifacts can be made into _living artifacts_ by ensuring they stay up-to-date
 and reflect the evolution of thought, design, and system architecture related to Touchpoints.
 
-* [Personas](https://github.com/GSA/touchpoints/blob/main/docs/PERSONAS.md)
-* [Use Cases](https://github.com/GSA/touchpoints/blob/main/docs/USE_CASES.md)
-* Concept Inventory -> Concept Model -> [Data Model](https://github.com/GSA/touchpoints/blob/main/docs/DATA_MODEL.md)
+* [Personas](./Personas)
+* [Use Cases](./Use-Cases)
+* Concept Inventory -> Concept Model -> [Data Model](./Data-Model)
 * Wireframes, sketches, user flows
 * Screen designs
 * [Working, tested software](https://touchpoints-demo.app.cloud.gov)
 * and repeat ➰
-
-### Reference
-
-* https://github.com/GSA/touchpoints/tree/main/docs

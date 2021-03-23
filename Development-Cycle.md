@@ -8,4 +8,4 @@ Assumes a well-formed [User Story + Acceptance Criteria](https://tech.gsa.gov/gu
 
 #### Reference
 
-* https://github.com/GSA/touchpoints/blob/main/docs/DEPLOYMENT.md
+* System [Operations](./Operations)

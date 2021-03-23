@@ -8,7 +8,7 @@ Stories are tracked in Trello.
 * Story card moved to `👀 Review/Acceptance` in Trello
 * After Story Acceptance, the Story card is moved to `🚢 Deploy to Production` in Trello
 * feature noted in RELEASE NOTES
-* system changes are reflected in [system documentation & Diagrams](https://github.com/GSA/touchpoints/tree/main/docs)
+* system changes are reflected in [system documentation & Diagrams](./Data-Model)
 * migration steps documented in the main description of the Pull Request
 * push the code to `main` when ready to deploy to Demo
 * push the code to `production` when ready to deploy to Production
@@ -16,5 +16,5 @@ Stories are tracked in Trello.
 
 ### Related Processes
 
-* [Deployment](https://github.com/GSA/touchpoints/blob/main/docs/DEPLOYMENT.md)
-* Communication - [Release notes](https://github.com/GSA/touchpoints/wiki/Operations)
+* [Deployment](./Operations)
+* [Release notes](./Release-Notes)
