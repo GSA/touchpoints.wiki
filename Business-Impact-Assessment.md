@@ -7,7 +7,7 @@
   Touchpoints
 </h2>
 
-![](https://github.com/GSA/touchpoints/raw/master/app/assets/images/touchpoints-logo-@2x.png?raw=true)
+![](https://github.com/GSA/touchpoints/raw/main/app/assets/images/touchpoints-logo-@2x.png?raw=true)
 
 # Business Impact Analysis
 
@@ -117,7 +117,7 @@ Table 3.1.1 lists the mission/business processes dependent upon Touchpoints for 
 
 | Mission/Business Process | Description     |
 |--------------------------|-----------------|
-| Public users can submit feedback | Public users provide feedback based on public services they've experienced | 
+| Public users can submit feedback | Public users provide feedback based on public services they've experienced |
 | Users can manage a list of Services | Organization Managers can manage a list of Services |
 | Users can manage a list of Touchpoints | Service Managers can manage a list of Touchpoints |
 | Users can create Forms for customer feedback | **Primary use of Touchpoints.** Forms are displayed at a Touchpoint, which is a defined location within a defined digital public Service. Public users submit feedback on forms. |
@@ -127,7 +127,7 @@ Table 3.1.1 lists the mission/business processes dependent upon Touchpoints for 
 
 ## 3.2 Identify Outage Impacts and Estimated Downtime
 
-This section identifies and characterizes the types of impact categories that a system disruption is likely to create in addition to those identified by the FIPS 199 impact level, as well as the estimated downtime that the organization can tolerate for a given process. 
+This section identifies and characterizes the types of impact categories that a system disruption is likely to create in addition to those identified by the FIPS 199 impact level, as well as the estimated downtime that the organization can tolerate for a given process.
 Impact categories should be created and values assigned to these categories in order to measure the level or type of impact a disruption may cause.
 
 ##### Table 3.2.1 Outage Impacts
@@ -137,7 +137,7 @@ The following impact categories represent important areas for consideration in t
 | Impact Category | Severe | Moderate | Minimal |
 |-----------------|--------|----------|---------|
 | Public users can submit feedback                      | |   | x |
-| Users can manage a list of Services                   | | x |   | 
+| Users can manage a list of Services                   | | x |   |
 | Users can manage a list of Touchpoints                | | x |   |
 | Users can create Forms for customer feedback          | |   | x |
 | Users can review feedback Submissions                 | | x |   |
@@ -158,7 +158,7 @@ The table below summarizes the impact on each mission/business process if Touchp
 | Users can analyze feedback Submissions                | Minimal | Moderate | Minimal | Moderate |
 | Users can generate CX reports of feedback Submissions | Minimal | Moderate | Minimal | Moderate |
 
-### 3.3 Estimated Downtime 
+### 3.3 Estimated Downtime
 
 Working directly with mission/business process owners, departmental staff, managers, and other stakeholders, estimate the downtime factors for consideration as a result of a disruptive event.
 
@@ -192,17 +192,17 @@ The following table identifies the resources that compose Touchpoints including 
 
 Reference the [Table 10-2 Software Assets](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit#heading=h.49x2ik5) in the Touchpoints LATO SSP.
 
-A complete list of plugins, extensions, and third party libraries 
+A complete list of plugins, extensions, and third party libraries
 can be reviewed under the Touchpoints repository on Github: https://github.com/gsa/touchpoints.   
-Touchpoints uses a 3rd party dependency scanning service called Snyk to identify CVEs, Versions, and for 3rd party packages and libraries. 
+Touchpoints uses a 3rd party dependency scanning service called Snyk to identify CVEs, Versions, and for 3rd party packages and libraries.
 Access to which can be granted on a need to know basis.
 
-It is assumed that all identified resources support the mission/business processes 
+It is assumed that all identified resources support the mission/business processes
 identified in Section 3.1 unless otherwise stated.
 
 ## 3.5 Identify Recovery Priorities for System Resources
 
-The table below lists the order of recovery for Touchpoints resources. 
+The table below lists the order of recovery for Touchpoints resources.
 The table also identifies the expected time for recovering the resource following a "worst case" (complete rebuild/repair or replacement) disruption.
 
 ##### 3.5.1 Table - RTO Priority

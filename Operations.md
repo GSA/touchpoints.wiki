@@ -40,11 +40,11 @@ the development process. The steps below represent the flow of code from a devel
 ##### How git branches are used
 
 * Code that is releasable lives in the `production` branch on GitHub.
-* Code that is stable lives in the `master` branch.
+* Code that is stable lives in the `main` branch.
 * Code that is in-development lives in the `develop` branch.
 * Developers work in feature-branches, created off the `develop` branch.
 
-##### How code flows from feature to develop to master to production
+##### How code flows from feature to develop to main to production
 
 * LOCAL DEVELOPMENT
 * feature branches are pushed to https://touchpoints-dev-name-of-dev.app.cloud.gov (each Dev has their own Dev environment)
@@ -54,19 +54,19 @@ the development process. The steps below represent the flow of code from a devel
  * upon code commit, Snyk runs automated code scans
 * When a feature branch is code reviewed and clicked-through on , it may be merged to `develop`
 * When a story is completed and ready for Acceptance, a Developer pushes the `develop` or `feature` branch to the Staging environment
-  * [ ] green (passing) master builds get deployed to [Staging](https://touchpoints-staging.app.cloud.gov) automatically via CircleCI
+  * [ ] green (passing) `main` builds get deployed to [Staging](https://touchpoints-staging.app.cloud.gov) automatically via CircleCI
 * ON STAGING...
 * Product Owner accepts or rejects stories and/or features on the [Staging](https://touchpoints-staging.app.cloud.gov) environment.
 * 👀 CODE REVIEW
-* When stories in `develop` are Accepted by the Product Owner on Staging, they can be merged to `master` with the Team's discretion
-* the `develop` branch is merged to `master` via Pull Request
-  * [ ] green (passing) master builds get deployed to [Demo](https://touchpoints-demo.app.cloud.gov) automatically via CircleCI
+* When stories in `develop` are Accepted by the Product Owner on Staging, they can be merged to `main` with the Team's discretion
+* the `develop` branch is merged to `main` via Pull Request
+  * [ ] green (passing) `main` builds get deployed to [Demo](https://touchpoints-demo.app.cloud.gov) automatically via CircleCI
 * ON DEMO...
 * Users can use the product and share feedback continuously ➰ in a Demo environment
 * CREATING A RELEASE:
 * releases are tagged using semantic versioning. for example: `git tag 0.0.1`
 * 🚢 TO PRODUCTION!
-  * [ ] green (passing) master builds can be merged to `production` and then deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
+  * [ ] green (passing) `main` builds can be merged to `production` and then deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
 
 ### Environment variables
 

@@ -6,7 +6,7 @@
   Touchpoints
 </h2>
 
-![](https://github.com/GSA/touchpoints/raw/master/app/assets/images/touchpoints-logo-@2x.png?raw=true)
+![](https://github.com/GSA/touchpoints/raw/main/app/assets/images/touchpoints-logo-@2x.png?raw=true)
 
 # Configuration Management Plan
 
@@ -25,7 +25,7 @@
 * 4.3 Test Automation
 * 4.4 Continuous Integration
 * 5.0 Configuration Management Tools
-* 6.0 Change workflow	
+* 6.0 Change workflow
 
 ### Revision History
 
@@ -37,18 +37,18 @@
 
 # Executive Summary
 
-Configuration Management (CM) is a uniform practice for managing changes in software, hardware and documentation throughout the acquisition or development project. 
+Configuration Management (CM) is a uniform practice for managing changes in software, hardware and documentation throughout the acquisition or development project.
 
-The CM plan should be produced as part of the project planning phase of the Solutions Lifecycle (SLC). 
-The CM activities should continue throughout the life of the delivered end-product, and therefore, at the project’s end, the adopted approach should be transferable to the organization responsible for operational maintenance. The executive summary should be an overview of the CM plan, highlighting the major points of each section in the plan. 
+The CM plan should be produced as part of the project planning phase of the Solutions Lifecycle (SLC).
+The CM activities should continue throughout the life of the delivered end-product, and therefore, at the project’s end, the adopted approach should be transferable to the organization responsible for operational maintenance. The executive summary should be an overview of the CM plan, highlighting the major points of each section in the plan.
 
 # 1.0 Introduction
 
-[Touchpoints](https://touchpoints.digital.gov) is a government wide service provided by the Technology Transformation Services division of the [General Services Administration](https://gsa.gov). 
-The core web application service is run on [Cloud.gov](https://www.cloud.gov). 
+[Touchpoints](https://touchpoints.digital.gov) is a government wide service provided by the Technology Transformation Services division of the [General Services Administration](https://gsa.gov).
+The core web application service is run on [Cloud.gov](https://www.cloud.gov).
 
-The Touchpoints PMO practices agile development, 
-and this configuration management (CM) plan outlines the manner in which the team establishes and maintains consistency and reliability of the system’s performance and its functional attributes as they relate to requirements, design, and operational maintenance throughout the systems lifecycle. 
+The Touchpoints PMO practices agile development,
+and this configuration management (CM) plan outlines the manner in which the team establishes and maintains consistency and reliability of the system’s performance and its functional attributes as they relate to requirements, design, and operational maintenance throughout the systems lifecycle.
 
 This CM Plan documents Touchpoints' development processes, configuration management policies and practices, roles and responsibilities, and the tools used to support these workflows.
 
@@ -60,52 +60,52 @@ This CM Plan documents Touchpoints' development processes, configuration managem
 
 # 3.0 CM Items
 
-The entire Touchpoints system should be under configuration management throughout the Software Development Lifecycle (SDLC): 
+The entire Touchpoints system should be under configuration management throughout the Software Development Lifecycle (SDLC):
 
-* Touchpoints related custom applications 
+* Touchpoints related custom applications
 * The Cloud.gov infrastructure for infrastructure related changes
-* Connections to relevant components managed by GSA IT and Cloud.gov, such as Nessus vulnerability scanners, Firewalls, DNS, OS logging, etc. 
+* Connections to relevant components managed by GSA IT and Cloud.gov, such as Nessus vulnerability scanners, Firewalls, DNS, OS logging, etc.
 
 Specifically, the Configuration Items identified for Touchpoints are identified in Table 10-2 of [Section 10.2 of the Touchpoints SSP](https://docs.google.com/document/d/1qXapEduvOT5ScXpvU18_0qHqziv-G83zV4HumQvVaG8/).
 
 This CM Plan describes policies and practices for common source control, build automation, automated migration and deployment, test automation, and continuous integration. The workflow for change scoping, requests, testing/approvals, and deployment is described. This is also described in the [SSP in Section 13.4 Configuration Management](https://docs.google.com/document/d/1qXapEduvOT5ScXpvU18_0qHqziv-G83zV4HumQvVaG8/).
 
-All code changes must be reflected in GitHub. 
+All code changes must be reflected in GitHub.
 As an agile team, all development cycles are incremental, there is no final push to production followed by a maintenance phase, as in waterfall style software development.
 
 # 4.0 Configuration Management Activities
 
 ## 4.1 Common Source Control
 
-To ensure continuity and reduce the risk of loss of work, all developers check their code in to GitHub as Pull Requests. 
-As such, the entirety of the codebase is discoverable at any time and all changes are tracked on a change by change basis. 
-All code is versioned via Git, including application code, tests, builds, and deployment automations. 
+To ensure continuity and reduce the risk of loss of work, all developers check their code in to GitHub as Pull Requests.
+As such, the entirety of the codebase is discoverable at any time and all changes are tracked on a change by change basis.
+All code is versioned via Git, including application code, tests, builds, and deployment automations.
 Continuous Integration is performed by CircleCI and all Pull Requests are reviewed under an enforced peer review process requiring a Touchpoints PMO or Developer’s approval before adoption into the code base.
 
 ## 4.2 Build Automation
 
-None of the servers in the production or staging environments are created by the Touchpoints PMO. 
-All physical hardware and networking is managed by Cloud.gov and/or GSA IT SecOps. 
+None of the servers in the production or staging environments are created by the Touchpoints PMO.
+All physical hardware and networking is managed by Cloud.gov and/or GSA IT SecOps.
 Configuration management for these static assets/inventories of hosts is accomplished through the use of Cloud Foundry manifest files and Cloud.gov configurations maintained in a GSA controlled [GitHub repository](https://github.com/gsa/touchpoints/).
 
-By automating the configuration of application(s) and baseline OS configuration, 
+By automating the configuration of application(s) and baseline OS configuration,
 we are able to provision and audit the (re-)deployment to servers during routine maintenance or a failure scenario.
 
 # 4.3 Test Automation
 
-The application provisioning code is run through automated testing using RSpec in [CircleCI](https://circleci.com). 
+The application provisioning code is run through automated testing using RSpec in [CircleCI](https://circleci.com).
 All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/touchpoints which is then automatically deployed to the staging environment. Staging features are verified by the Touchpoints PMO.
-Next, code is merged to the `master` branch and automatically deployed to the Demo environment.
+Next, code is merged to the `main` branch and automatically deployed to the Demo environment.
 Then, code is merged to the `production` branch and automatically deployed to the Production environment.
 Code changes may include new features, security fixes, or improvements on existing features, and tests are written as needed for new features in the code or bugs (regression tests).
 
 # 4.4 Continuous Integration
 
 The iterative nature of agile kanban development requires continuous integration.
-Developers always begin work on stories from fresh branches off the `develop` branch. 
+Developers always begin work on stories from fresh branches off the `develop` branch.
 This ensures that every new change will work with the most recent updates to the system and that there will be fewer unforeseeable issues.
 The small size of the team means there is minimal overlap in the areas of the code any one developer is working on, so conflicts are relatively rare.
-In the event that a code change affects the System Security Plan (SSP), 
+In the event that a code change affects the System Security Plan (SSP),
 the affected control response is updated, and the ISSO and ISSM are alerted to the change by the PM.
 
 # 5.0 Configuration Management Tools

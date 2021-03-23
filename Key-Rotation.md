@@ -4,5 +4,4 @@ Related to SSP Control AC-2(j):
 
 * Touchpoints cycles keys and credentials for systems every 6 months, or when a team member leaves
 
-Information on keys and credentials can be found [here](https://github.com/GSA/touchpoints/blob/master/docs/DEPLOYMENT.md)
-
+See [System Components](./System-Components) for a list of systems that may need keys rotated.

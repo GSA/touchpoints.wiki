@@ -20,10 +20,10 @@ Example Form Templates include:
 A FormTemplate is used as template from which to create an instance of a Form from.
 The instance of the Form created is customizable, and belongs to a specific Touchpoint.
 
-* [shared Form layout](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_custom_layout.html.erb) - a common view layout that all Forms are displayed within
-* Form display page [example](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/_a11.html.erb)
-* Form edit page [example](https://github.com/GSA/touchpoints/blob/master/app/views/components/forms/edit/_a11.html.erb)
-* conditional validations on a Submission [example](https://github.com/GSA/touchpoints/blob/master/app/models/submission.rb#L4)
+* [shared Form layout](https://github.com/GSA/touchpoints/blob/main/app/views/components/forms/_custom_layout.html.erb) - a common view layout that all Forms are displayed within
+* Form display page [example](https://github.com/GSA/touchpoints/blob/main/app/views/components/forms/_a11.html.erb)
+* Form edit page [example](https://github.com/GSA/touchpoints/blob/main/app/views/components/forms/edit/_a11.html.erb)
+* conditional validations on a Submission [example](https://github.com/GSA/touchpoints/blob/main/app/models/submission.rb#L4)
 
 So, a Form must have:
 

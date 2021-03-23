@@ -18,4 +18,4 @@ The Touchpoints web application leverages several components; listed below.
 * Synk - dependency scanning
 
 
-To see how these things fit together and how to get them running, see https://github.com/GSA/touchpoints/wiki/Local-Development.
+To see how these things fit together and how to get them running, see [Local Development](./Local-Development).
