@@ -1,3 +1,20 @@
+### Thursday, March 25, 2021
+
+Release `0.66.0`
+
+* Update from Rails 5.2.x to 6.1.x
+* include Questions in /api/v1/ Form responses
+* ensure a question exists before trying to capture its value in fba.js.erb (to improve error handling within the .js)
+
+### Tuesday, March 23, 2021
+
+Release `0.65.0`
+
+* Form Manager can set placeholder text for text questions
+* Form Manager can archive a form with a click
+* Form Manager can add a dropdown with 50 states, as the options
+* .csv export is has columns ordered by `FormSection.position` then `Question.position`
+
 ### Wednesday, March 16, 2021
 
 Release `0.64.0`
@@ -6,6 +23,7 @@ Release `0.64.0`
 * updates to .touchpoint-form .section styles
 * cleanup Forms#show page
 * don't copy last_response_created_at when copying a new Form
+* log deployments in New Relic
 
 ### Wednesday, March 8, 2021
 
