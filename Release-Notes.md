@@ -1,3 +1,12 @@
+### Thursday, April 1, 2021
+
+Release `0.67.0`
+
+* `/touchpoints/:short_uuid.js` is now a valid URL. This is in addition, and ultimately, to replace `/touchpoints/:short_uuid/js`
+* Add support for a hidden-field. The value is set by the question text for now.
+* Validations are added to Questions to ensure answer_field is unique.
+* The Touchpoints embed script can now be generated with an `integrity` hash. **IMPORTANT NOTE**: any changes to a form's display will change the integrity hash (which is intended); thus when a script with integrity hash is deployed and its Touchpoint form is updated, the integrity hash will change, thus invalidating any deployed references to the original hash.
+
 ### Thursday, March 25, 2021
 
 Release `0.66.0`
