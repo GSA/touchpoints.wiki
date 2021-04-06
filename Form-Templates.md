@@ -1,5 +1,3 @@
-# Form Templates 
-
 ## Open-ended Contact Form
 
 The open-ended contact form is designed for ambient, optional feedback from users; as it relates to products and/or services that are being developed, or launched.
