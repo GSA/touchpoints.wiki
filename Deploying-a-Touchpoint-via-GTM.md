@@ -34,7 +34,9 @@ But, GTM can toggle an embedded Touchpoints form with javascript.
 
 ### Translating content
 
-GTM can translate specific content (such as question text) dynamically; on page load.
+GTM can translate specific content (such as question text); on page load. 
+
+Note: each federal agency is responsible for providing their own, approved translated text.
 
 ### Implementing conditional logic for questions
 
