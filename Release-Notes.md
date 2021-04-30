@@ -1,3 +1,22 @@
+### Friday April 30, 2021
+
+Release `0.69.0`
+
+* Enable email notifications for each Submission
+* Enable other email notifications:
+* Touchpoint style changes: 
+  * Wrap form title on a Touchpoint
+  * Increase the bottom margin on the Touchpoint modal
+* Website Inventory:
+  * Indicate staging sites
+
+# April 15, 2021
+
+Release `0.68.0`
+
+* Website Inventory: Admins can now manage a list of websites at /admin/websites
+* On the Form Builder, Form Title and Form Section Titles are now input fields again, instead of contenteditables
+
 ### Thursday, April 1, 2021
 
 Release `0.67.0`
