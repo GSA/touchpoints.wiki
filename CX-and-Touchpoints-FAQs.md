@@ -1,26 +1,3 @@
-#### This page's goal:
-
-* Provide clear guidance to Touchpoints Customers by documenting the answers to common questions the team receives regarding CX CAP Goals and Touchpoints.
-
-Accomplish this by sharing content primarily via:
-
-##### Website for the Feedback Program
-
-* https://feedback.usa.gov
-* https://feedback.usa.gov/services
-* https://feedback.usa.gov/faq
-* https://feedback.usa.gov/touchpoints
-
-##### Website for the Touchpoints product
-
-* https://demo.touchpoints.digital.gov (DEMO site)
-
-##### Touchpoints Application
-
-* https://touchpoints.app.cloud.gov
-
----
-
 # Touchpoints Questions
 
 * Will my data submitted to Touchpoints be automatically visible to the public?
@@ -37,11 +14,11 @@ Accomplish this by sharing content primarily via:
 
 * Can you tell me more about the product?
 
-> Slidedeck (TODO add link)
+> [Slidedeck](https://touchpoints.digital.gov/assets/files/GSA%20-%20Touchpoints%20-%20Product%20Overview.pdf)
 
 * How long does it take to start collecting customer feedback using Touchpoints?
 
-> Create a Form in a few minutes day. Forms require PRA approval. Forms have varying PRA lifecycles.
+> Create a Form in a few minutes. Forms require PRA approval. Forms have varying PRA lifecycles.
 
 > .gov employees can use the [Demo Environment](https://touchpoints-demo.app.cloud.gov) today.
 
