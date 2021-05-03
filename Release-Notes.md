@@ -1,3 +1,11 @@
+### Monday May 3 30, 2021
+
+Release `0.70.0`
+
+* Minor improvements to the style of emails.
+* Enable IP is now a feature. Agencies can toggle this off if desired.
+* Update email recipients for a submission notification.
+
 ### Friday April 30, 2021
 
 Release `0.69.0`
