@@ -1,6 +1,6 @@
 ### Friday May 7 30, 2021
 
-Release `0.70.1`
+Release `0.71.0`
 
 * Initial integration of Site Scanner data (performing a lookup by domain)
 * Update gems
