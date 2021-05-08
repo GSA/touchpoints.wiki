@@ -1,3 +1,20 @@
+### Friday May 7 30, 2021
+
+Release `0.70.1`
+
+* Initial integration of Site Scanner data (performing a lookup by domain)
+* Update gems
+* Update USWDS
+* Form Manager can specify to truncate text in the Responses view to 160 characters, or not
+* Responses list does not include Archived responses by default, but Archived responses can be shown, via display options
+* Form Manager can archive a Submission
+* Form Manager can set received, acknowledged, dispatched, or responded to states for a Submission
+* Added a website search bar
+* Fix question editing UI for Form Managers
+* Each Response now has its own page (and URL) that shows its details
+* Default Star Radio buttons to unselected, rather than 5
+* Fix validation on email and phone for the embedded Touchpoint
+
 ### Monday May 3 30, 2021
 
 Release `0.70.0`
