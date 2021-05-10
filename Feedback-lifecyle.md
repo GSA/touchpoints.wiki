@@ -3,8 +3,10 @@ Below are repeatable steps that outline the general lifecycle for any given piec
 
 ---
 
-First, the user finds a form and kindly provides feedback.
-Then, the user receives a `Success` message and customized `success_text`. This is your first opportunity to provide meaningful direction and context for your user.
+First, the user finds a web form and kindly provides feedback.
+
+Upon submission, the user receives a `Success` message and `success_text` that you can customize. 
+This is your first opportunity to provide meaningful direction and context for your user.
 
 ##### What happens on the backend?
 
