@@ -18,6 +18,8 @@ which has a `aasm_state` equaling `received`.
 
 The system has captured a given piece of feedback.
 
+As a Touchpoints Form Manager, you can enable notifications to be sent to the email addresses of users you specify.
+
 ### Acknowledge
 
 A human looks at the feedback and updates the state to
