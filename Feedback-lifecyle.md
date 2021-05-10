@@ -1,5 +1,3 @@
-# The lifecycle of feedback
-
 Communication is a loop. 
 Below are repeatable steps that outline the general lifecycle for any given piece of feedback.
 
