@@ -1,8 +1,17 @@
-### Friday May 7 30, 2021
+### Thursday May 6, 2021
+
+Release `0.72.0`
+
+* (beta) Add Services, Service Stages, and Barriers - to support Service calculations and Service Inventory
+* (beta) Add Data Collections - to support OMB CX Data Collections as an initial use case
+  * the CX Data Collection required its own scaffolding - `OmbCxReportingCollection`. Keep an eye on this development pattern, for maintenance.
+* Maintain URL intent when logging in. The user no longer is redirected to /admin, when logging in from an /admin/forms/... link.
+
+### Friday May 7, 2021
 
 Release `0.71.0`
 
-* Initial integration of Site Scanner data (performing a lookup by domain)
+* (beta) Initial integration of Site Scanner data (performing a lookup by domain)
 * Update gems
 * Update USWDS
 * Form Manager can specify to truncate text in the Responses view to 160 characters, or not
