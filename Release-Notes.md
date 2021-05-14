@@ -1,4 +1,11 @@
-### Thursday May 6, 2021
+### Thursday May 14, 2021
+
+Release `0.73.0`
+
+* Improve Data Collections page layouts
+* Migrate OmbCxReportingCollection data fields from strings to integers
+
+### Thursday May 13, 2021
 
 Release `0.72.0`
 
