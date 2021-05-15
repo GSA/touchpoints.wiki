@@ -1,3 +1,10 @@
+### Thursday May 15, 2021
+
+Release `0.74.0`
+
+* Fix Organization dropdown; to select a persisted selection, for Services and Data Collections
+* Add "change_requested" as a state for a Data Collection
+
 ### Thursday May 14, 2021
 
 Release `0.73.0`
