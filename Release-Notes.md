@@ -1,4 +1,12 @@
-### Thursday May 15, 2021
+### Monday May 17, 2021
+
+Release `0.75.0`
+
+* While viewing responses, ensure Response Viewer can update text truncation for long text responses
+* Summary report for a set of Data Collections (for ~20 OMB CX Data Collections)
+* Calculate 0-5.0 scale totals and display the result on individual OMB CX Reporting Collections and the CX reporting summary
+
+### Friday May 14, 2021
 
 Release `0.74.0`
 
