@@ -1,3 +1,13 @@
+### Wednesday May 19, 2021
+
+Release `0.76.0`
+
+* Admin can copy a Data Collection
+* add Puerto Rico to States dropdown
+* update "Powered by" to "Provided by"
+* Improve reporting for individual A-11 CX forms, and the Data Collection rollup by adding answers counts per question (not all questions are answered for a given response, and this can impact response volume based calculations)
+* update gems
+
 ### Monday May 17, 2021
 
 Release `0.75.0`
