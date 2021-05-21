@@ -35,6 +35,16 @@ are not available for public Users.
 * Form Manager can see Responses
 * Currently disabled: Form Manager is notified via email when a Response is created
 * [outside Touchpoints] Form Manager cam share a Touchpoints form URL via their tool of choice
+* Form Manager can invite a user to Touchpoints
+
+### Website Owner
+
+* User can create and manage a new website inventory record
+
+### Person who responds to Data Collections
+
+* User can draft and submit a Data Collection
+* Touchpoints Admin can publish or request changes on a Data Collection
 
 ### Response Viewer `response_viewer`
 
