@@ -31,6 +31,15 @@ Manages all aspects of Touchpoints, including:
 
 * Read-only access to a Form and its Responses
 
+##### Website Owner
+
+* User can create and manage a new website inventory record
+
+##### Person who responds to Data Collections
+
+* User can draft and submit a Data Collection
+  * (only OMB CX Quarterly submissions for now)
+
 ##### Public users
 
 * a non logged-in public user who uses a .gov website to access and or complete a Touchpoint form
