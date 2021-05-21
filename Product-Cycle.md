@@ -1,4 +1,4 @@
-The Touchpoints team embraces the value of documentation and part of the software product.
+The Touchpoints team embraces the value of documentation as a shared design artifact.
 Software is never done and thus managing product is a recurring cycle.
 This cycle can be referred to as The Product Cycle.
 
