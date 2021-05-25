@@ -1,9 +1,15 @@
 ### Monday May 24, 2021
 
-* Form Manager can customized Success Text Heading (in addition to the Success Text Body)
-* improve the display of Response details by showing line breaks
+Release `0.78.0`
+
+* Send daily and weekly email summaries of Responses
+* update gems
+* fix markup in instructions
 
 Release `0.77.0`
+
+* Form Manager can customized Success Text Heading (in addition to the Success Text Body)
+* improve the display of Response details by showing line breaks
 
 ### Wednesday May 19, 2021
 
