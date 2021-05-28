@@ -1,3 +1,12 @@
+### Friday May 28, 2021
+
+Release `0.79.0`
+
+* System de-activates users after 90 days
+* System sends email to users 7 days prior to deactivation
+* System sends email to users 14 days prior to deactivation
+* Update Website Scanner results display on the Website Scorecard (beta)
+
 ### Monday May 24, 2021
 
 Release `0.78.0`
