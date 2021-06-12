@@ -1,5 +1,17 @@
 ### Friday May 28, 2021
 
+Release `0.81.0`
+
+* tighten permissions on questions feed
+
+Release `0.80.0`
+
+* add a questions feed to begin to explore question content via text analysis
+* the Touchpoints-hosted public form now has an html title of `Touchpoints feedback form - {{form.title}}`, to help when users click through to the website. Previously, the html title was `Touchpoints` for every form.
+* improve error messaging for email fields
+
+### Friday May 28, 2021
+
 Release `0.79.0`
 
 * System de-activates users after 90 days
