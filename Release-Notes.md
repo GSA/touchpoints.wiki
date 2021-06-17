@@ -1,3 +1,18 @@
+### Thursday June 17, 2021
+
+Release `0.83.0`
+
+* add Collections link to the nav
+* fix Admin's ability to change a user's Organization
+* for /api/v1/forms.json response, do not include its submissions
+
+### Wednesday June 16, 2021
+
+Release `0.82.0`
+
+* enable Data Collections to be submitted, then published (updating its `status`)
+* add LogStop to scrub data for possible PII (beta)
+
 ### Friday May 28, 2021
 
 Release `0.81.0`
