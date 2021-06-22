@@ -1,5 +1,11 @@
 ### Thursday June 17, 2021
 
+Release `0.84.0`
+
+* enable a non-admin user to access their Organization's Data Collections
+
+### Thursday June 17, 2021
+
 Release `0.83.0`
 
 * add Collections link to the nav
