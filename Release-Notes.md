@@ -1,4 +1,13 @@
-### Thursday June 17, 2021
+### Wednesday June 23, 2021
+
+Release `0.85.0`
+
+* reset copied Collections to zero
+* don't require Start and End dates for Collections
+* sort Collections by org.name, year, then quarter
+* color-code Collections by status (draft, submitted, published, change_requested)
+
+### Tuesday June 22, 2021
 
 Release `0.84.0`
 
