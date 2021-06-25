@@ -1,3 +1,12 @@
+### Friday June 25, 2021
+
+* Release `0.86.0`
+
+* when copying a Form, set the Organization to the user's org
+* fix Form Section sorting
+* send a mail notification when a Data Collection is submitted
+* remove Edit button once a Data Collection has been submitted
+
 ### Wednesday June 23, 2021
 
 Release `0.85.0`
