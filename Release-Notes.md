@@ -1,6 +1,6 @@
 ### Friday June 25, 2021
 
-* Release `0.86.0`
+Release `0.86.0`
 
 * when copying a Form, set the Organization to the user's org
 * fix Form Section sorting
