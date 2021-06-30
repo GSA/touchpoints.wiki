@@ -1,3 +1,9 @@
+### Wednesday June 30, 2021
+
+* Data Collections show previews of the same CX charts available on performance.gov
+* Show Collection Organization name and HISP name
+* Add Service.url
+
 ### Tuesday June 29, 2021
 
 Release `0.88.0`
