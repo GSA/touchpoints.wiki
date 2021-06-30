@@ -1,3 +1,18 @@
+### Tuesday June 29, 2021
+
+Release `0.88.0`
+
+* remove Question and Responses count on Form nav
+* add HISP CX attributes to Service
+* Service Manager can mark a Service as a "HISP"
+* Collections now reference Services
+
+Release `0.87.0`
+
+* Display a table showing Received, Acknowledged, Dispatched, Resolved states, for active and archived Responses
+* display CX data in CSV format for Collections
+* fix off-by-one month error when showing Response created_at date in the UI
+
 ### Friday June 25, 2021
 
 Release `0.86.0`
