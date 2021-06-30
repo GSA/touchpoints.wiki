@@ -1,4 +1,4 @@
-Touchpoints can be delivered in a few different ways:
+Touchpoints can be delivered to users in a few different ways:
 
 1. On the [Touchpoints website](https://touchpoints.app.cloud.gov)
 1. On your Website
