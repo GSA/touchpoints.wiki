@@ -33,6 +33,13 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 * `GET /api/v1/forms`
 * `GET /api/v1/forms/:id` - also returns an array of Responses, or "submissions"
 
+#### Query parameters
+
+* `page_size` - value can be set between 1 to 500.  defaults to 500
+* `page` - defaults to 1
+* `start_date` - set in YYYY-MM-DD format. defaults to 1 year ago
+* `end_date` - set in YYYY-MM-DD format. defaults to tomorrow
+
 #### Example Requests
 
 For the `/v0` api:
