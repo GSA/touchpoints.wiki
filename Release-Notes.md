@@ -1,8 +1,21 @@
-### Wednesday June 30, 2021
+### Friday July 9, 2021
+
+Release `0.91.0`
+
+* fix "other" buttons for the embedded Touchpoint form
+* add `repository_url` for Websites
+
+### July 3, 2021
+
+Release `0.90.0`
 
 * Data Collections show previews of the same CX charts available on performance.gov
 * Show Collection Organization name and HISP name
 * Add Service.url
+
+### July 1, 2021
+
+Release `0.89.0`
 
 ### Tuesday June 29, 2021
 
