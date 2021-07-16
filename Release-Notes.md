@@ -1,3 +1,19 @@
+### Thursday July 15, 2021
+
+Release `0.93.0`
+
+* fix submission pagination
+* display a message if Site Scanner result is not available
+* show Data Collections for a Service
+
+### Wednesday July 14, 2021
+
+Release `0.92.0`
+
+* add pagination links to form API response
+* reorder submissions table to show View, Flag, and Archive buttons on the left side (limit width of open text fields in the table)
+* improve validations each OMB Reporting Collection
+
 ### Friday July 9, 2021
 
 Release `0.91.0`
