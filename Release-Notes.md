@@ -1,3 +1,13 @@
+### Thursday July 19, 2021
+
+Release `0.94.0`
+
+* update Step Indicator on the Form#show page, to use the USWDS styling (rather than custom)
+* use `nowrap` for truncated text only
+* enable Website Contact emails and Site Owner emails
+* Form Manager can add a hidden field to a form
+* rename Scorecard to Statuscard
+
 ### Thursday July 15, 2021
 
 Release `0.93.0`
