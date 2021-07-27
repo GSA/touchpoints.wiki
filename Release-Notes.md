@@ -1,3 +1,12 @@
+### Tuesday July 27, 2021
+
+Release `0.95.0`
+
+* add Website cost fields to Websites
+* move the Delivery Method from Survey#edit, to its own tab
+* update gems
+* update ruby to 2.7.4
+
 ### Thursday July 19, 2021
 
 Release `0.94.0`
