@@ -1,3 +1,11 @@
+### Wednesday July 28, 2021
+
+Release `0.96.0`
+
+* When archiving a Submission, remove it from the view (rather than just indicating it was archived, then requiring a refresh)
+* Translate the `unauthorized host` error message
+* Update .csv form of HISP data for performance.gov - remove whitespaces in csv
+
 ### Tuesday July 27, 2021
 
 Release `0.95.0`
