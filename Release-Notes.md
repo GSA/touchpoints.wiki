@@ -1,3 +1,16 @@
+### Wednesday July 29, 2021
+
+Release `0.98.0`
+
+* fix bug in Form Builder when creating several questions in a row
+* create Data Collection from the Services#show page 
+
+### Wednesday July 28, 2021
+
+Release `0.97.0`
+
+* update HISPs download format
+
 ### Wednesday July 28, 2021
 
 Release `0.96.0`
