@@ -1,4 +1,16 @@
-### Wednesday July 29, 2021
+### Tuesday August 3, 2021
+
+* Add High Impact Service Provider
+  * has many Services
+  * belongs to Organization
+
+### Friday July 30, 2021
+
+Release `0.99.0`
+
+* update HISP .csv download data (downcase Department abbreviation)
+
+### Thursday July 29, 2021
 
 Release `0.98.0`
 
