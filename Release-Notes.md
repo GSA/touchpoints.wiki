@@ -1,3 +1,41 @@
+### Friday August 6, 2021
+
+Release `0.107.0`
+
+* add ServiceProvider.new flag
+* HISP Reporting updates
+
+### Friday August 5, 2021
+
+Release `0.106.0`
+
+* HISP Reporting updates
+
+Release `0.105.0`
+
+* HISP Reporting updates
+
+Release `0.104.0`
+
+* Admin can send Website Data Collection email to Website Managers
+* HISP Reporting updates, for Admins
+
+Release `0.103.0`
+
+* HISP Reporting updates
+
+Release `0.102.0`
+
+* HISP Reporting updates
+* Move Survey delete button to Survey#show page
+
+### Tuesday August 3, 2021
+
+Release `0.101.0`
+
+* HISP Reporting updates, for Admins
+
+
 ### Tuesday August 3, 2021
 
 * Add High Impact Service Provider
