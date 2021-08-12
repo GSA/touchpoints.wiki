@@ -1,3 +1,24 @@
+### August 11, 2021
+
+Release `0.110.0`
+
+* ServiceProvider requires slug (slug is used to associate Services to Service Providers for performance.gov reporting)
+* Move Admin options from Form#edit to Form#show page
+* Fix Website Data Collection email link
+* Make hisps.csv available at is own endpoint
+
+### Friday August 6, 2021
+
+Release `0.109.0`
+
+* fix HISP report query (to not duplicate HISPs)
+
+### Friday August 6, 2021
+
+Release `0.108.0`
+
+* include the Service Provider's unique id (slug) when listing HISPs
+
 ### Friday August 6, 2021
 
 Release `0.107.0`
