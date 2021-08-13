@@ -1,4 +1,15 @@
-### August 11, 2021
+### Thursday August 12, 2021
+
+Release `0.111.0`
+
+* Admin can set a ServiceProvider as inactive
+* Admin can create Goals
+* Admin can create Milestones (for those Goals)
+* Form Manager can edit a form's logo on the Form Builder
+* Form Manager can edit a form's success text on the Form Builder
+* Update "Website Owner" language to "Website Manager"
+
+### Wednesday August 11, 2021
 
 Release `0.110.0`
 
