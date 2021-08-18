@@ -1,3 +1,24 @@
+### Wednesday August 18, 2021
+
+Release `0.114.0`
+
+* Add Organizational Website Manager role
+* updates to Websites#show
+
+### Friday August 13, 2021
+
+Release `0.113.0`
+
+* deprecate Forms#edit page. All actions can be performed on #show and #questions.
+* add Service Detail in the OMB CX Collections dropdown
+
+### Thursday August 13, 2021
+
+Release `0.112.0`
+
+* remove the Compliance tab from Forms
+* update Admin links
+
 ### Thursday August 12, 2021
 
 Release `0.111.0`
