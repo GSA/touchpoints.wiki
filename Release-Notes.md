@@ -12,7 +12,7 @@ Release `0.113.0`
 * deprecate Forms#edit page. All actions can be performed on #show and #questions.
 * add Service Detail in the OMB CX Collections dropdown
 
-### Thursday August 13, 2021
+### Friday August 13, 2021
 
 Release `0.112.0`
 
