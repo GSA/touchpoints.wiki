@@ -37,6 +37,11 @@ are not available for public Users.
 * [outside Touchpoints] Form Manager cam share a Touchpoints form URL via their tool of choice
 * Form Manager can invite a user to Touchpoints
 
+
+### Organizational Website Owner
+
+* User can create and manage all website inventory records for an organization
+
 ### Website Owner
 
 * User can create and manage a new website inventory record
