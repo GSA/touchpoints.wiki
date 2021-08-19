@@ -10,7 +10,12 @@ Roles based on a User's `admin` flag
 
 * `Admin` - access to all aspects of Touchpoints System
 
-Roles based on Service Permissions
+Permissions related to Websites 
+
+* `Organizational Website Manager` - a user with a User record with the `organizational_website_manager` flag - can edit and update all Website records for an organization
+* `Website Manager` - a user with an email matching the listed `Website Manager` field for a Website, can edit and update the Website.
+
+Permissions related to Forms and their Responses
 
 * `Form Manager` - access to all aspects of a Form and its Responses
 * `Response Viewer` - read-only access to a Form and its Responses
