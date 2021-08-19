@@ -31,9 +31,13 @@ Manages all aspects of Touchpoints, including:
 
 * Read-only access to a Form and its Responses
 
-##### Website Owner
+##### Organizational Website Manager
 
-* User can create and manage a new website inventory record
+* User can create and edit all Website records for their Organization
+
+##### Website Manager
+
+* User can create and edit a Website record
 
 ##### Person who responds to Data Collections
 
