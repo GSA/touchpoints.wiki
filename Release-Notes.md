@@ -1,3 +1,10 @@
+### Friday August 20, 2021
+
+Release `0.115.0`
+
+* update gems, including Rails
+* disable the submit button after click, to prevent duplicate submissions
+
 ### Wednesday August 18, 2021
 
 Release `0.114.0`
