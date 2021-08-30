@@ -1,3 +1,12 @@
+### Friday August 30, 2021
+
+Release `0.116.0`
+
+* update USWDS
+* add USWDS pagination styles
+* emit events on Website Create, Read, Update, and Delete
+* send email to Admins when a new website is created (beginning of a website workflow/lifecycle)
+
 ### Friday August 20, 2021
 
 Release `0.115.0`
