@@ -1,4 +1,17 @@
-### Friday August 30, 2021
+### Wednesday September 1, 2021
+
+Release `0.118.0`
+
+* add an /events page to Forms, Websites, and Data Collections
+* update website copy
+
+### Tuesday August 31, 2021
+
+Release `0.117.0`
+
+* add help buttons to Website inventory, per EDX feedback
+
+### Friday August 27, 2021
 
 Release `0.116.0`
 
