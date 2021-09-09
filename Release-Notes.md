@@ -1,3 +1,20 @@
+### Thursday September 9, 2021
+
+Release `0.120.0`
+
+* update login.gov buttons
+* fix CX Details csv
+* update the email header logo to link to Touchpoints
+* use USWDS modal for /users/sign_in terms
+
+### Friday September 3, 2021
+
+Release `0.119.0`
+
+* make the websites search case-insensitive
+* add Website.uswds_version
+* add descriptions for Website Type of Sites and Digital Brand Categories
+
 ### Wednesday September 1, 2021
 
 Release `0.118.0`
