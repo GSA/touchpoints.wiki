@@ -1,3 +1,10 @@
+### Thursday September 16, 2021
+
+Release `0.121.0`
+
+* filter HISP question details by quarter
+* start to calculate total CX volume for p.gov graphs at /admin/collections
+
 ### Thursday September 9, 2021
 
 Release `0.120.0`
