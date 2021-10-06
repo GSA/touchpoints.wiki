@@ -1,3 +1,47 @@
+### Tuesday October 5, 2021
+
+Release `0.127.0`
+
+* add date_select component in the Form Builder
+* add admin reporting table for Survey lifespan
+* add /api/v1/websites.json endpoint
+* add an endpoint to export top-level domains and their subdomains, as a dendogram
+
+### Friday October 1, 2021
+
+Release `0.126.0`
+
+* add agency summary to for admin reporting
+* don't copy a Data Collection's Reflection Text
+* list a user's websites
+
+### Wednesday September 22, 2021
+
+Release `0.125.0`
+
+* upgrade AASM
+* show (page 1 of x) on Surveys
+* update Website admin reporting
+
+### Tuesday September 21, 2021
+
+Release `0.124.0`
+
+* updates to Websites admin screens
+
+### Tuesday September 20, 2021
+
+Release `0.123.0`
+
+* add table sorting
+* refactor CX charts
+
+### Tuesday September 16, 2021
+
+Release `0.122.0`
+
+* update CX HISP reporting
+
 ### Thursday September 16, 2021
 
 Release `0.121.0`
