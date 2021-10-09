@@ -1,4 +1,4 @@
-### Tuesday October 8, 2021
+### Friday October 8, 2021
 
 Release `0.128.0`
 
