@@ -1,3 +1,10 @@
+### Tuesday October 8, 2021
+
+Release `0.128.0`
+
+* show character counts for Instructions and Disclaimer text on the Form Builder
+* enable an office dendogram via /admin/websites/dendrogram?office=true
+
 ### Tuesday October 5, 2021
 
 Release `0.127.0`
