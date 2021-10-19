@@ -1,3 +1,10 @@
+### Tuesday October 19, 2021
+
+Release `0.129.0`
+
+* Website Managers can add tags to a Website
+  * Users can search Websites by tags
+
 ### Friday October 8, 2021
 
 Release `0.128.0`
