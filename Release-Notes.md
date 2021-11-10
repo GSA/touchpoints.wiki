@@ -1,3 +1,13 @@
+### Tuesday November 10, 2021
+
+Release `0.130.0`
+
+* Response Viewers can tag submissions
+* Response Viewers can search by tag
+* Updates to Websites#show page format (2-columns, field groupings and cleanup)
+* Localize form text and login text
+* Track version history for Website records
+
 ### Tuesday October 19, 2021
 
 Release `0.129.0`
