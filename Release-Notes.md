@@ -1,3 +1,10 @@
+### Wednesday November 17, 2021
+
+Release `0.131.0`
+
+* load form charts asynchronously, to not timeout the page for forms with many responses
+* order CX services in a consistent, repeatable order, for reporting (show the services in the same order for users)
+
 ### Tuesday November 10, 2021
 
 Release `0.130.0`
