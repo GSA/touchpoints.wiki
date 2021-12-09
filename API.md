@@ -32,6 +32,7 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 
 * `GET /api/v1/forms`
 * `GET /api/v1/forms/:id` - also returns an array of Responses, or "submissions"
+* `GET /api/v1/websites`
 
 #### Query parameters
 
