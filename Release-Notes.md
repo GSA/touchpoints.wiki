@@ -1,3 +1,14 @@
+### Monday December 13, 2021
+
+Release `0.132.0`
+
+* add /api/v1/service_providers
+* improve reporting performance for forms with many responses
+* update Survey Lifespan report
+* improve flash message text when an inactive user tries to login; add an email for the user to contact
+* fix view button for Response Viewer
+* show a user's Data Collections
+
 ### Wednesday November 17, 2021
 
 Release `0.131.0`
