@@ -1,3 +1,20 @@
+### Tuesday December 14, 2021
+
+Release `0.134.0`
+
+* filter collections by year, in addition to quarter
+* fix Responses csv export button by having it make an async call that returns .json and waits for a delayed job
+* add spec for Collection filtering, across years
+* query for registry activity stats
+* allow Response Viewers to archive forms
+
+### Monday December 13, 2021
+
+Release `0.133.0`
+
+* fix asset pipeline issue (path was showing twice?)
+* include basic Registry screens for admins only
+
 ### Monday December 13, 2021
 
 Release `0.132.0`
