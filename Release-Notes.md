@@ -1,3 +1,21 @@
+### Monday January 3, 2022
+
+Release `0.136.0`
+
+* support APG - Goal Targets, Goals, Milestones, Objectives
+* tag Organizations
+* tag Services
+* add Performance Manager and Registry Manager roles
+* Update Service form to support HISP data intake for the Service Definition process
+* simplify Service Stages interface
+
+### Thursday December 16, 2021
+
+Release `0.135.0
+
+* update Service Provider instruction text
+* set ServiceProvider dropdown based on parameter (to prevent the user from having to set it)
+
 ### Tuesday December 14, 2021
 
 Release `0.134.0`
