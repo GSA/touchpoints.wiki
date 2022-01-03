@@ -35,6 +35,14 @@ Manages all aspects of Touchpoints, including:
 
 * User can create and edit all Website records for their Organization
 
+##### Performance Manager
+
+* Manages Goal Targets, Goals, Objectives
+
+##### Registry Manager
+
+* Manages /admin/registry, /registry, Websites, Digital Products, and Social Media Accounts (similar to the Digital Registry)
+
 ##### Website Manager
 
 * User can create and edit a Website record
