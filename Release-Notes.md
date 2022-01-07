@@ -1,3 +1,10 @@
+### Thursday January 6, 2022
+
+Release `0.137.0`
+
+* show Services to all users, instead of only admins
+* only allow Services to be edited by their owners, and Touchpoint Admins
+
 ### Monday January 3, 2022
 
 Release `0.136.0`
