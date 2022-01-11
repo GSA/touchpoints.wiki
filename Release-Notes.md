@@ -1,3 +1,11 @@
+### Thursday January 10, 2022
+
+Release `0.138.0`
+
+* enable an Admin to set *any* user as a Service Owner; whereas users normally select from users in their org only
+* show Service Owner on /admin/services/:id/
+* order Websites by domain
+
 ### Thursday January 6, 2022
 
 Release `0.137.0`
