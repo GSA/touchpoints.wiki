@@ -1,4 +1,11 @@
-### Thursday January 10, 2022
+### Tuesday January 11, 2022
+
+Release `0.139.0`
+
+* Add report for surveys with no submissions in last 90 days
+* fix bug where service_id is blank
+
+### Monday January 10, 2022
 
 Release `0.138.0`
 
