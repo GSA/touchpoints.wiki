@@ -1,5 +1,12 @@
 ### Friday January 14, 2022
 
+Release `0.141.0`
+
+* Update HISP 7-question titles to align with the [Federal Register](https://www.federalregister.gov/documents/2019/07/03/2019-14217/information-collection-improving-customer-experience-implementation-of-section-280-of-omb-circular) language
+* Show Service Provided in Service details
+
+### Friday January 14, 2022
+
 Release `0.140.0`
 
 * Add service_provided to hisp download (for performance.gov)
