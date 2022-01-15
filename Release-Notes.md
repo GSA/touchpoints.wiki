@@ -1,3 +1,9 @@
+### Friday January 14, 2022
+
+Release `0.140.0`
+
+* Add service_provided to hisp download (for performance.gov)
+
 ### Tuesday January 11, 2022
 
 Release `0.139.0`
