@@ -13,3 +13,11 @@ Therefore, Touchpoints provides a place to inventory Services.
 ## Viewing an individual Service
 
 ![](./assets/services-show.png)
+
+## States of a Service
+
+1. When a Service is created, is gets a default status of `created`.
+1. When the Service Owner is ready, they can "Submit the Service for OMB Review", and gets a `submitted` status.
+1. When the OMB Staff reviews the Service, they can "Approve" the form, and gets an `approved` status.
+1. When the Service Owner is ready, they can "Make this form Live", and gets a `live` status.
+1. When the Service Owner is ready, they can "Archive" the form, and gets an `archived` status.
