@@ -1,3 +1,10 @@
+### Wednesday January 19, 2022
+
+Release `0.142.0`
+
+* set OMB number on a form's edit view
+* update HISP reporting - add a .csv endpoint, remove the accordion and csv text
+
 ### Friday January 14, 2022
 
 Release `0.141.0`
