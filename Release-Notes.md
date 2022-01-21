@@ -1,3 +1,12 @@
+### Friday January 21, 2022
+
+Release `0.144.0`
+
+* refactor hisp_services.csv output
+* show organizations index and show pages to users
+* basic services api endpoint (alpha)
+* fix: persist Service.kind
+
 ### Thursday January 20, 2022
 
 Release `0.143.0`
