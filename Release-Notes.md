@@ -1,3 +1,11 @@
+### Thursday January 20, 2022
+
+Release `0.143.0`
+
+* add /admin/personas
+* scope User dropdowns to active users only
+* add states to a Service to allow approval and archival workflow, after a Service designation exercise
+
 ### Wednesday January 19, 2022
 
 Release `0.142.0`
