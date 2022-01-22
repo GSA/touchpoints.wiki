@@ -1,5 +1,10 @@
 ### Friday January 21, 2022
 
+Release `0.145.0`
+
+* update Service notification email text
+* add api endpoints for Goals and Objectives
+
 Release `0.144.0`
 
 * refactor hisp_services.csv output
