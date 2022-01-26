@@ -1,3 +1,11 @@
+### Tuesday January 25, 2022
+
+Release `0.146.0`
+
+* add Service Provider name to Services listing
+* add organizations api endpoint
+* update gems
+
 ### Friday January 21, 2022
 
 Release `0.145.0`
