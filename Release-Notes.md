@@ -1,10 +1,20 @@
+### Wednesday January 26, 2022
+
+Release `0.148.0`
+
+* 
+
+### Wednesday January 26, 2022
+
+Release `0.147.0`
+
+* add four_year_goal attribute to Goal serializer
+
 ### Tuesday January 25, 2022
 
 Release `0.146.0`
 
-* add Service Provider name to Services listing
-* add organizations api endpoint
-* update gems
+* add performance urls to Organization
 
 ### Friday January 21, 2022
 
