@@ -1,3 +1,10 @@
+### Thursday January 26, 2022
+
+* move APG reporting page to a more single-page experience. User can create 4-year, 2-year goals, and Objectives
+* update Collection.reflection text to a text field, limited to 1000 characters
+
+Release `0.149.0`
+
 ### Wednesday January 26, 2022
 
 Release `0.148.0`
