@@ -1,9 +1,19 @@
+### Monday January 31, 2022
+
+Release `0.150.0`
+
+* on the Data Collection pages, send a heartbeat signal when leaving an input, to help prevent a user timeout
+* enforce Service Manager permissions on Services (rather than Admin permissions)
+* Service Managers can export Services to .csv
+* reference /admin/organizations pages by slug - eg: /admin/organizations/gsa
+* Admin can sort users by last_signed_in_at
+
 ### Thursday January 26, 2022
+
+Release `0.149.0`
 
 * move APG reporting page to a more single-page experience. User can create 4-year, 2-year goals, and Objectives
 * update Collection.reflection text to a text field, limited to 1000 characters
-
-Release `0.149.0`
 
 ### Wednesday January 26, 2022
 
