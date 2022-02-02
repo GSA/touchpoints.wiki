@@ -8,6 +8,8 @@ Therefore, Touchpoints provides a place to inventory Services.
 
 ## Viewing the list of all Services
 
+https://touchpoints.app.cloud.gov/admin/services
+
 ![](./assets/services-index.png)
 
 ## Viewing an individual Service
