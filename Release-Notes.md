@@ -1,3 +1,9 @@
+### Thursday Feb 3, 2022
+
+Release `0.151.0`
+
+* Admin can inactivate users with no activity in 3 months
+
 ### Monday January 31, 2022
 
 Release `0.150.0`
