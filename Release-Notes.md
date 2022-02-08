@@ -1,3 +1,10 @@
+### Thursday Feb 7, 2022
+
+Release `0.152.0`
+
+* add an API endpoint for Collections
+* update HISP .csv downloads
+
 ### Thursday Feb 3, 2022
 
 Release `0.151.0`
