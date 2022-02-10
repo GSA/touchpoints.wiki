@@ -1,10 +1,13 @@
-### Thursday Feb 7, 2022
+### Wednesay Feb 9, 2022
 
-Release `0.152.0`
+Release `0.153.0`
 
-* add an API endpoint for Collections
-* update HISP .csv downloads
-### Thursday Feb 7, 2022
+* Service Providers and Services can now have multiple managers (users) assigned
+* email Website Managers when new websites are created
+* Website Manager can associate a Website to a Service
+* add Service and Service Provider API endpoints
+
+### Thursday Feb 3, 2022
 
 Release `0.152.0`
 
