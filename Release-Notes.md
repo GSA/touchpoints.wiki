@@ -1,4 +1,4 @@
-### Wednesay Feb 9, 2022
+### Wednesday Feb 9, 2022
 
 Release `0.153.0`
 
