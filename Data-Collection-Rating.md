@@ -1,9 +1,7 @@
 After a Data Reporter submits a Data Collection,
 the Data Collector reviews the submitted Data Collection and marks it red, yellow, or green.
 
-#### 🟢 Green
-
-Reporting within A-11 guidelines A future quarter
+#### 🟢 Green - Reporting within A-11 guidelines
 
 At least one HISP Service detail is reported, in full; meaning Satisfaction and Trust scores exist for the service, including all figures for the Service detail report, and reflection text for the Collection.
 
