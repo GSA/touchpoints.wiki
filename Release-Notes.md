@@ -1,3 +1,11 @@
+### Wednesday Feb 11, 2022
+
+Release `0.154.0`
+
+* add tags to goals
+* service manager can review and export Service record history
+* Touchpoints can now set a Heartbeat that sends a signal to the server to help keep sessions alive for longer than 15 minutes; this helps prevent users from getting logged out when on a static page for more than 15 minutes (eg: filling out a form with 70 fields)
+
 ### Wednesday Feb 9, 2022
 
 Release `0.153.0`
