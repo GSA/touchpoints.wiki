@@ -1,3 +1,11 @@
+### Wednesday Feb 16, 2022
+
+Release `0.156.0`
+
+* website owners can add website managers
+* update versions table styles
+* ensure org abbreviations are unique
+
 ### Monday Feb 14, 2022
 
 Release `0.155.0`
