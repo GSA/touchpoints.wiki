@@ -1,3 +1,10 @@
+### Friday Feb 18 2022
+
+Release `0.157.0`
+
+* send emails to Performance Managers
+* add UUID to submissions.csv download
+
 ### Wednesday Feb 16, 2022
 
 Release `0.156.0`
