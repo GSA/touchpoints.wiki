@@ -1,3 +1,11 @@
+### Friday Feb 25 2022
+
+Release `0.158.0`
+
+* add API endpoint for /omb_cx_reporting_collections
+* add User.first_name, last_name, and title, for performance.gov reporting
+* draw state diagrams of stateful objects that use `aasm`
+
 ### Friday Feb 18 2022
 
 Release `0.157.0`
