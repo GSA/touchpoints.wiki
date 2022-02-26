@@ -1,10 +1,26 @@
 ### Friday Feb 25 2022
 
-Release `0.158.0`
+Release `0.161.0`
+
+* add attributes to Goals api response
+
+(Skipped 0.160.0) release due to duplicate 0.158.0 tag
+
+Release `0.159.0`
+
+* add attributes to Collections api response
+
+Release `0.158.0` (note: a second 0.158.0 release was tagged, by mistake)
 
 * add API endpoint for /omb_cx_reporting_collections
 * add User.first_name, last_name, and title, for performance.gov reporting
 * draw state diagrams of stateful objects that use `aasm`
+
+### Wednesday Feb 23 2022
+
+Release `0.158.0`
+
+* 
 
 ### Friday Feb 18 2022
 
