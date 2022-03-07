@@ -55,9 +55,21 @@ but more sites will be scanned over time.
 
 ![](./assets/websites/statuscard.png)
 
-### Ask a question or request assistance with a website task
+### Field definitions
 
-TBD.
+* production_status
+  * Production (site is live, public-facing)
+  * Request_approved (site has been approved and will soon be live)
+* type_of_site
+  * Informational (content-heavy sites)
+  * Application (URL takes users directly to an application)
+  * application login (URL takes users to a login page for an application)
+* Digital_brand_category
+  * GSA business (hosted and managed by GSA)
+  * Hybrid (hosted by GSA and co-managed with at least one other agency)
+
+
+### Ask a question or request assistance with a website task
 
 EDX wants website owners to succeed and can be available to help.
 Please contact ryan.wold@gsa.gov, to start.
