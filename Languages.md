@@ -13,6 +13,8 @@ Here's the "Kitchen Sink" form page viewed in 3 different languages
 
 ---
 
+#### Survey content is not translated automatically
+
 Survey content is not translated automatically.
 It is recommended to copy the survey, once the questions are complete, and translate it into multiple languages.
 
