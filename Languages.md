@@ -18,4 +18,4 @@ It is recommended to copy the survey, once the questions are complete, and trans
 
 The result is one form for English, and one form for each other language.
 
-The ?locale parameter is used **in addition** to sharing the correct form URL with the intended language-specific audience.
+The `?locale=` parameter is appended to the URL, **in addition** to sharing the correct form URL with the intended language-specific audience.
