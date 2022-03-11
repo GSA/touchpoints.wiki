@@ -1,3 +1,11 @@
+### Friday March 11 2022
+
+Release `0.162.0`
+
+* support Markdown for Services and ServiceStages
+* update CX data exports
+* update gems and npm packages
+
 ### Friday Feb 25 2022
 
 Release `0.161.0`
