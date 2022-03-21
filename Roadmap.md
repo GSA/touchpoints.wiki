@@ -20,16 +20,36 @@ The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1I
 
 Upcoming work may include:
 
-* `pentest` - Addressing pen-test findings
-* `design` - Improving product usability and self-serve features
-* `pra` - Export PRA documents
-* `notifications` - Enabling email via Amazon SES to send non-PII notification style emails
 * `dashboard` - Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
-* `new features` - New Survey models, features, and widgets (thumbs up and down, Uber-style feedback)
-* `sentiment analysis` - Sentiment Analysis
+* US Digital Registry integration
+* Visualizing service maps
 
 * ~~CX maturity - Enabling agencies to track CX Maturity within the product~~
 * ~~Integrating data across multiple Survey response providers~~
 * ~~Form Standardization/Interoperability~~
 
+### Delivered features
+
+* Forms
+  * Thumbs/up down buttons
+* Responses
+  * Email notifications
+  * lightweight stateful tracking (received, acknowledged, dispatched, responded)
+* Websites
+  * Basic request to the Site Scanning API
+* Data Collections for CX quarterly reporting
+* Annual Performance Goal Tracking (data collection)
+
+### Explored work
+
+##### Sentiment analysis
+
+In Q1 2021, Feedback Analytics engaged with a vendor to explore capabilities and operations related to social media sentiment analysis, for the purposes of enhancing CX. The project helped agencies better understand the amount of effort required to consistently monitor, analyze, and refine data analysis tools. A primary objective was to discover new feedback, not surfaced elsewhere. While social media did lead to unique feedback, it was not often new, unique, or actionable.
+
+##### Export PRA documents
+
+Originally, Touchpoints sought to gather information related to the PRA to make the ICR (Information Collection Request) process easier.
+This turned out not to be a major pain point for users, and these PRA workflow features were deprecated.
+
+Touchpoints does still provide fields for an OMB Approval Number and Expiration Date, which are the result of a successful ICR.
 
