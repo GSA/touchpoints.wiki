@@ -1,3 +1,23 @@
+### Monday March 21 2022
+
+Release `0.167.0`
+
+* fix delayed job exports
+* add a report of all admins
+* display inactive users on users chart, in addition to active users
+
+### Thursday March 17 2022
+
+Release `0.166.0`
+
+* upgrade to Rails 7
+
+### Wednesday March 16 2022
+
+Release `0.165.0`
+
+* update form labeling to improve accessibility and WebAIM reporting
+
 ### Monday March 14 2022
 
 Release `0.164.0`
