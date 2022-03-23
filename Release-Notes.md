@@ -1,3 +1,9 @@
+### Monday March 23 2022
+
+Release `0.168.0`
+
+* Performance Manager can sort order Objectives within a Goal, via drag and drop
+
 ### Monday March 21 2022
 
 Release `0.167.0`
