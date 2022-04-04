@@ -1,3 +1,21 @@
+### Monday April 4 2022
+
+Release `0.171.0`
+
+* make "other" question a more explicit affordance (users were previously able to type 'other', now, they can click a button)
+* show weekly admin metrics for Goals and Objectives
+
+Release `0.170.0`
+
+* update Q2 data collection buttons
+* update gems
+
+### 2022
+
+Release `0.169.0`
+
+* CX reporting updates
+
 ### Monday March 23 2022
 
 Release `0.168.0`
