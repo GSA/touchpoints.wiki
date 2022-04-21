@@ -5,7 +5,7 @@ for quarterly CX (Customer Experience) data reporting.
 ## Overview
 
 1. Visit https://touchpoints.app.cloud.gov/admin/collections
-1. ~~Click “New Data Collection”~~ Click your Q3 collection
+1. ~~Click “New Data Collection”~~ Click your FY2022 Q2 collection
 1. ~~Complete~~ edit and update the Cover Page
 1. Click “Create Service” for each service your agency reports on
 1. Edit each Service and fill in the information
