@@ -1,3 +1,17 @@
+### Wednesday May 4 2022
+
+Release `0.173.0`
+
+* creates DigitalProductVersions to track 1.0, 2.0 for Digital Products.
+* add stimulus and importmap
+* allow 5000 characters (instead of 1000) for a Data Collection's reflection text.
+
+### Wednesday April 6 2022
+
+Release `0.172.0`
+
+* enable a Form's Success Text to support html
+
 ### Monday April 4 2022
 
 Release `0.171.0`
