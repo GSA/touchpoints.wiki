@@ -1,3 +1,10 @@
+### Friday May 6 2022
+
+Release `0.174.0`
+
+* fix data collections list and update the list to a table
+* update jquery-ui
+
 ### Wednesday May 4 2022
 
 Release `0.173.0`
