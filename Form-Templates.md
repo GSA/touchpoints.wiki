@@ -22,6 +22,11 @@ The form prompts for 7 standard questions, in likert-scale format, and can be cu
 
 Here is an [example A-11 Form Template](https://touchpoints-demo.app.cloud.gov/touchpoints/bc9f849d/submit).
 
+## Yes/no buttons - Was this page useful?
+
+Here is an [example Yes/no buttons form](https://touchpoints-demo.app.cloud.gov/touchpoints/e1ff2558/submit).
+This example is hosted on Touchpoints, but this form is typically [delivered](https://github.com/GSA/touchpoints/wiki/Delivery-Options) "inline" on an existing web-page.
+
 ---
 
 ## In Development
