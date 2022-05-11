@@ -38,7 +38,3 @@ We'd like to share them with you and get your feedback on them.
 ## A-11 Version 2 [in development]
 
 An updated, streamlined version of the first A-11 form, inspired by modern transactional feedback forms, such as Uber, Lyft, and Google.
-
-## Was this page useful? (yes/no) [in development]
-
-This form is being prototyped with digital.gov to capture feedback regarding the usefulness of individual web pages.
