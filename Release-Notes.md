@@ -1,3 +1,27 @@
+### Monday May 16 2022
+
+Release `0.178.0`
+
+* Performance Manager can tag Objectives
+  * 4-years goals no longer have tags in the UI (only 2-year goals have tags)
+
+### Thursday May 12 2022
+
+Release `0.177.0`
+
+* Update USDR screens (beta)
+
+Release `0.176.0`
+
+* Add DigitalServiceAccount.name
+* Add Digital Product versions
+  * includes stimulus.js
+
+Release `0.175.0`
+
+* update emails sent to Performance Managers when CX Data Collections are submitted
+
+
 ### Friday May 6 2022
 
 Release `0.174.0`
