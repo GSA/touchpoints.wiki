@@ -1,19 +1,21 @@
-Starting for Q3, 2021,
-Touchpoints supports the data collection efforts
-for quarterly CX (Customer Experience) data reporting.
+Starting Q3 FY2021,
+Touchpoints has supported the data collection efforts
+for quarterly CX (Customer Experience) Data Collections.
 
-## Overview
+---
 
-1. Visit https://touchpoints.app.cloud.gov/admin/collections
-1. ~~Click “New Data Collection”~~ Click your FY2022 Q2 collection
-1. ~~Complete~~ edit and update the Cover Page
-1. Click “Create Service” for each service your agency reports on
-1. Edit each Service and fill in the information
-1. Share out the URL and have others in the agency review it
-1. Return to the Data Collection page and submit
+## Submitting a quarterly OMB CX Data Collection
+
+1. Visit https://touchpoints.app.cloud.gov/admin/collections/
+1. Click to select your quarterly CX Data Collection.
+1. When viewing the Service, click "Edit" and update the Cover Page information
+1. Click “Create Service” for each service your agency reports on.
+1. Edit each Service and input the service's information and quarterly results; totals and each question
+1. Share out the URL and have others in the agency review the Collection
+1. Return to the Data Collection page and click "Submit this Collection". The Feedback Analytics team will review the submitted Collection and provide feedback.
 
 If you have any questions along the way,
-please contact ryan.wold@gsa.gov.
+please contact feedback-analytics@gsa.gov.
 
 Onward to easier data reporting!
 
@@ -21,13 +23,13 @@ Onward to easier data reporting!
 
 Visit https://touchpoints.app.cloud.gov/admin/collections. You will arrive at the Data Collections page within Touchpoints.
 
-### Visit your Q3 data report
+### Visit your Q2 data report
 
 In effort to make the transition easier,
-Ryan created Q3 reports to start from,
-based on each agency's Q2 CX data reports.
+Ryan created Q2 reports to start from,
+based on each agency's Q1 CX data reports.
 
-Your Q3 Data Collection begins in `draft` status.
+Your Q2 Data Collection begins in `draft` status.
 Click to view it.
 
 ![](./assets/collections-index.png)
