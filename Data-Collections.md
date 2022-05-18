@@ -1,5 +1,5 @@
 Starting Q3 FY2021,
-Touchpoints has supported the data collection efforts
+Touchpoints has supported the data reporting efforts
 for quarterly CX (Customer Experience) Data Collections.
 
 ---
