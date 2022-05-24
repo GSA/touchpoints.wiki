@@ -18,3 +18,45 @@ Then update /assets/erd.png ✅
 
 rails-erd requires Graphviz. On Mac OSX, Install graphviz using `brew install graphviz`.
 Run `gem install rails-erd` to install rails-erd.
+
+---
+
+### Object state diagrams
+
+##### Form
+
+![](./assets/object-state-diagrams/Form-default.png)
+
+##### Submission
+
+![](./assets/object-state-diagrams/Submission-default.png)
+
+---
+
+##### Service
+
+![](./assets/object-state-diagrams/Service-default.png)
+
+##### Collection
+
+![](./assets/object-state-diagrams/Collection-default.png)
+
+---
+
+##### Website
+
+![](./assets/object-state-diagrams/Website-production_status.png)
+
+##### Digital Product
+
+![](./assets/object-state-diagrams/DigitalProduct-default.png)
+
+##### Digital Service Account
+
+![](./assets/object-state-diagrams/DigitalServiceAccount-default.png)
+
+
+
+
+
+![](./assets/object-state-diagrams/)
