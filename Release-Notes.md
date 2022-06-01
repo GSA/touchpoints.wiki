@@ -1,3 +1,18 @@
+### Wednesday June 1 2022
+
+Release `0.180.0`
+
+* update Rails
+* draw State Diagram .pngs for models that use `aasm`
+* USDR screen updates
+* debounce websites search
+
+### Monday  2022
+
+Release `0.179.0`
+
+* USDR screen updates
+
 ### Monday May 16 2022
 
 Release `0.178.0`
