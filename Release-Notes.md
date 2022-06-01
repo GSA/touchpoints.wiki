@@ -7,7 +7,7 @@ Release `0.180.0`
 * USDR screen updates
 * debounce websites search
 
-### Monday  2022
+### Tuesday May 31 2022
 
 Release `0.179.0`
 
