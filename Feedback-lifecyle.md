@@ -49,7 +49,3 @@ Responses in a `dispatched` state can be thought of as:  These things are still 
 
 To close the loop on feedback, we want to respond to the user.
 We want to let the user know that the work we've dispatched and coordinated in response to your feedback has been completed.
-
-
-The system can also be made to perform automated tasks when a response is acknowledged, like sending a Completion or Results email.
-
