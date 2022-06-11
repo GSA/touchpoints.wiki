@@ -46,6 +46,7 @@ Manages all aspects of Touchpoints, including:
 ##### Website Manager
 
 * User can create and edit a Website record
+* Receives emails related to Website Data Collections (annually)
 
 ##### Person who responds to Data Collections
 
