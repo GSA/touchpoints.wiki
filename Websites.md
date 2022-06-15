@@ -4,7 +4,7 @@
 
 * Initially, ensure your website is up to date in [Touchpoints](https://touchpoints.app.cloud.gov/admin/websites/)
 * Annually, complete the data collection to inventory websites for the 21st Century IDEA.
-* Continually, work towards 100% compliance with an [evolving set of standards](https://docs.google.com/spreadsheets/u/0/d/14GUVegR3Gy2jWduSyEpuwirKpwctTyvk23oY9HoYQi0/edit)
+* Continually, work towards 100% compliance with [established website measures](https://docs.google.com/spreadsheets/u/0/d/14GUVegR3Gy2jWduSyEpuwirKpwctTyvk23oY9HoYQi0/edit)
 
 ---
 
