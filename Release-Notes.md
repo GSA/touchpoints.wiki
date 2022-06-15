@@ -1,3 +1,21 @@
+### Tuesday June 14 2022
+
+Release `0.183.0`
+
+* add performance manager permissions
+* Form Manager can reset a form (in order to republish it)
+* Website Manager can add Personas to a Website
+
+### Friday June 10 2022
+
+Release `0.182.0`
+
+* send USDR emails
+
+Release `0.181.0`
+
+* Service Manager can add a Persona to a Service Stage
+
 ### Wednesday June 1 2022
 
 Release `0.180.0`
