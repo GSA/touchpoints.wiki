@@ -1,5 +1,13 @@
 ## Managing Website records in Touchpoints
 
+> I’ve been identified as a Website Manager, now what?
+
+* Ensure your website is up to date in [Touchpoints](https://touchpoints.app.cloud.gov/admin/websites/)
+* Complete the annual data collection to inventory websites for the 21st Century IDEA.
+* Work towards 100% compliance with an [evolving set of standards](https://docs.google.com/spreadsheets/u/0/d/14GUVegR3Gy2jWduSyEpuwirKpwctTyvk23oY9HoYQi0/edit)
+
+---
+
 In support of GSA's data call regarding websites,
 in support of EDX (Enterprise Digital Experiences) agency-wide initiative to improve Customer Experience,
 Touchpoints now allows for the management of Websites, as digital assets.
