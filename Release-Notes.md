@@ -1,3 +1,11 @@
+### Friday June 17 2022
+
+Release `0.184.0`
+
+* Service Manager can create an Offering
+* enforce Performance Manager goals in /admin/performance
+* Make USDR /review screens more consistent
+
 ### Tuesday June 14 2022
 
 Release `0.183.0`
