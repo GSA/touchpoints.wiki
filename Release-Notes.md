@@ -1,3 +1,20 @@
+### Friday July 1 2022
+
+Release `0.188.0`
+
+* test migration of USDR data
+* fix character count display
+
+Release `0.187.0`
+
+* Service Manager can manage Offerings
+* website page text copy updating (from Website Owner to Point of contact)
+* eager loading, for better query performance
+
+Release `0.186.0`
+
+Release `0.185.0`
+
 ### Friday June 17 2022
 
 Release `0.184.0`
