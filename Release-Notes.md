@@ -1,3 +1,11 @@
+### Monday July 11 2022
+
+Release `0.189.0`
+
+* Performance Manager can associate one Goal with multiple Organizations
+* Service Manager can associate one Service with multiple Channels
+* Website Managers are now prompted with tasks, or action-based prompts, rather than implicitly changing between website states (eg: staging to production to archived)
+
 ### Friday July 1 2022
 
 Release `0.188.0`
