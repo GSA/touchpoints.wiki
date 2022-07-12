@@ -6,7 +6,7 @@ HISP services.
 
 Therefore, Touchpoints provides a place to inventory Services.
 
-## Viewing the list of all Services
+## Viewing all Services
 
 https://touchpoints.app.cloud.gov/admin/services
 
