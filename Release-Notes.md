@@ -1,3 +1,11 @@
+### Friday July 22 2022
+
+Release `0.190.0`
+
+* System archives expired forms each night
+* Admin can send all Draft CX Collections an email, each quarter
+* USDR updates - more consistent email notifications and copy
+
 ### Monday July 11 2022
 
 Release `0.189.0`
