@@ -1,3 +1,20 @@
+### Friday July 29 2022
+
+Release `0.192.0`
+
+* When creating a Service, assign Service Owner tag to the User who creates the service 
+* When deleting a Service, delete its Service Stages too
+* re-work Collections page more inline with the 2-column layout, with task bar
+* mark HISP-specific fields when creating a Service
+* fix Organizations search
+
+### Wednesday July 27 2022
+
+Release `0.190.1`
+
+* debounces searches
+* move admin report links to /admin/reporting
+
 ### Friday July 22 2022
 
 Release `0.190.0`
