@@ -1,3 +1,19 @@
+### Monday August 8 2022
+
+Release `0.194.0`
+
+* Service Manager can tag a Persona
+* /api/v1/personas
+* /api/v1/services/:id
+* update layouts on Forms#show and Organizations#show pages
+
+### Friday August 5 2022
+
+Release `0.193.0`
+
+* update Form pages with the task bar
+* show active forms by default (instead of all forms), and be able to show all forms at /admin/forms/all
+
 ### Friday July 29 2022
 
 Release `0.192.0`
