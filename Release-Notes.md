@@ -1,3 +1,36 @@
+### Tuesday August 16, 2022
+
+Release `0.198.0`
+
+* update "surveys" copy to "forms"
+* show a Persona's Service Stages
+* add `budget_code` and `uii_code` to Services API
+* move Service Stages to its own path /services/:id/service_stages
+
+### Tuesday August 9 2022
+
+Release `0.197.0`
+
+* add Service.homepage_url, budget_code, uii_code, 
+* add Service.transactional to indicate whether a Service is transactional or not
+* update the submission's .json response to be more complete and generic
+* show non-archived Forms by default. User can view all forms, including archived forms, at /admin/forms/all
+* removed `mixed` Service channel. add `chatbot` Service channel
+* indicate if a service is available in person, digitally, or via phone
+
+
+### Monday August 8 2022
+
+Release `0.196.0`
+
+* add Managers to the Service Providers API response
+* add Managers to the Services API response
+* add Contacts to the Websites API response
+
+Release `0.195.0`
+
+skipped. no 0.195.0 release.
+
 ### Monday August 8 2022
 
 Release `0.194.0`
