@@ -1,3 +1,19 @@
+### Monday September 12, 2022
+
+`0.200.0`
+
+* use "Customer type" instead of "persona"
+* scope tags to a single form, rather than all
+* add counter_cache for ServiceProvider.services
+* show a basic 2x2 quadrant, for HISP maturity
+
+### Monday August 30, 2022
+
+`0.199.0`
+
+* fix goal position
+* update Service channels (remove "mixed", add "chatbot")
+
 ### Tuesday August 16, 2022
 
 Release `0.198.0`
