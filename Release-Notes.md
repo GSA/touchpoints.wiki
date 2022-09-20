@@ -1,3 +1,22 @@
+### Tuesday September 20, 2022
+
+`0.203.0`
+
+* update modal accessibility attributes
+* Service Manager can see the New Provider Button
+
+### Monday September 19, 2022
+
+`0.202.0`
+
+* render a Data Collection's Reflection text as Markdown
+* update the Quadrant diagram axes
+* add Service.potential_solutions_for_digitization
+
+`0.201.0`
+
+* render HISPs on a 2X2 quadrant (BETA: experimental feature)
+
 ### Monday September 12, 2022
 
 `0.200.0`
