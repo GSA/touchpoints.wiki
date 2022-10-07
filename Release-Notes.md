@@ -1,3 +1,22 @@
+### Friday October 7, 2022
+
+`0.206.0`
+
+* don't wrap in the middle of a word
+* ensure Website.domain ends with an approved domain suffix
+
+
+### Wednesday September 21, 2022
+
+`0.205.0`
+
+* add service provider id and name to OmbCxReportingCollection
+* update gems
+
+`0.204.0`
+
+* remove title attribute from a form element
+
 ### Tuesday September 20, 2022
 
 `0.203.0`
