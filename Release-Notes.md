@@ -1,3 +1,9 @@
+### Tuesday October 18, 2022
+
+`0.207.0`
+
+* Update CX Data Collections screens for Q4
+
 ### Friday October 7, 2022
 
 `0.206.0`
