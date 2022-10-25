@@ -1,3 +1,15 @@
+### Tuesday October 24, 2022
+
+`0.209.0`
+
+* Data Collections API endpoint to show `published` Collections by default
+
+### Thursday October 20, 2022
+
+`0.208.0`
+
+* updates to Services page
+
 ### Tuesday October 18, 2022
 
 `0.207.0`
