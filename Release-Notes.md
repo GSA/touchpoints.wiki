@@ -1,3 +1,14 @@
+### Friday November 18, 2022
+
+`0.211.0`
+
+* Migrate US Digital Registry
+* import USDR legacy_ids, to maintain associations loading USDR data
+* registry search
+* DRY up list of Service types
+* log Registry Searches
+* Enable Admin to export all Collections
+
 ### Thursday November 17, 2022
 
 `0.210.0`
