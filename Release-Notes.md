@@ -1,3 +1,18 @@
+### Sunday November 20, 2022
+
+`0.213.0`
+
+* limit edit access to Registry account contacts and admins
+* re-enable public Registry org search
+* update gems
+* remove GSA from Website dropdown option, to be more generic
+* differentiate Custom/Other on Website dropdown options. Custom is a hand-rolled solution. Other is another option not listed, and should prompt discussion; for consideration to be added to the normalized list
+
+`0.212.0`
+
+* improve public registry form accessibility
+* improve Registry admin page responsiveness
+
 ### Friday November 18, 2022
 
 `0.211.0`
