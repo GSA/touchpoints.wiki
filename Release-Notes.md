@@ -1,3 +1,17 @@
+### Monday December 5, 2022
+
+`0.214.0`
+
+* update CSCRC data collection
+* update Services in prep for IDC
+* scaffold IVN Sources and Components
+* update performance 'reporting' to 'management'
+* full-width tables
+* don't escape API ampersands in json responses
+* update form submission email link to visit the specific response
+* allow text_display. disallow yes_no_buttons for now
+
+
 ### Sunday November 20, 2022
 
 `0.213.0`
