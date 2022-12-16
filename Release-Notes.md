@@ -1,3 +1,10 @@
+### Tuesday December 13, 2022
+
+`0.216.0`
+
+* export Digital Registry accounts to .csv
+* default forms to require CSRF
+
 ### Tuesday December 6, 2022
 
 `0.215.0`
