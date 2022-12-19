@@ -1,3 +1,9 @@
+### Monday December 19, 2022
+
+`0.217.0`
+
+* update CSCRM collection with comment fields
+
 ### Tuesday December 13, 2022
 
 `0.216.0`
