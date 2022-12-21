@@ -1,11 +1,21 @@
 ## Touchpoints API
 
 Touchpoints makes customer feedback easier for federal agencies,
-and Touchpoints API provides an convenient, programmatic way to access the data for your `Forms` and `Responses`.
+and Touchpoints API provides a convenient, programmatic way to access the data for your `Forms`, `Responses`, and other Customer Experience (CX) related domain objects.
+
+---
+
+The Touchpoints application provides all API endpoints for registered Touchpoints Federal staff and contractor users,
+and 2 of those API endpoints (Digital Service Accounts and Digital Products) are also available for public users.
+
+---
 
 #### Setup: Specify your api.data.gov API key in Touchpoints
 
 To access the Touchpoints API, an api.data.gov API Key is required.
+
+To access staff API's: 
+
 If you have an existing [api.data.gov](https://api.data.gov) API key, enter it on your Touchpoints [profile](https://touchpoints.app.cloud.gov/profile) page.
 
 #### Using the Test/Development Touchpoints API
@@ -28,14 +38,23 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 
 ## OpenAPI Documentation
 
-#### Available API endpoints
+#### API endpoints available for Federal Staff
 
 * `GET /api/v1/forms`
 * `GET /api/v1/forms/:id` - also returns an array of Responses, or "submissions"
 * `GET /api/v1/service_providers`
 * `GET /api/v1/services`
 * `GET /api/v1/collections`
+* `GET /api/v1/omb_cx_reporting_collections`
+* `GET /api/v1/cscrm_data_collections`
 * `GET /api/v1/websites`
+* `GET /api/v1/personas`
+* `GET /api/v1/goals`
+
+#### API endpoints available for public users and Federal Staff
+
+* `GET /api/v1/digital_service_accounts`
+* `GET /api/v1/digital_products`
 
 #### Query parameters
 
@@ -57,7 +76,7 @@ https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json
 
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
 
-For a quick test, try https://api.gsa.gov/analytics/touchpoints/v1/forms.json?API_KEY=YOUR-API-DATA-GOV-KEY
+For a quick test, try https://api.gsa.gov/analytics/touchpoints/v1/digital_products.json?API_KEY=`YOUR-API-DATA-GOV-KEY`
 
 ---
 
@@ -65,4 +84,8 @@ Complete OpenAPI documentation is available via https://touchpoints.app.cloud.go
 
 ### Feedback regarding this API
 
-Please provide feedback at feedback-analytics@gsa.gov, or to the feedback form at https://touchpoints.digital.gov, or https://github.com/gsa/touchpoints/issues/new.
+Please provide feedback at:
+
+* complete the feedback form at the bottom, right-hand corner of https://touchpoints.digital.gov
+* an email to feedback-analytics@gsa.gov
+* create an Issue at https://github.com/gsa/touchpoints/issues/new
