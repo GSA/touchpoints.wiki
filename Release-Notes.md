@@ -1,3 +1,11 @@
+### Thursday December 22, 2022
+
+`0.218.0`
+
+* update CX Data Collections export with detailed collection count
+* add Q1 FY 2023 option for CX Data Collections
+* add Portfolio Manager email to Service Provider
+
 ### Monday December 19, 2022
 
 `0.217.0`
