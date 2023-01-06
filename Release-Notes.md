@@ -1,3 +1,10 @@
+### Friday January 6, 2023
+
+`0.220.0`
+
+* update CSCRM Collections
+* ensure Response Summary works for A-11 forms with questions 6 or 7
+
 ### Friday December 23, 2022
 
 `0.219.0`
