@@ -1,3 +1,10 @@
+### Monday January 9, 2023
+
+`0.221.0`
+
+* add Year and Quarter to OMB CX Reporting Collections detail .csv export
+* allow Digital Service Account API to return up to 500 records at a time (instead of 100)
+
 ### Friday January 6, 2023
 
 `0.220.0`
