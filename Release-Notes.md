@@ -1,3 +1,9 @@
+### Tuesday January 10, 2023
+
+`0.222.0`
+
+* add Service Provider name and ID to OMB CX Reporting Collections detail .csv export
+
 ### Monday January 9, 2023
 
 `0.221.0`
