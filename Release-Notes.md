@@ -1,3 +1,11 @@
+### Tuesday January 17, 2023
+
+`0.223.0`
+
+* update Data Collections
+* validate more fields on Digital Service Account
+
+
 ### Tuesday January 10, 2023
 
 `0.222.0`
