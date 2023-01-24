@@ -23,39 +23,40 @@ Manages all aspects of Touchpoints, including:
 * Forms
 * Manage Background Jobs
 
-##### Form Manager - User who manages one or more Forms
+---
+
+#### Form Manager - User who manages one or more Forms for the purposes of customer feedback
 
 * Manage an Organization's Forms and Responses.
 
-##### Response Viewer
+####### Response Viewer
 
 * Read-only access to a Form and its Responses
 
-##### Organizational Website Manager
+### Public users
 
-* User can create and edit all Website records for their Organization
+* a non logged-in public user who uses a .gov website to access and or complete a Touchpoint form
 
-##### Performance Manager
+---
 
-* Manages Goal Targets, Goals, Objectives
+#### Digital Product Managers (Websites, Mobile Products, and Social Media Accounts)
 
-##### Registry Manager
+* User can create and edit U.S. Digital Registry records for their Organization
+
+###### Registry Manager
 
 * Manages /admin/registry, /registry, Websites, Digital Products, and Social Media Accounts (similar to the Digital Registry)
 
-##### Website Manager
+---
 
-* User can create and edit a Website record
-* Receives emails related to Website Data Collections (annually)
+#### Performance Manager
 
-##### Person who responds to Data Collections
+* Manages Goal Targets, Goals, Objectives
+
+###### Person who responds to Data Collections
 
 * User can draft and submit a Data Collection
   * (only OMB CX Quarterly submissions for now)
-
-##### Public users
-
-* a non logged-in public user who uses a .gov website to access and or complete a Touchpoint form
 
 ---
 
