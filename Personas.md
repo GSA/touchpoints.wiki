@@ -29,7 +29,7 @@ Manages all aspects of Touchpoints, including:
 
 * Manage an Organization's Forms and Responses.
 
-####### Response Viewer
+###### Response Viewer
 
 * Read-only access to a Form and its Responses
 
