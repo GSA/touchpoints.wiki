@@ -21,6 +21,8 @@ Manages all aspects of Touchpoints, including:
 * Organizations
 * Form Templates
 * Forms
+* Data Collections
+* U.S. Digital Registry records (Websites, Mobile Apps, Social Media Accounts)
 * Manage Background Jobs
 
 ---
