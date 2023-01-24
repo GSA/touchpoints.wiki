@@ -1,4 +1,11 @@
-### Tuesday January 18, 2023
+### Tuesday January 24, 2023
+
+`0.225.0`
+
+* update CSCRM Collections
+* add archived and flagged fields to Submissions export
+
+### Wednesday January 18, 2023
 
 `0.224.0`
 
