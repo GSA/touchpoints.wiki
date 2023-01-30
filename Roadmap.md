@@ -20,13 +20,15 @@ The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1I
 
 Upcoming work may include:
 
-* `dashboard` - Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
-* US Digital Registry integration
+* OMB CSCRM Data Collection
+* DHS long-form Data Collection
+* improve USWDS modal accessibility
+* Digital Registry refinements
+* instrumenting DAP events
+* additions to support Performance.gov goal and objective reporting
+* API write features (to ingest CX Data Collections)
+* Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
 * Visualizing service maps
-
-* ~~CX maturity - Enabling agencies to track CX Maturity within the product~~
-* ~~Integrating data across multiple Survey response providers~~
-* ~~Form Standardization/Interoperability~~
 
 ### Delivered features
 
@@ -51,5 +53,5 @@ In Q1 2021, Feedback Analytics engaged with a vendor to explore capabilities and
 Originally, Touchpoints sought to gather information related to the PRA to make the ICR (Information Collection Request) process easier.
 This turned out not to be a major pain point for users, and these PRA workflow features were deprecated.
 
-Touchpoints does still provide fields for an OMB Approval Number and Expiration Date, which are the result of a successful ICR.
+Touchpoints does still provide fields for an OMB Approval Number and Expiration Date, which are the result of the ICR (Information Collection Request) process.
 
