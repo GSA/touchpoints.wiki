@@ -1,3 +1,15 @@
+### Tuesday January 31, 2023
+
+`0.227.0`
+
+* update CSCRM Collections
+
+### Thursday January 25, 2023
+
+`0.226.0`
+
+* refactor Submission.archived field - consolidate boolean field to aasm_state status
+
 ### Tuesday January 24, 2023
 
 `0.225.0`
