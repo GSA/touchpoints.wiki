@@ -1,3 +1,28 @@
+### Friday Feb 10, 2023
+
+`0.232.0`
+
+* update CSCRM .csv export
+
+### Thursday Feb 9, 2023
+
+`0.231.0`
+
+* update CSCRM Data Collections
+* add a virtual attribute Website.login_supported
+
+### Wednesday Feb 8, 2023
+
+`0.230.0`
+
+* update CSCRM links in instructions
+
+### Tuesday Feb 7, 2023
+
+`0.229.0`
+
+* add CSCRM Manager permissions
+
 ### Monday Feb 6, 2023
 
 `0.228.0`
