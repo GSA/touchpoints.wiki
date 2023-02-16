@@ -1,3 +1,11 @@
+### Thursday Feb 16, 2023
+
+`0.233.0`
+
+* Send CSCRM specific email
+* Add CSCRM Data Collections status to the listing page
+
+
 ### Friday Feb 10, 2023
 
 `0.232.0`
