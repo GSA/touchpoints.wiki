@@ -1,5 +1,19 @@
 ### Thursday Feb 16, 2023
 
+`0.235.0`
+
+* Update Registry search
+* Update Registry export to include active accounts only
+
+### Thursday Feb 16, 2023
+
+`0.234.0`
+
+* Reset the status for a CSCRM Data Collection
+* Filter Websites by Organization (since more than only GSA.gov websites now exist)
+
+### Thursday Feb 16, 2023
+
 `0.233.0`
 
 * Send CSCRM specific email
