@@ -1,3 +1,11 @@
+### Wednesday March 1, 2023
+
+`0.236.0`
+
+* Add Invite page
+* Allow Performance Manager to see Collections for OMB CX Reporting Collections
+* update gems
+
 ### Thursday Feb 16, 2023
 
 `0.235.0`
