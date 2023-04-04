@@ -1,3 +1,29 @@
+### Monday April 3, 2023
+
+`0.240.0`
+
+* Goal Manager can add one or more users to a 2-year goal
+* User can add first and last name, and position title
+* User can filter by Q2 2023 CX Data Collections
+
+### March 23, 2023
+
+`0.239.0`
+
+* remove approval workflow from Websites
+
+### March 22, 2023
+
+`0.238.0`
+
+* add db indexes
+
+### March 20, 2023
+
+`0.237.0`
+
+* Website Manager can add Website backlog 
+
 ### Wednesday March 1, 2023
 
 `0.236.0`
