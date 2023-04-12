@@ -1,3 +1,16 @@
+### Wednesday April 12, 2023
+
+`0.242.0`
+
+* update Site Scanner url
+* add OMB CX Data Collection help text
+
+### Tuesday April 11, 2023
+
+`0.241.0`
+
+* add organization_name and backlog info to website api response
+
 ### Monday April 3, 2023
 
 `0.240.0`
