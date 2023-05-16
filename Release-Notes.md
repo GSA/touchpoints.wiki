@@ -1,3 +1,17 @@
+### Tuesday May 16, 2023
+
+`0.246.0`
+
+* refactor submission tags
+* fix digital record publishing, when no contact is assigned (for legacy records)
+* update API key
+
+### Wednesday May 10, 2023
+
+`0.245.0`
+
+* registry screen updates
+
 ### Tuesday April 18, 2023
 
 `0.244.0`
