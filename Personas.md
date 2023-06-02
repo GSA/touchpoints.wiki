@@ -27,6 +27,10 @@ Manages all aspects of Touchpoints, including:
 
 ---
 
+#### Organizational Admin - an executive or delegate responsible for organization-wide data, technology, or FOIA responsibilities
+
+* Access all forms and form responses for an organization
+
 #### Form Manager - User who manages one or more Forms for the purposes of customer feedback
 
 * Manage an Organization's Forms and Responses.
