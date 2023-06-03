@@ -31,4 +31,4 @@ Permissions related to Forms and their Responses
 ---
 
 For more detailed information on how each Persona can use Touchpoints, see
-the [Use Cases](USE_CASES.md).
+the [Use Cases](./Use-Cases).
