@@ -71,7 +71,7 @@ Manages all aspects of Touchpoints, including:
 * Users can only belong to 1 Organization at a time
 * A User can only be added to a Form that belongs to the same Organization as the User
 
-### How do Personas map to Roles & [Permissions](PERMISSIONS.md)?
+### How do Personas map to Roles & [Permissions](Permissions)?
 
 * Admin has `admin` flag set
 * Form Manager & Response Viewer can login and do not have `admin` flag set
