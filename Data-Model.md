@@ -2,7 +2,7 @@
 
 ---
 
-Below is a visual representation of [`db/schema.rb`](../../db/schema.rb).
+Below is a visual representation of [`db/schema.rb`](https://github.com/GSA/touchpoints/blob/main/db/schema.rb).
 
 ![](./assets/erd.png)
 
