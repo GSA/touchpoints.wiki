@@ -39,4 +39,4 @@ In practice, to gauge whether these artifacts are valuable, ask:
 ## Technical Reference for Developers who contribute
 
 * [Testing](./Testing)
-* [Deployment](./Deployment)
+* [Deployment](./Local-Development)
