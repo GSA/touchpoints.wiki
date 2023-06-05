@@ -1,3 +1,11 @@
+### Friday Jun 2, 2023
+
+`0.247.0`
+
+* update the Form Question edit button
+* update public registry filters
+* enable .edu domains
+
 ### Tuesday May 16, 2023
 
 `0.246.0`
