@@ -16,7 +16,7 @@ To access the Touchpoints API, an api.data.gov API Key is required.
 
 To access staff API's: 
 
-If you have an existing [api.data.gov](https://api.data.gov) API key, enter it on your Touchpoints [profile](https://touchpoints.app.cloud.gov/profile) page.
+If you have an existing [api.data.gov](https://api.data.gov/signup/) API key, enter it on your Touchpoints [profile](https://touchpoints.app.cloud.gov/profile) page.
 
 #### Using the Test/Development Touchpoints API
 
