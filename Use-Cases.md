@@ -5,22 +5,28 @@
 How [Personas](./Personas) use the system, Touchpoints.
 See [Permissions](./Permissions) for more information.
 
-Government staff and representatives with .gov or .mil accounts
-can sign up for a Touchpoints account and login. Touchpoints accounts
-are not available for public Users.
+Government staff and representatives with a .gov or .mil, or .edu account
+can sign up for a Touchpoints account and login, if the Organization exists in Touchpoints.
+Touchpoints accounts are not available for public Users.
 
 ### General User with Account
 
-* A .gov or .mil employee for an Organization existing in Touchpoints can create an Account
+* An employee for an Organization existing in Touchpoints can create an Account
 * User with a Touchpoints Account can login
 
 ### System Administrator
 
 * System Administrator can manage (CRUD) Organizations
-* System Administrator can manage Users
+* System Administrator can manage Users:
+  * Can inactivate users
+  * Can change system-level user permissions
 * System Administrator can manage Forms and Form Templates
 * System Administrator can monitor Sidekiq and its background jobs
-* System Administrator can perform all the functions of a Webmaster, Touchpoints Manager, and Submission Viewer
+* System Administrator can perform all the functions of a Webmaster, Form Manager, and Response Viewer
+
+### Organizational Admin
+
+* Can access an Organization's forms and responses via API
 
 ### Form Manager `form_manager`
 
