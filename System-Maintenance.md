@@ -5,8 +5,6 @@ are inherited by the product team.
 Tasks are split out by how often the task recurs.
 Tasks should be assigned an owner.
 
-Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdceee0ca40319fd20233f48f5a88), provided by Uptrends.
-
 ## Weekly
 
 * Review New Relic statistics for errors and performance issues. Backlog findings.
@@ -14,7 +12,7 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 
 ## Monthly
 
-*
+* De-activate users based on Separations Report from CISO
 
 ## Rolling 90 day window
 
@@ -35,4 +33,3 @@ Check Touchpoints [System Status Dashboard](https://status.uptrends.com/e28cdcee
 * With each commit to `main`, document [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
 * Respond to system issues/outages
 * De-activate users from Login.gov (Login.gov notifies Touchpoints via webhook)
-* De-activate users based on Separations Report from CISO
