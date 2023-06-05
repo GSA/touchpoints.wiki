@@ -6,5 +6,4 @@ This page is to document and reference those procedures and artifacts.
 ## Artifacts
 
 * [Touchpoints LATO SSP (August 2019)](https://docs.google.com/document/d/1RtMfKUOSPvYtG0XLIusYU-CJv4UM7Lv5UaBzhV6fzzo/edit)
-*  [Privacy Impact Assessment](https://www.gsa.gov/cdnstatic/Touchpoint%20PIA_siged_1042019_webversion.pdf) (PIA) as referenced [here](https://www.gsa.gov/reference/gsa-privacy-program/privacy-impact-assessments-pia)
 * [Touchpoints Information System Contingency Plan (ISCP)](https://drive.google.com)
