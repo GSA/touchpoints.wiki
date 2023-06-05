@@ -43,5 +43,5 @@ Does the Agency have a bulk email tool? (check with Marketing/Admin/Communicatio
 
 ### A-11 Readiness (if applicable)
 
-1. Have you customized the A-11 questions per [guidance](https://github.com/GSA/touchpoints/wiki/A-11-Guidance)?
+1. Have you customized the A-11 questions per [guidance](./A-11-PRA-Guidance)?
 1. Copy the A-11 Form Template in Touchpoints and make your customizations.
