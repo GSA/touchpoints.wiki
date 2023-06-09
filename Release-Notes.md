@@ -1,3 +1,9 @@
+### Thursday Jun 8, 2023
+
+`0.248.0`
+
+* support 10 whitelist urls for Form Submissions, instead of 1
+
 ### Friday Jun 2, 2023
 
 `0.247.0`
