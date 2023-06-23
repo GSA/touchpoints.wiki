@@ -49,7 +49,7 @@ Upcoming work may include:
 
 ##### Sentiment analysis
 
-In Q1 2021, Feedback Analytics engaged with a vendor to explore capabilities and operations related to social media sentiment analysis, for the purposes of enhancing CX. The project helped agencies better understand the amount of effort required to consistently monitor, analyze, and refine data analysis tools. A primary objective was to discover new feedback, not surfaced elsewhere. While social media did lead to unique feedback, it was not often new, unique, or actionable.
+In Q1 2021, Feedback Analytics engaged with a vendor to explore capabilities and operations related to social media sentiment analysis, for the purposes of enhancing CX. The project helped agencies better understand the amount of effort required to consistently monitor, analyze, and refine data analysis tools. A primary objective was to discover new feedback, not surfaced elsewhere. While social media did yield feedback, it was not often new, unique, valid, or actionable.
 
 ##### Exporting PRA documents
 
