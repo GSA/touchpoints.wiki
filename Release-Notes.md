@@ -1,3 +1,11 @@
+### Thursday July 20, 2023
+
+`0.250.0`
+
+* add drag handles to form sections and questions
+* select Service Provider portfolio manager user from a dropdown, instead of text email
+* update gems
+
 ### Thursday Jun 8, 2023
 
 `0.248.0`
