@@ -6,6 +6,15 @@
 * select Service Provider portfolio manager user from a dropdown, instead of text email
 * update gems
 
+### Thursday July 7, 2023
+
+`0.249.0`
+
+* store hostname for a response, in addition to the path - so a form can be deployed to multiple domains
+* update CX for Q3
+* update gems
+
+
 ### Thursday Jun 8, 2023
 
 `0.248.0`
