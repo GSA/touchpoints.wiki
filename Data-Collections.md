@@ -1,4 +1,4 @@
-Starting Q3 FY2021,
+Starting in Q3 FY2021,
 Touchpoints has supported the data reporting efforts
 for quarterly CX (Customer Experience) Data Collections.
 
@@ -6,30 +6,28 @@ for quarterly CX (Customer Experience) Data Collections.
 
 ## Submitting a quarterly OMB CX Data Collection
 
-1. Visit https://touchpoints.app.cloud.gov/admin/collections/
+1. Visit https://touchpoints.app.cloud.gov/admin/collections/.
 1. Click to select your quarterly CX Data Collection.
-1. When viewing the Service, click "Edit" and update the Cover Page information
-1. Click “Create Service” for each service your agency reports on.
-1. Edit each Service and input the service's information and quarterly results; totals and each question
-1. Share out the URL and have others in the agency review the Collection
-1. Return to the Data Collection page and click "Submit this Collection". The Feedback Analytics team will review the submitted Collection and provide feedback.
+1. When viewing the Collection, click "Edit" and update the Cover Page information.
+1. Click “Add a Service to report on” for each service and channel your agency reports CX data for.
+1. Edit each Service and input the service's information and quarterly results.
+1. Share the URL and have other people in the agency review the Collection.
+1. Return to the Data Collection page and click "Submit this Data Collection". The Feedback Analytics team will receive an email and review the submitted Collection and provide feedback.
 
 If you have any questions along the way,
 please contact feedback-analytics@gsa.gov.
-
-Onward to easier data reporting!
 
 ### Get started
 
 Visit https://touchpoints.app.cloud.gov/admin/collections. You will arrive at the Data Collections page within Touchpoints.
 
-### Visit your Q2 data report
+### Visit the Data Collection for your agency
 
-In effort to make the transition easier,
-Ryan created Q2 reports to start from,
-based on each agency's Q1 CX data reports.
+In effort to make Data Collection reporting less burdensome,
+Ryan copies previous quarterly reports for each agency,
+so agency's have less data to fill-in from scratch.
 
-Your Q2 Data Collection begins in `draft` status.
+Each Data Collection begins in `draft` status.
 Click to view it.
 
 ![](./assets/collections-index.png)
@@ -37,7 +35,7 @@ Click to view it.
 ### Viewing the Collection's cover page
 
 A Data Collection is made up of 1 Cover Page
-and 1 or more Service detail pages.
+and 1 or more Service Detail pages.
 This is the same approach used in the previous spreadsheet reporting template.
 
 This page provides basic information about the Data Collection,
