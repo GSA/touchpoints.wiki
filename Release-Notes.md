@@ -1,3 +1,17 @@
+### Friday August 4, 2023
+
+`0.252.0`
+
+* CSCRM Data Collection v2 - August 2023
+* Export A-11 v2 data for `a11_v2` type Forms
+
+### Friday July 20, 2023
+
+`0.251.0`
+
+* add Contact Center to Service
+* introduce/begin testing the new A-11 v2 form
+
 ### Thursday July 20, 2023
 
 `0.250.0`
