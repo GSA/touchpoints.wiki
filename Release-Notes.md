@@ -1,3 +1,10 @@
+### Tuesday August 8, 2023
+
+`0.253.0`
+
+* CSCRM Data Collection v2 updates
+* Change user inactivity from 90 days to 30 days
+
 ### Friday August 4, 2023
 
 `0.252.0`
