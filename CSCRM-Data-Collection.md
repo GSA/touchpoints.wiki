@@ -1,4 +1,4 @@
-> DRAFT Instructions, to be finalized late January 2023.
+August 2023 Update: CSCRM #2 is live
 
 1. Click [Performance](https://touchpoints.app.cloud.gov/admin/performance) in the top navigation of the [Touchpoints](https://touchpoints.digital.gov) application.
 1. Click on the [Cybersecurity Supply Chain (C-SCRM)](https://touchpoints.app.cloud.gov/admin/cscrm_data_collections2) button.
