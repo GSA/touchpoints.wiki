@@ -58,3 +58,16 @@ Run `gem install rails-erd` to install rails-erd.
 ![](./assets/object-state-diagrams/)
 
 
+
+---
+
+### Collections schema
+
+See file definition for
+
+* Service Providers
+* Services
+* Collections
+* OMB CX Reporting Collections
+
+at https://github.com/GSA/touchpoints/tree/develop/docs/models
