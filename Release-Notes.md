@@ -12,6 +12,7 @@
 * update USWDS from 2.10.1 to 3.5.1
   * moved image and icon assets out of rails asset pipeline, /app/assets/images, to /public/img/
 * reduce width on forms to 35rem, more inline with USWDS settings
+* ensure Additional Website Contacts can also edit a Website record
 
 ### Tuesday August 8, 2023
 
