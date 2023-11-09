@@ -1,3 +1,18 @@
+
+### Thursday November 9, 2023
+
+`0.274.0`
+
+* fixes:
+  * remove recently introduced .usa-modal class, due to compatibility issues.
+  * give full URLs for asset paths, instead of relative paths
+
+`0.273.0`
+
+* update USWDS from 2.10.1 to 3.5.1
+  * moved image and icon assets out of rails asset pipeline, /app/assets/images, to /public/img/
+* reduce width on forms to 35rem, more inline with USWDS settings
+
 ### Tuesday August 8, 2023
 
 `0.253.0`
