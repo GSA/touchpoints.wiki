@@ -1,9 +1,9 @@
 Before you attach your survey dataset, please review the following checklist: 
 
-* [ ] File format is CSV
-* [ ] There are 17 fields in the data table, from COL A to COL Q.
+* [ ] File format is [.csv](https://en.wikipedia.org/wiki/Comma-separated_values)
+* [ ] There are 17 fields in the data table, from column A to column Q.
 
-The field names are exactly:
+The field names are:
 
 ```
 id
