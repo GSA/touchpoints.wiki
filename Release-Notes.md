@@ -1,3 +1,19 @@
+### Monday December 11, 2023
+
+`0.276.0`
+
+* update CX Collections text
+* scope Service Providers dropdown to `active` providers only
+* ensure Collection Detail Channel dropdown shows all Service.channels
+
+### Monday November 20, 2023
+
+`0.275.0`
+
+* Updates to new A-11 CX Data Collection
+* Enable uploads for CX Collection Detail csv
+* allow Websites domains that end in `.org`
+* Remove (free-text) Bureau and Department fields from Service Provider
 
 ### Thursday November 9, 2023
 
