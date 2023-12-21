@@ -6,7 +6,6 @@ Before you attach your survey dataset, please review the following checklist:
 The field names are:
 
 ```
-source_id
 question_1 
 positive_effectiveness 
 positive_ease 
