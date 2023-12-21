@@ -6,8 +6,8 @@ Before you attach your survey dataset, please review the following checklist:
 The field names are:
 
 ```
-id
-q1 
+source_id
+question_1 
 positive_effectiveness 
 positive_ease 
 positive_efficiency
@@ -22,7 +22,7 @@ negative_transparency
 negative_humanity 
 negative_employee 
 negative_other 
-q4
+question_4
 ```
 
 If your dataset does not conform to this basic checklist here, please reach out to your HISP Portfolio Manager for data formatting resources.
