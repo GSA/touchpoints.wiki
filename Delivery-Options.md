@@ -2,9 +2,9 @@ Touchpoints can be delivered to users in a few different ways:
 
 1. On the [Touchpoints website](https://touchpoints.app.cloud.gov)
 1. On your Website
-    1. Modal
-    1. Custom button Modal
-    1. Inline
+    1. Blue primary button, when click opens a modal
+    1. A custom element, when clicked, opens a modal
+    1. Embedded inline within an existing element
 
 ### On the Touchpoints website
 
@@ -13,7 +13,7 @@ The URL to the form (example: https://touchpoints.app.cloud.gov/touchpoints/40/s
 
 ### On your Website
 
-##### Modal
+##### Open a modal with a primary blue button, in the bottom, right corner of the website
 
 A Touchpoints form can be included on an existing web property by including it via a `<script>` tag.
 The "Modal" option renders a standard USWDS styled button in the bottom right corner of an existing web page.
@@ -38,7 +38,7 @@ it will fetch the specific forms's javascript from the Touchpoints server and
 
 Clicking the button makes the modal appear, and the user can then complete and submit the Touchpoints forms.
 
-##### Custom button Modal
+##### Open a modal by clicking a custom button element
 
 ![](./assets/form-delivery-options.png)
 This image shows where to select a delivery method for a form and where to set an Element Selector, if desired.
@@ -61,7 +61,7 @@ On your website:
 
 The script will load on your website, fetch the specific form's javascript from the Touchpoints web server and render the form into a hidden modal element that becomes visible when clicking on the Custom Button on your page with an id that matches the forms "Element Selector."
 
-##### Inline
+##### Embed the form inline on the website
 
 A Touchpoints form can be included on an existing web property by including it via a `<script>` tag.
 The "Inline" option requires the webmaster to add a custom element to an existing web page that has a specified `id` tag (example: `<div id="insert-my-touchpoint-form-here">Javascript is required to see the form</div>`).
