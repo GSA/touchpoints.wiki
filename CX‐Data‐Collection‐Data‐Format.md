@@ -6,26 +6,27 @@ please review the following checklist. Touchpoints will validate the format of t
 
 The field names are:
 
-| Field Name                | CSV Column | Range of Values | Description                     |
-|---------------------------|------------|-----------------|---------------------------------|
-| external_id               | A          | String          | External identifier             |
-| question_1                | B          | String          | Question 1                      |
-| positive_effectiveness    | C          | Integer/Float   | Positive Effectiveness Rating   |
-| positive_ease             | D          | Integer/Float   | Positive Ease Rating            |
-| positive_efficiency       | E          | Integer/Float   | Positive Efficiency Rating      |
-| positive_transparency     | F          | Integer/Float   | Positive Transparency Rating    |
-| positive_humanity         | G          | Integer/Float   | Positive Humanity Rating        |
-| positive_employee         | H          | Integer/Float   | Positive Employee Rating        |
-| positive_other            | I          | Integer/Float   | Positive Other Rating           |
-| negative_effectiveness    | J          | Integer/Float   | Negative Effectiveness Rating   |
-| negative_ease             | K          | Integer/Float   | Negative Ease Rating            |
-| negative_efficiency       | L          | Integer/Float   | Negative Efficiency Rating      |
-| negative_transparency     | M          | Integer/Float   | Negative Transparency Rating    |
-| negative_humanity         | N          | Integer/Float   | Negative Humanity Rating        |
-| negative_employee         | O          | Integer/Float   | Negative Employee Rating        |
-| negative_other            | P          | Integer/Float   | Negative Other Rating           |
-| question_4                | Q          | String          | Question 4                      |
+| Field Name                | CSV Column | Range of Values | Description                       |
+|---------------------------|------------|-----------------|-----------------------------------|
+| external_id               | A          | String          | External identifier               |
+| question_1                | B          | String          | 0,1 thumbs up/down or 1,2,3,4,5   |
+| positive_effectiveness    | C          | String          | Positive Effectiveness*           |
+| positive_ease             | D          | String          | Positive Ease                     |
+| positive_efficiency       | E          | String          | Positive Efficiency               |
+| positive_transparency     | F          | String          | Positive Transparency             |
+| positive_humanity         | G          | String          | Positive Humanity                 |
+| positive_employee         | H          | String          | Positive Employee                 |
+| positive_other            | I          | String          | Positive Other                    |
+| negative_effectiveness    | J          | String          | Negative Effectiveness            |
+| negative_ease             | K          | String          | Negative Ease                     |
+| negative_efficiency       | L          | String          | Negative Efficiency               |
+| negative_transparency     | M          | String          | Negative Transparency             |
+| negative_humanity         | N          | String          | Negative Humanity                 |
+| negative_employee         | O          | String          | Negative Employee                 |
+| negative_other            | P          | String          | Negative Other                    |
+| question_4                | Q          | String          | Question 4                        |
 
+The positive and negative indicator questions (`C-P`) values can be: ` 0, 1, null` for `false, true, and not asked`, respectively.
 
 The first row of your csv should look like:
 
