@@ -26,7 +26,7 @@ The field names are:
 | negative_other            | P          | String          | Negative Other                    |
 | question_4                | Q          | String          | Question 4                        |
 
-The positive and negative indicator questions (`C-P`) values can be: ` 0, 1, null` for `false, true, and not asked`, respectively.
+Asterisk * indicates The positive and negative indicator questions (`C-P`) values can be: ` 0, 1, null` for `false, true, and not asked`, respectively.
 
 The first row of your csv should look like:
 
