@@ -48,6 +48,7 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 * `GET /api/v1/omb_cx_reporting_collections`
 * `GET /api/v1/cx_collections`
 * `GET /api/v1/cx_collection_details`
+* `GET /api/v1/cx_responses`
 * `GET /api/v1/cscrm_data_collections`
 * `GET /api/v1/websites`
 * `GET /api/v1/personas`
