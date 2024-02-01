@@ -1,3 +1,37 @@
+### Wednesday January 31, 2024
+
+`0.289.0`
+
+* add states to CxCollectionDetailUpload
+* refactor csv processing
+* fix for CX Collection Detail form (for non-Service Managers)
+* disable the file upload button by default, and enable it after a use adds a file to upload
+* update the CX Collection Mailer
+
+`0.288.0`
+
+* copy a CX Collection
+
+### Tuesday January 30, 2024
+
+`0.287.0`
+
+* add API endpoint for /cx_responses
+* revert USWDS datepicker due to date formatting issues
+
+### Monday January 24, 2024
+
+`0.286.0`
+
+* add fields to CX Collection .csv exports
+* ensure the custom styles for the "big thumbs up/down" component display in the non-hosted, .js include
+
+`0.286.0`
+`0.286.0`
+`0.286.0`
+`0.286.0`
+`0.286.0`
+
 ### Monday December 11, 2023
 
 `0.276.0`
