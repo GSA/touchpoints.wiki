@@ -26,11 +26,23 @@
 * add fields to CX Collection .csv exports
 * ensure the custom styles for the "big thumbs up/down" component display in the non-hosted, .js include
 
-`0.286.0`
-`0.286.0`
-`0.286.0`
-`0.286.0`
-`0.286.0`
+`0.285.0`
+
+`0.284.0`
+
+`0.283.0`
+
+`0.282.0`
+
+`0.281.0`
+
+`0.280.0`
+
+`0.279.0`
+
+`0.278.0`
+
+`0.277.0`
 
 ### Monday December 11, 2023
 
