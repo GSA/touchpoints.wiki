@@ -1,3 +1,15 @@
+### Friday February 2, 2024
+
+`0.290.0`
+
+* update CX Collections File Upload flow
+  * delete cx responses when a cx collection is deleted
+  * update flash messages after Form status updates
+  * improve cx upload page style navigation
+* add a top and bottom margin to the site-wide flash message
+* only show Form instructions and required questions notice on page 1
+* update the Form's `back` and `next` button markup
+
 ### Wednesday January 31, 2024
 
 `0.289.0`
