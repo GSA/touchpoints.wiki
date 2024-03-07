@@ -6,12 +6,12 @@ How [Personas](./Personas) use the system, Touchpoints.
 See [Permissions](./Permissions) for more information.
 
 Government staff and representatives with a .gov or .mil, or .edu account
-can sign up for a Touchpoints account and login, if the Organization exists in Touchpoints.
-Touchpoints accounts are not available for public Users.
+can sign up for a Touchpoints account and login, if the organization exists in Touchpoints.
+Touchpoints accounts are not available for public users.
 
-### General User with Account
+### General User with an Account
 
-* An employee for an Organization existing in Touchpoints can create an Account
+* An employee for an organization existing in Touchpoints can create an Account
 * User with a Touchpoints Account can login
 
 ### System Administrator
@@ -26,7 +26,7 @@ Touchpoints accounts are not available for public Users.
 
 ### Organizational Admin
 
-* Can access an Organization's forms and responses via API
+* Can access an organization's Forms and responses via API
 
 ### Form Manager 
 
@@ -34,9 +34,9 @@ Touchpoints accounts are not available for public Users.
 * Form Manager can add embed code to their website
 * [outside Touchpoints] Webmaster can verify the Embed Code is working
 * Form Manager can deploy website with Touchpoints embed code
-* Form Manager can edit an existing Touchpoint
-* Form Manager can add another User from the same Organization as a Form Manager to a Form
-* Form Manager can add another User from the same Organization as a Response Viewer to a Form
+* Form Manager can edit an existing Touchpoints
+* Form Manager can add another User from the same organization as a Form Manager to a Form
+* Form Manager can add another User from the same organization as a Response Viewer to a Form
 * Form Manager can remove other Form Managers and Response Viewers from a Form
 * Form Manager can see Responses
 * Currently disabled: Form Manager is notified via email when a Response is created
@@ -71,7 +71,7 @@ Within the scope a Form:
 
 ## For Public Users
 
-### Public user
+### Public User
 
 A Public user does not login.
 
