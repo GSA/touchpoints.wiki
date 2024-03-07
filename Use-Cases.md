@@ -28,7 +28,7 @@ Touchpoints accounts are not available for public Users.
 
 * Can access an Organization's forms and responses via API
 
-### Form Manager `form_manager`
+### Form Manager 
 
 * Form Manager can get a .js Embed Code snippet
 * Form Manager can add embed code to their website
@@ -40,7 +40,7 @@ Touchpoints accounts are not available for public Users.
 * Form Manager can remove other Form Managers and Response Viewers from a Form
 * Form Manager can see Responses
 * Currently disabled: Form Manager is notified via email when a Response is created
-* [outside Touchpoints] Form Manager cam share a Touchpoints form URL via their tool of choice
+* [outside Touchpoints] Form Manager can share a Touchpoints form URL via their tool of choice
 * Form Manager can invite a user to Touchpoints
 
 
@@ -57,7 +57,7 @@ Touchpoints accounts are not available for public Users.
 * User can draft and submit a Data Collection
 * Touchpoints Admin can publish or request changes on a Data Collection
 
-### Response Viewer `response_viewer`
+### Response Viewer 
 
 * Response Viewer can view list of Forms they have permission to
 
@@ -76,8 +76,8 @@ Within the scope a Form:
 A Public user does not login.
 
 * Public User visits a public Touchpoints URL
-* Public User experiences a Touchpoint delivered to an external website, via javascript
-  * Public User clicks a tab to see a Touchpoint
-    * or Public User clicks a button to see a Touchpoint
-    * or Public User *somehow triggers* an event to see a Touchpoint
-* Public User creates a Response via a Touchpoint Form
+* Public User experiences a Touchpoints delivered to an external website, via javascript
+  * Public User clicks a tab to see a Touchpoints
+    * or Public User clicks a button to see a Touchpoints
+    * or Public User *somehow triggers* an event to see a Touchpoints
+* Public User creates a Response via a Touchpoints Form
