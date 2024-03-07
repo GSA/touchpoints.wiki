@@ -73,7 +73,7 @@ Within the scope a Form:
 
 ### Public User
 
-A Public user does not login.
+A Public User does not login.
 
 * Public User visits a public Touchpoints URL
 * Public User experiences a Touchpoints delivered to an external website, via javascript
