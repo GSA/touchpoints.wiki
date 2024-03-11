@@ -1,43 +1,48 @@
 # Touchpoints Questions
 
-* Will my data submitted to Touchpoints be automatically visible to the public?
+Will my data submitted to Touchpoints be automatically visible to the public?
 
 > No. Submissions can be exported for a quarterly reporting window. Submissions data is still reported to OMB, before data is published to performance.gov. 
 
-* Will I be able to see my A-11 form submission data before it’s released to OMB?
+Will I be able to see my A-11 form submission data before it’s released to OMB?
 
 > Yes. Submissions are managed by Service Managers. Data is meant to be reviewed and applied toward the responsiveness of your service. A manual “certification” or approval step will be required before taking advantage of easy CX reporting to performance.gov.
 
-* What organization approvals do I need to start using Touchpoints?
+What organization approvals do I need to start using Touchpoints?
 
 > Terms (TODO add link)
 
-* Can you tell me more about the product?
+Can you tell me more about the product?
 
 > [Slidedeck](https://touchpoints.digital.gov/assets/files/GSA%20-%20Touchpoints%20-%20Product%20Overview.pdf)
 
-* How long does it take to start collecting customer feedback using Touchpoints?
+How long does it take to start collecting customer feedback using Touchpoints?
 
-> Create a Form in a few minutes. Forms require PRA approval. Forms have varying PRA lifecycles.
+> A from can be create in a few minutes. Yet, all forms posed to the public may require [PRA](https://pra.digital.gov) approval.
 
-> .gov employees can use the [Demo Environment](https://touchpoints-demo.app.cloud.gov) today.
+Can federal agency staff test Touchpoints in a non-production environment?
 
-* Can we use Touchpoints with email or our Agency's CRM?
+> Yes, federal staff can use the [Touchpoints Demo Environment](https://touchpoints-demo.app.cloud.gov).
+
+Can we use Touchpoints with email or our Agency's CRM?
 
 > Yes, a URL for a Form can be shared via existing email and CRM-type systems.
 
-* Can we use Touchpoints on our website?
+Can we use Touchpoints on our website?
 
 > Touchpoints can be embedded on your website. See [Delivery Options](https://github.com/GSA/touchpoints/wiki/Delivery-Options) for more details.
 
-* Can we use Touchpoints if we don’t have any customer experience staff or IT resources?
+Can we use Touchpoints if we don’t have any customer experience staff or IT resources?
 
 > The Feedback Program can help. Get in [touch](mailto:feedback-analytics@gsa.gov).
 
-* Can Touchpoints be integrated into our live chat function on our website?  
+Can Touchpoints be integrated into our live chat function on our website?  
 
 > Yes, a Form can be linked to; include the public Touchpoints URL.
 
+Can multiple Touchpoints be used on a single webpage or web property?
+
+> Yes.  Though, do give consideration to the user experience and potential burden imposed on respondents.
 
 ---
 
