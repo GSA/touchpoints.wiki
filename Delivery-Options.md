@@ -83,6 +83,28 @@ The script will load on your website, fetch the specific forms's javascript from
 
 ---
 
+### Considerations when using a Touchpoints form on a non-public or internal website
+
+Touchpoints is most often used for public-facing websites, and how to deliver a form is described [here](https://github.com/GSA/touchpoints/wiki/Delivery-Options).
+
+Typically, `<script src="https://touchpoints.app.cloud.gov/...>` is used to embed a Touchpoints form on an existing web page.
+
+Given additional security considerations for internal, non-public websites (aka intranet sites) should take additional steps when using Touchpoints.
+
+These steps are relatively technical, so please consider working with your web or development team, and reach out to the Touchpoints/Feedback Analytics team for any questions and support.
+
+###### Steps
+
+* Create the Touchpoints form as you normally would, and select a Delivery option apart from the `Touchpoints-hosted` option. (You should have a script tag with the link)
+* Visit the `https://touchpoints.app.cloud.gov/...` link directly. It will render the javascript that is executed to render the Touchpoints form on your page.  Copy that code.
+* That code should be hosted on your website. For example, in `/assets/javascripts/touchpoints_form.js` on the intranet site. And the script tag should reference that _local_ version of the file.
+
+The result of this is that the non-public site will be able to render the Touchpoints form without making a call out to the public touchpoints.app.cloud.gov website.
+
+When a response is submitted, it will be transmitted from the internal website to the public Touchpoints website.
+
+---
+
 ⚠️ Touchpoints requires javascript to be enabled in the browser.
 
 If javascript is disabled in the browser, the user experiences the following:
