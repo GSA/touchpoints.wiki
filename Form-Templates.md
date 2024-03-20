@@ -14,13 +14,22 @@ The form prompts for: Name, Email, and Phone.
 
 Here is an [example Recruiter Form](https://touchpoints-demo.app.cloud.gov/touchpoints/c5711b18/submit).
 
-## A-11 Customer Experience Feedback form
+## A-11 Customer Experience Feedback form (v1)
 
 The A-11 form is designed to fulfill the requirements of [A-11 guidance](https://github.com/GSA/touchpoints/wiki/A-11-Guidance), as related to Customer Experience feedback.
 
 The form prompts for 7 standard questions, in likert-scale format, and can be customized within constraints, including 3 additional questions.
 
-Here is an [example A-11 Form Template](https://touchpoints-demo.app.cloud.gov/touchpoints/bc9f849d/submit).
+Here is an [example A-11 Form v1 Template](https://touchpoints-demo.app.cloud.gov/touchpoints/bc9f849d/submit).
+
+
+## A-11 Customer Experience Feedback form (v2) 
+
+In 2024, the A-11 v2 form was created as simplified, more user-friendly, a revision to the original A-11.
+
+This form presents 3 questions to the user: a thumbs up/down button that shows a second question with checkboxes with each of the original A-11 indicators, and an open question.
+
+Here is an [example A-11 Form v2 Template](https://touchpoints-demo.app.cloud.gov/touchpoints/587c78d9/submit).
 
 ## Yes/no buttons - Was this page useful?
 
