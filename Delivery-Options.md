@@ -103,6 +103,28 @@ The result of this is that the non-public site will be able to render the Touchp
 
 When a response is submitted, it will be transmitted from the internal website to the public Touchpoints website.
 
+### Content Security Policy (CSP) considerations
+
+Federal websites should be implementing CSP policies to improve security posture.
+
+A _minimal_ CSP tag that a website can place within the `<head>` tag.
+
+```
+<meta http-equiv="Content-Security-Policy" content="
+  script-src 'self' https:/touchpoints.app.cloud.gov;
+  img-src 'self' https:/touchpoints.app.cloud.gov;
+  connect-src 'self' https:/touchpoints.app.cloud.gov;
+">
+```
+
+And here's a description of what each directive does:
+
+* `script-src 'self' https:/touchpoints.app.cloud.gov;` This directive specifies that scripts can only be loaded from the same origin ('self'). This helps mitigate XSS (Cross-Site Scripting) attacks by preventing scripts from external sources.
+* `img-src 'self' https:/touchpoints.app.cloud.gov;` This directive restricts the loading of images to the same origin ('self'). This helps prevent malicious image sources from being loaded and potentially executing harmful code.
+* `connect-src 'self' https:/touchpoints.app.cloud.gov;` https://subdomain.example.com: This directive restricts the URLs that can be loaded via various network-related APIs such as fetch(), XMLHttpRequest, etc. Requests are allowed from the same origin ('self') and from https://subdomain.example.com.
+
+Ultimately, be sure to check with your web or technical teams on the appropriate [CSP tags](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP) for your website.
+
 ---
 
 ⚠️ Touchpoints requires javascript to be enabled in the browser.
