@@ -1,3 +1,15 @@
+### Friday March 22, 2024
+
+`0.295.0`
+
+* make logo and title treatment consistent on touchpoints-hosted and embedded forms, center the banner image
+* refactor website search and enable filtering by org_abbr, query, production_status, and tag
+* CX Collection updates, hide CX Collection V1 button since V2 is the current version
+* show flagged and archived alerts for a submission 
+* remove old cx collection button from non performance managers
+* add user email to website created notification email
+* update gems
+
 ### Friday February 2, 2024
 
 `0.290.0`
