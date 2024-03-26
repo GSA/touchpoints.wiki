@@ -6,7 +6,7 @@ for quarterly CX (Customer Experience) Data Collections.
 
 ## Submitting a quarterly OMB CX Data Collection
 
-1. Visit https://touchpoints.app.cloud.gov/admin/collections/.
+1. Visit https://touchpoints.app.cloud.gov/admin/cx_collections/.
 1. Click to select your quarterly CX Data Collection.
 1. When viewing the Collection, click "Edit" and update the Cover Page information.
 1. Click “Add a Service to report on” for each service and channel your agency reports CX data for.
@@ -19,7 +19,7 @@ please contact feedback-analytics@gsa.gov.
 
 ### Get started
 
-Visit https://touchpoints.app.cloud.gov/admin/collections. You will arrive at the Data Collections page within Touchpoints.
+Visit https://touchpoints.app.cloud.gov/admin/cx_collections. You will arrive at the Data Collections page within Touchpoints.
 
 ### Visit the Data Collection for your agency
 
