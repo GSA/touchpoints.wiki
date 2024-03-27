@@ -1,3 +1,13 @@
+### Wednesday March 27, 2024
+
+`0.296.0`
+
+* remove reflection text and date range from CX Collections
+* alphabetize user emails
+* update gems
+* add Service Manager emails to ServiceProvider .csv download
+* display user assets in a table rather than a list
+
 ### Friday March 22, 2024
 
 `0.295.0`
