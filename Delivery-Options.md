@@ -111,9 +111,9 @@ A _minimal_ CSP tag that a website can place within the `<head>` tag.
 
 ```
 <meta http-equiv="Content-Security-Policy" content="
-  script-src 'self' https:/touchpoints.app.cloud.gov;
-  img-src 'self' https:/touchpoints.app.cloud.gov;
-  connect-src 'self' https:/touchpoints.app.cloud.gov;
+  script-src 'self' https://touchpoints.app.cloud.gov;
+  img-src 'self' https://touchpoints.app.cloud.gov;
+  connect-src 'self' https://touchpoints.app.cloud.gov;
 ">
 ```
 
