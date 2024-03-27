@@ -3,10 +3,10 @@
 `0.296.0`
 
 * remove reflection text and date range from CX Collections
-* alphabetize user emails
-* update gems
+* alphabetize user emails on CX Collections forms
 * add Service Manager emails to ServiceProvider .csv download
 * display user assets in a table rather than a list
+* update gems
 
 ### Friday March 22, 2024
 
