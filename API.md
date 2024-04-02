@@ -74,12 +74,14 @@ https://api.gsa.gov/analytics/touchpoints/v0/forms.json
 
 For the `/v1` api:
 
+```
 https://api.gsa.gov/analytics/touchpoints/v1/forms.json
 https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json
+```
 
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
 
-For a quick test, try https://api.gsa.gov/analytics/touchpoints/v1/digital_products.json?API_KEY=`YOUR-API-DATA-GOV-KEY`
+For a quick test, try `https://api.gsa.gov/analytics/touchpoints/v1/digital_products.json?API_KEY=YOUR-API-DATA-GOV-KEY`
 
 ---
 
