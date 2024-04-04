@@ -1,3 +1,18 @@
+### Thursday April 4, 2024
+
+`0.297.0`
+
+* enable thumbs up/down when embedded
+* allow form managers to toggle USWDS styles and early-submission option (for the original A-11 form)
+* reduce the height of user form charts
+* remove daily and weekly notification options
+* remove the ability to select icon_checkboxes because it is a non-standard USWDS component
+* center the square logo image and add a line break for the form title
+* add commas to large numbers
+* extend inactivity timeout to 30 minutes
+* fix: when form csv download completes, only update the all button, not all export buttons
+* update gems
+
 ### Wednesday March 27, 2024
 
 `0.296.0`
