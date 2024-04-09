@@ -10,7 +10,7 @@ the A-11 form must conform to a specific set of requirements as detailed in the 
 
 Once a Touchpoint Form is live and accepting Submissions, the Submissions are stored in a database table.
 
-Submissions can be viewed at any time in Touchpoints, and the data can be exported to .CSV, or accessed via a .json [API](../API), for review and analysis.
+Submissions can be viewed at any time in Touchpoints, and the data can be exported to .CSV, or accessed via a .json [API](./API), for review and analysis.
 
 At the end of the quarterly reporting period, 
 OMB CX Portfolio managers will be in touch immediately after (and within the 4 week reporting window).
@@ -20,7 +20,7 @@ In Touchpoints, there are 2 buttons that allow for the exporting of the 2 files 
 1. Service Metadata Report (details about the Service)
 1. Service Submission Details Report (a quantitative summary of the 7 questions
 
-Click through to see [How to submit a quarterly CX Data Collection](../Data-Collections)
+Click through to see [How to submit a quarterly CX Data Collection](./Data-Collections)
 
 ### Other PRA Guidance
 
