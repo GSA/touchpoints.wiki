@@ -19,6 +19,7 @@ Touchpoints is a web application specifically designed to support Customer Exper
 > * [Delivery through your website (**non custom USWDS styled button**)](https://github.com/GSA/touchpoints/wiki/Delivery-Options#on-your-website)
 > * [Delivery through your website (**customized button**)](https://github.com/GSA/touchpoints/wiki/Delivery-Options#open-a-modal-by-clicking-a-custom-button-element)
 > * [Embed the form inline on the website](https://github.com/GSA/touchpoints/wiki/Delivery-Options#embed-the-form-inline-on-the-website)
+> * [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
 
 
 # We want to hear from you:
