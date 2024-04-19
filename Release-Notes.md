@@ -1,4 +1,27 @@
+### Thursday April 18, 2024
+
+`0.300.0`
+
+* Refactor form.js
+  * Support multiple modal window forms
+  * Add aria tags
+  * Make the FBAForm() function more consistent, and pull out each form's configuration settings into a javascript object that is passed in
+* CX Collections Updates
+  * Show Collections for a user's agency only
+  * Remove Volume of Responses field that users enter; calculate this number based on uploaded Responses instead
+  * Add Q2 button
+* Add admin report to show where forms are hosted
+
 ### Thursday April 4, 2024
+
+`0.299.0`
+
+* scope loadButton to a modal only (as opposed to a form delivered inline or as custom button)
+
+`0.298.0`
+
+* Updates to CX Collections
+* Add onTouchpointsFormLoaded event. Fires when a Touchpoints Form is loaded (as an addition to the page `load` event). This enables agencies to load a Touchpoint form after a page is loaded (eg: from javascript within an application)
 
 `0.297.0`
 
