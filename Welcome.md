@@ -6,9 +6,9 @@ Touchpoints is a web application specifically designed to support Customer Exper
 ***
 
 # Goals for Touchpoints:
-1. **Enhance customer engagement:** We aim to improve responsiveness to our customer needs.
-2. **Improve data collection:** We want to understand how our customers use the data collected from Touchpoints to enhance their services.
-3. **Strengthen digital analytics:** We're collaborating with the digital analytics program to track more detailed analytics effectively.
+1. **Enhance customer engagement:** we aim to improve responsiveness to our customer needs.
+2. **Improve data collection:** we want to understand how our customers use the data collected from Touchpoints to enhance their services.
+3. **Strengthen digital analytics:** we're collaborating with the digital analytics program to track more detailed analytics effectively.
 4. **Standardized feedback component:** our goal is to provide a standardized way for the government to collect content feedback for webpages on federal websites.
 
 ***
