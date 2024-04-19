@@ -3,7 +3,7 @@
 
 Touchpoints is a web application specifically designed to support Customer Experience (CX) initiatives across the federal government. It simplifies the process of collecting and reporting customer feedback. Touchpoints is a shared service run by the GSA’s Federal Acquisition Service (FAS) Technology Transformation Services (TTS) as part of the Web Tools Portfolio within the Platforms & Services division.
 
-***
+
 
 # Goals for Touchpoints:
 1. **Enhance customer engagement:** we aim to improve responsiveness to our customer needs.
