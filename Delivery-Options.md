@@ -85,6 +85,8 @@ The script will load on your website, fetch the specific forms's javascript from
 
 ### Considerations when using a Touchpoints form on a non-public or internal website
 
+> These considerations also apply when client-side customizations are made by clients, by modifying any aspect of the Touchpoints provided javascript (.js).
+
 Touchpoints is most often used for public-facing websites, and how to deliver a form is described [here](https://github.com/GSA/touchpoints/wiki/Delivery-Options).
 
 Typically, `<script src="https://touchpoints.app.cloud.gov/...>` is used to embed a Touchpoints form on an existing web page.
