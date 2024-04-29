@@ -14,7 +14,7 @@ What organization approvals do I need to start using Touchpoints?
 
 Can you tell me more about the product?
 
-> [Slidedeck](https://touchpoints.digital.gov/assets/files/GSA%20-%20Touchpoints%20-%20Product%20Overview.pdf)
+> [Slidedeck](https://touchpoints.digital.gov/assets/files/GSA-Touchpoints-Product-Overview.pdf)
 
 How long does it take to start collecting customer feedback using Touchpoints?
 
