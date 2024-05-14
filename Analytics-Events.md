@@ -6,7 +6,7 @@ DAP tracks page view events by default.
 
 ### Touchpoints-specific events
 
-As of March 2024, embedded Touchpoints emit analytics events to a webpages DOM, to enable additional tracking of user behavior related to forms.
+As of March 2024, embedded Touchpoints forms emit analytics events to a webpage's DOM, to enable additional tracking of user behavior related to forms.
 
 Touchpoints emits these events to the DOM.
 
