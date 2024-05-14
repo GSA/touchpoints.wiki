@@ -1,29 +1,45 @@
-## DRAFT
-
 [Touchpoints](https://touchpoints.digital.gov) and 
 [DAP](https://digital.gov/guides/dap/) 
 are two TTS products commonly used by federal agencies for measuring public facing websites.
 
-DAP provides page view events by default.
+DAP tracks page view events by default.
 
-Touchpoints is exploring (Feb 2024) the instrumentation of additional analytics events specific to Touchpoints.
+### Touchpoints-specific events
 
+As of March 2024, embedded Touchpoints emit analytics events to a webpages DOM, to enable additional tracking of user behavior related to forms.
 
-## DRAFT - THESE EVENTS ARE NOT IN PLACE
+Touchpoints emits these events to the DOM.
 
+These events can be captured on webpage using code like:
 
-| event                | name                   | description                                                                                        |
-|----------------------|------------------------|----------------------------------------------------------------------------------------------------|
-| button_click         | Button click           | When a user clicks the USWDS Primary Button to open the modal                                      |
-| custom_button_click  | Custom button Click    | When a user clicks a custom element o open the modal                                                |
-| modal_open           | Modal open             | Tracking when the modal containing the feedback form is opened.                                     |
-| modal_close          | Modal close            | Recording when the modal is closed, either by submitting the form or by clicking outside the modal.  |
-| form_focus           | Form focus             | When a user clicks into a form                                                                     |
-| first_question_focus | First question focus   | When a user clicks into the first question                                                         |
-| form_submission      | Form Submission        | Tracking when a user submits the feedback form.                                                     |
-| form_abandonment     | Form Abandonment       | Recording instances when users start filling out the form but abandon it before submission.          |
-| next_section         | Next section           | User clicks the "Next" button                                                                      |
-| previous_section     | Previous section       | User clicks the "Previous" button                                                                  |
-| submit               | Submit                 | User clicks the "Submit" button to submit a response                                               |
-| instruction_interactions | Instruction interactions | eg: clicking a link                                                                            |
-| disclaimer_interactions  | Disclaimer interactions  | eg: clicking a link                                                                            |
+```javascript
+document.addEventListener('onTouchpointsModalOpen', function() {
+    console.log("fired onTouchpointsModalOpen event")
+    // Emit events to DAP or GTM (choose one)
+    //
+    // 1. Emit event to DAP directly
+    // gas('dap_event', 'touchpoints', 'onTouchpointsModalOpen')
+    //
+    // or...
+    //
+    // 2. Emit event to DAP through GTM (Google Tag Manager)
+    // this method requires additional setup in GTM
+    // dataLayer.push({
+    //     'event': 'dap_event',
+    //     'eventCategory': 'touchpoints',
+    //     'eventAction': 'onTouchpointsModalOpen'
+    // });
+});
+```
+
+| event                               | name                   | description                                                           |
+|-------------------------------------|------------------------|-----------------------------------------------------------------------|
+| onTouchpointsFormLoaded             | Form loaded            | When the Touchpoint form loads in the DOM                             |
+| onTouchpointsModalOpen              | Open modal             | When a user clicks the USWDS Primary Button to open the modal         |
+| onTouchpointsModalClose             | Close modal            | When a user closes the modal                                          |
+| onTouchpointsFormSubmission         | Submit form            | When a user clicks the form's "submit" button                         |
+| onTouchpointsFormSubmissionSuccess  | Form succeeds          | When the form returns a successful response message                   |
+| onTouchpointsFormSubmissionError    | Form error             | When the form returns an error response message                       |
+| onTouchpointsFormNextPage           | Click next page        | When a user clicks a form's "Next" pagination button                  |
+| onTouchpointsFormPreviousPage       | Click previous page    | When a user clicks a form's "Previous" pagination button              |
+
