@@ -1,3 +1,28 @@
+### Monday May 20, 2024
+
+`0.308.0`
+
+* wrap Form instructions in a `div` rather than a `p`
+* support HTML in a form Question's text display component
+* update Website Status card's call to Site Scanner
+
+### Wednesday May 8, 2024
+
+`0.307.0`
+
+* update CX Collection details
+* show archived form message when a form is embedded
+
+`0.306.0`
+
+`0.305.0`
+
+`0.304.0`
+
+`0.302.0`
+
+`0.301.0`
+
 ### Thursday April 18, 2024
 
 `0.300.0`
