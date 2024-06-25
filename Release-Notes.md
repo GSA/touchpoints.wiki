@@ -1,3 +1,36 @@
+### Tuesday June 25, 2024
+
+`0.312.0`
+
+* add combobox 
+* Send a feedback email to user after archiving a form 
+* don't reset the form after it is submitted
+* automate the welcome email 
+* Improve client-side handling of failed websocket downloads. (#1447)
+* display a timeout modal 
+* Remove assorted CX fields 
+* don't show a missing user for a public response that doesn't have a user
+* create /docs table for CX Collections
+
+### May 30, 2024
+
+`0.311.0`
+
+* add sticky header to forms view
+* be able to render a forms css with `/touchpoints/:id.css`
+
+### May 23, 2024
+
+`0.310.0`
+
+* CX Collections updates
+
+`0.309.0`
+
+* update to USWDS 3.8
+* CX Collections updates
+* Service Manager can set a CxCollection to `non_reported` status
+
 ### Monday May 20, 2024
 
 `0.308.0`
