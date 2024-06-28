@@ -38,6 +38,5 @@ In practice, to gauge whether these artifacts are valuable, ask:
 
 ## Technical Reference for Developers who contribute
 
-* [Local Development](./Local-Development)
-* [Testing](./Testing)
+* [Developer Guide](./Developer-Guide)
 
