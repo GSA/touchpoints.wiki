@@ -83,6 +83,8 @@ rails server
 
 Touchpoints should now be running at http://localhost:3000.
 
+# Other developer tasks
+
 ## Running the tests
 Touchpoints uses RSpec as its testing framework. Our testing strategy is described [here](Testing.md).
 
@@ -100,7 +102,7 @@ rspec
 - Copy the file ./pre-commit to your .git/hooks/ folder within the project to ensure changed files adhere to project standards, prior to commit.
 - To get a commit through without running that pre-commit hook, use the --no-verify option.
 
-# Updating USWDS
+## Updating USWDS
 Touchpoints employs a customized version of USWDS for styling. Upgrading to a new version of USWDS requires the following steps:
 1. Run `yarn upgrade @uswds/uswds --latest --exact` to get the latest version of USWDS.
 2. Run `npx gulp updateUswds` to update all of our project's assets to the new version of USWDS. This update includes
