@@ -2,7 +2,11 @@ In order to support the processing and synthesis of customer feedback, individua
 
 ### Add a tag to a response
 
-On an individual response page:
+Within the "Responses" tab, uses can click "view" for an individual response then add a tag by typing in the text box. 
+
+![image](https://github.com/user-attachments/assets/1cf4fa3c-e2df-4bf5-a8dd-ed8ff636e9f0)
+
+![image](https://github.com/user-attachments/assets/48329e2d-5306-488f-99c9-3bd54f29bca0)
 
 ![](./assets/responses/add-a-tag.png)
 
