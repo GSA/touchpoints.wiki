@@ -4,7 +4,7 @@ In order to support the processing and synthesis of customer feedback, individua
 
 Within the "Responses" tab, users can click "view" for an individual response then add a tag by typing it in the text box. 
 
-![image](https://github.com/user-attachments/assets/1cf4fa3c-e2df-4bf5-a8dd-ed8ff636e9f0)
+![image](https://github.com/user-attachments/assets/aa3f5285-ca9c-4958-85be-f8d0f8746d86)
 
 ![image](https://github.com/user-attachments/assets/48329e2d-5306-488f-99c9-3bd54f29bca0)
 
