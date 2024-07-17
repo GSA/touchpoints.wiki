@@ -1,4 +1,4 @@
-In order to support the processing and synthesis of customer feedback, individual responses can be tagged. This allows for affinity mapping and other types of sorting, when reporting.
+In order to support the processing and synthesis of customer feedback, individual responses can be tagged. This allows for affinity mapping and other types of sorting, when reporting. It is recommended to use the tagging feature for responses that are considered spam by adding a  tag labeled "spam". 
 
 ### Add a tag to a response
 
@@ -38,4 +38,3 @@ Users can also clear the tag filter by clicking on "Clear tag filter".
 
 ![image](https://github.com/user-attachments/assets/efa59f64-8238-49fe-9706-0f4b5b7c474e)
 
-https://touchpoints.app.cloud.gov/admin/forms/:form_id/responses
