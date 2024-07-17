@@ -8,7 +8,7 @@ Within the "Responses" tab, uses can click "view" for an individual response the
 
 ![image](https://github.com/user-attachments/assets/48329e2d-5306-488f-99c9-3bd54f29bca0)
 
-![](./assets/responses/add-a-tag.png)
+![image](https://github.com/user-attachments/assets/cf75b8b6-58ba-4264-88cd-b3fdd3f63854)
 
 https://touchpoints.app.cloud.gov/admin/forms/:form_id/responses/:response_id
 
@@ -24,10 +24,16 @@ Users can delete tags that were added if they choose to do so by selecting the t
 
 ![image](https://github.com/user-attachments/assets/ffc66ba9-a5bf-4880-ae42-1014bb4a1236)
 
-### Search responses by tags
+### Filter responses by tags
 
-When viewing a Form's Responses:
+Within the "Responses" tab, Touchpoint's users can filter responses by selecting the tag they are searching for. 
 
-![](./assets/responses/search-by-tag.png)
+![image](https://github.com/user-attachments/assets/6507cd48-4aca-4dca-afa9-f1e129fcb432)
+![image](https://github.com/user-attachments/assets/0386adb4-8014-40fd-abef-1aa0194b6959)
+
+
+Users can also clear the tag filter by clicking on "Clear tag filter".
+
+![image](https://github.com/user-attachments/assets/efa59f64-8238-49fe-9706-0f4b5b7c474e)
 
 https://touchpoints.app.cloud.gov/admin/forms/:form_id/responses
