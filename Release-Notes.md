@@ -1,3 +1,49 @@
+### Tuesday July 16, 2024
+
+`0.318.0`
+
+* Improve form response reporting:
+  * for forms with more than 1,000 responses, run the CSV export jobs in the background, and email the user providing a link
+  * for forms with more than 300,000 responses, a message is displayed to the user encouraging them to use the API
+* when viewing forms responses and filtering by a tag, allow a user to Clear tag filter
+* Admins can click to reactivate a user
+
+### July 11, 2024
+
+`0.317.0`
+
+* export DigitalServiceAccount records
+* update Notifications tab to use checkboxes of existing users
+
+### July 9, 2024
+
+`0.316.0`
+
+* Organizations can opt into a form Approval flow
+* Docker updates
+
+### June 27, 2024
+
+`0.315.0`
+
+* remove M-17-06
+* minor CX Collections and Services copy updates
+
+### Jun 26, 2024
+
+`0.314.0`
+
+* improve form markup (remove blue outline due to tabindex)
+* automate admin tasks
+
+### June 25, 2024
+
+`0.313.0`
+
+* add `portfolio_manager_email` to ServiceProvider API response
+* add `aasm_state ` to Service API response
+* sanitize img markup in responses
+
 ### Tuesday June 25, 2024
 
 `0.312.0`
