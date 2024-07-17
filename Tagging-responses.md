@@ -1,4 +1,4 @@
-In order to support the processing and synthesis of customer feedback, individual responses can be tagged. This allows for affinity mapping and other types of sorting, when reporting. It is recommended to use the tagging feature for responses that are considered spam by adding a  tag labeled "spam". 
+In order to support the processing and synthesis of customer feedback, individual responses can be tagged. This allows for affinity mapping and other types of sorting, when reporting. It is recommended to use the tagging feature for managing responses that are considered spam by adding a  tag labeled "spam". 
 
 ### Add a tag to a response
 
