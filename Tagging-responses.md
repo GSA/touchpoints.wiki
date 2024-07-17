@@ -2,7 +2,7 @@ In order to support the processing and synthesis of customer feedback, individua
 
 ### Add a tag to a response
 
-Within the "Responses" tab, uses can click "view" for an individual response then add a tag by typing in the text box. 
+Within the "Responses" tab, useer can click "view" for an individual response then add a tag by typing it in the text box. 
 
 ![image](https://github.com/user-attachments/assets/1cf4fa3c-e2df-4bf5-a8dd-ed8ff636e9f0)
 
@@ -10,11 +10,10 @@ Within the "Responses" tab, uses can click "view" for an individual response the
 
 ![image](https://github.com/user-attachments/assets/cf75b8b6-58ba-4264-88cd-b3fdd3f63854)
 
-https://touchpoints.app.cloud.gov/admin/forms/:form_id/responses/:response_id
 
 ### Add a previously used tag to a response
 
-Touchpoints will show all the tags in use by a given form underneath for users to select if they choose. Showing all the tags already in use can help increase awareness and drive consistency in reporting by avoiding slightly varying strings as responses. 
+Touchpoints will show all the tags in use by a given form underneath the text box for users to select if they choose. Showing all the tags already in use can help increase awareness and drive consistency in reporting by avoiding slightly varying strings as responses. 
 
 ![image](https://github.com/user-attachments/assets/d7807ca5-11f3-4445-8816-b846f60f84b9)
 
@@ -26,10 +25,13 @@ Users can delete tags that were added if they choose to do so by selecting the t
 
 ### Filter responses by tags
 
-Within the "Responses" tab, Touchpoint's users can filter responses by selecting the tag they are searching for. 
+Within the "Responses" tab, Touchpoint's users can filter responses by selecting the tag they are searching for and the table will display the responses with that specific tag. 
 
 ![image](https://github.com/user-attachments/assets/6507cd48-4aca-4dca-afa9-f1e129fcb432)
-![image](https://github.com/user-attachments/assets/0386adb4-8014-40fd-abef-1aa0194b6959)
+
+
+![image](https://github.com/user-attachments/assets/d3a68ae3-dbb6-4f56-bfb8-3c4425098c94)
+
 
 
 Users can also clear the tag filter by clicking on "Clear tag filter".
