@@ -1,15 +1,18 @@
 Touchpoints offers the following form elements:
 
-* text input
+* text inputs:
+  * normal text input
   * email text input
-  * phone text input
-* textarea - supports character limit
+  * phone text input (10 digit U.S. style phone number)
+* textarea - supports character limit (max 10,000 characters)
 * radio buttons
   * yes/no buttons
   * thumbs-up/down buttons
 * checkbox buttons
 * dropdown buttons
   * 50 state buttons
+* combobox (like a dropdown/select)
+* date select
 * text display
   * custom text display
 
