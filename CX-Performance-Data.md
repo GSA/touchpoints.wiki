@@ -32,14 +32,7 @@ A Service Providers represents a HISP (High-impact Service Provider); a federal 
 
 #### Services
 
-### Services
-
 A Service represents a service provided by a federal government agency.
-
-OMB collects CX Data on a quarterly basis from each of the High-impact Service Providers (HISPs),
-and each OMB CX Reporting Collection references a Services.
-
-Data is published for download at https://www.performance.gov/cx/data/.
 
 |Field Name|Sample Input|Format |Description|
 |:----|:----|:----|:----|
@@ -75,12 +68,8 @@ Data is published for download at https://www.performance.gov/cx/data/.
 
 #### CX Collections
 
-### CX Collections
-
 A Collection represents the 2nd version of the quarterly CX Data Collection. (Starting FY 2024)
-OMB collects CX Data on a quarterly basis from each of the High-impact Service Providers (HISPs).
 
-Data is published for download at https://www.performance.gov/cx/data/.
 
 | Field Name                               | Format   | Description                                                                 | Sample Input                          |
 |------------------------------------------|----------|-----------------------------------------------------------------------------|---------------------------------------|
@@ -107,8 +96,6 @@ Data is published for download at https://www.performance.gov/cx/data/.
 
 #### CX Collection Details
 
-### CX Collection Details
-
 Each `CXCollection` has_many `CXCollectionDetail` records.
 
 | Field Name                                    | Format   | Description                                                                           | Sample Input                                                       |
@@ -132,8 +119,6 @@ Each `CXCollection` has_many `CXCollectionDetail` records.
 | volume_of_respondents                         | integer  | The number of respondents who completed the survey this quarter                       | 381448                                                             |
 
 #### CX Responses
-
-### CX Responses
 
 The CX Response table holds details response records reported by HISP services each quarter.
 
