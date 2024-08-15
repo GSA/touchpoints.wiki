@@ -52,9 +52,7 @@ A Service represents a service provided by a federal government agency.
 |contact_center|FALSE|Boolean|True or False for whether the service involves a contact center and/or an interaction with a contact center|
 |kind|[]|Text|Identifies the category of service: compliance, administrative, benefits, recreation, informational, data and research, and regulatory|
 |transactional|FALSE|Boolean|True or False for whether the service is transactional|
-|notes| |Text|Field for HISP to provide additional notes|
 |hisp|true|Boolean|True or False for identifying the agency as a HISP|
-|department|va|Text|Abbreviation of department name|
 |service_slug|va-vha|Text|Abbreviation of department and HISP names|
 |url| |Text|HISP may provide a website link to their service|
 |homepage_url| |Text|HISP may provide a website link to their service|
