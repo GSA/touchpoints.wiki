@@ -10,14 +10,7 @@ The tables below describe the data fields included in the csv and json files ava
 
 #### Service Providers
 
-### Service Providers
-
 A Service Providers represents a HISP (High-impact Service Provider); a federal entity, as designated by the Director of the Office of Management and Budget (OMB), that provides or funds customer-facing services, including Federal services administered at the State or local level.
-
-OMB collects CX Data on a quarterly basis from each of the High-impact Service Providers (HISPs),
-and each OMB CX Reporting Collection references a Service Provider.
-
-Data is published for download at https://www.performance.gov/cx/data/.
 
 |Field Name|Sample Input|Format |Description|
 |:----|:----|:----|:----|
