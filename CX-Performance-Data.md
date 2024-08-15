@@ -37,7 +37,6 @@ A Service represents a service provided by a federal government agency.
 |Field Name|Sample Input|Format |Description|
 |:----|:----|:----|:----|
 |id|2|Number|Unique identifier for a Service.|
-|aasm_state|created|String|Object status|
 |name|Receiving outpatient services|Text|Name of designated service of the HISP|
 |short_description|VHA sends email surveys to everyone who receives outpatient services. |Text|HISP provides a description of the designated service.|
 |organization_id|2129|Number|Unique number for each department. A department may contain several HISPs|
@@ -48,14 +47,13 @@ A Service represents a service provided by a federal government agency.
 |service_provider_slug|va-vha|Text|Abbreviation of department and HISP names|
 |contact_center|FALSE|Boolean|True or False for whether the service involves a contact center and/or an interaction with a contact center|
 |kind|[]|Text|Identifies the category of service: compliance, administrative, benefits, recreation, informational, data and research, and regulatory|
+|year_designated|2023|String|Which FY was this service designated?|
 |transactional|FALSE|Boolean|True or False for whether the service is transactional|
 |hisp|true|Boolean|True or False for identifying the agency as a HISP|
-|service_slug|va-vha|Text|Abbreviation of department and HISP names|
-|url| |Text|HISP may provide a website link to their service|
 |homepage_url| |Text|HISP may provide a website link to their service|
 |channels|[]|Text|HISP select channel(s) where their service is delivered|
 |tags|[]|Text|HISP may add tags as needed. No strict guidance on tag type|
-|year_designated|2023|String|Which FY was this service designated?|
+
 
 #### CX Collections
 
