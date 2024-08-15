@@ -1,6 +1,6 @@
-Touchpoints was created to support CX Performance.gov reporting in the federal government.
+Touchpoints was created to support CX (Customer Experience) Performance reporting in the federal government.
 
-Each quarter, High Impact Service Providers (HISPs) report quarterly results from customer satisfactions surveys for designated services.
+Each quarter, High Impact Service Providers (HISPs) report results from customer satisfactions surveys for designated services.
 
 The data is published at https://performance.gov/cx/data/handbook.
 
