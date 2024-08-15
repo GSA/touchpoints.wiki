@@ -70,13 +70,6 @@ A Service represents a service provided by a federal government agency.
 
 A Collection represents the 2nd version of the quarterly CX Data Collection. (Starting FY 2024)
 
-### CX Collections
-
-A Collection represents the 2nd version of the quarterly CX Data Collection. (Starting FY 2024)
-OMB collects CX Data on a quarterly basis from each of the High-impact Service Providers (HISPs).
-
-Data is published for download at https://www.performance.gov/cx/data/.
-
 | Field Name                               | Format   | Description                                                                 | Sample Input                          |
 |------------------------------------------|----------|-----------------------------------------------------------------------------|---------------------------------------|
 | aasm_state                               | string   | The state of the record                                                     | published                             |
