@@ -92,7 +92,7 @@ Data is published for download at https://www.performance.gov/cx/data/.
 | service_id                               | integer  | Identifier for the service                                                  | 74                                    |
 | service_name                           | string   | Name for the service                                                        | USA.gov                               |
 | service_provider_id                      | integer  | Unique ID for the Service Provider                                          | 36                                    |
-++| service_provider_name                  | integer  | Name of the Federal Agency Service Provider                                 | Public Experience Portfolio           |
+| service_provider_name                  | integer  | Name of the Federal Agency Service Provider                                 | Public Experience Portfolio           |
 | submitted_at                             | datetime | The timestamp when the report was submitted                                 | 2024-06-12T15:38:13.751Z              |
 | updated_at                               | datetime | The timestamp when the record was last updated                              | 2024-06-12T15:38:25.098Z              |
 | user_id                                  | integer  | Unique ID for the user                                                      | 2086                                  |
