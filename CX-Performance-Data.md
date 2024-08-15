@@ -40,7 +40,6 @@ A Service represents a service provided by a federal government agency.
 |aasm_state|created|String|Object status|
 |name|Receiving outpatient services|Text|Name of designated service of the HISP|
 |short_description|VHA sends email surveys to everyone who receives outpatient services. |Text|HISP provides a description of the designated service.|
-|description|VHA sends email surveys to everyone who receives outpatient services. |Text|HISP provides a description of the designated service.|
 |organization_id|2129|Number|Unique number for each department. A department may contain several HISPs|
 |organization_abbreviation|VA|Text|Abbreviation of each department name|
 |organization_name|Department of Veterans Affairs|Text|Name of department|
