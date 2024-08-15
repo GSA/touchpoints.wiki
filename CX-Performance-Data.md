@@ -6,6 +6,12 @@ The data is published at https://performance.gov/data/handbook.
 
 The tables below describe the data fields included in the csv and json files available for download.
 
+* Service Providers
+* Services
+* CX Collections
+* CX Collection Details
+* CX Responses
+
 ---
 
 #### Service Providers
