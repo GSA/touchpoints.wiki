@@ -111,6 +111,7 @@ The CX Response table holds details response records reported by HISP services e
 
 | Field Name                         | Format   | Description                                                 | Sample Input                   |
 |------------------------------------|----------|-------------------------------------------------------------|--------------------------------|
+| id                                 | integer  |  Identifier for each response in submitted datasets         | 67170
 | created_at                         | datetime | The timestamp when the record was created                   | 2023-07-31 12:34:56            |
 | cx_collection_detail_id            | integer  | Identifier for the CX Collection detail                     | 123                            |
 | cx_collection_detail_upload_id     | integer  | Identifier for the CX Collection Detail Upload              | 456                            |
