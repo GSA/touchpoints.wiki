@@ -1,4 +1,4 @@
-# Organizational Form Approval
+## Organizational Form Approval
 
 * An Organization can request for Touchpoint's Admin to enable the "Organizational Form Approval" feature. 
 
