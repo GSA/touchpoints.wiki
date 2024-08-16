@@ -31,6 +31,9 @@ graph TD;
 draft --> submitForReview --> approve --> publish --> archive
 
 ```
+
+***
+
 ## Organization Form Approval Workflow
 
 Enabling the feature `Organization Form Approval` modifies an organization's form publishing process in the following ways:
@@ -41,9 +44,10 @@ Enabling the feature `Organization Form Approval` modifies an organization's for
 ![2](https://github.com/user-attachments/assets/420d3f3d-03f7-481b-8121-5ae164e1914b)
 1. If form is approved, the Form Manager is notified by email and will be able to publish the form.
 ![3](https://github.com/user-attachments/assets/7dffc8e4-e239-4b2a-a948-71e0b659f517)
+
 ---
 
-##Touchpoints Admin 
+## Touchpoints Admin 
 
 
 * Only Touchpoints Admin can enable the Form Approval feature for an `Organization`
