@@ -130,5 +130,4 @@ The CX Response table holds details response records reported by HISP services e
 | positive_other                     | string   | Other positive feedback                                     | 0,1                            |
 | positive_transparency              | string   | Positive feedback on transparency                           | 0,1                            |
 | question_1                         | string   | Thumbs up/down feedback or 1-5 Likert Scale                 | 0,1 or 1,2,3,4,5               |
-| question_4                         | string   | Open text feedback                                          | "This is my feedback..."       |
 | updated_at                         | datetime | The timestamp when the record was last updated              | 2023-07-31 14:56:78            |
