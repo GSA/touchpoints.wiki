@@ -13,7 +13,7 @@
 
 ## Visual comparison of the publishing workflow processes:
 
-### Without Organizational Form Approval
+### Without Organizational Form Approval: Form Manager is responsible for all 3 steps
 
 ```mermaid
 
@@ -22,7 +22,7 @@ graph TD;
 draft --> publish --> archive
 ```
 
-### With Organizational Form Approval
+### With Organizational Form Approval: Organizational Form Manager is responsible for the Approval step
 
 ```mermaid
 
