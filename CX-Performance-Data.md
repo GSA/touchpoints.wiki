@@ -86,6 +86,7 @@ Each `CXCollection` has_many `CXCollectionDetail` records.
 
 | Field Name                                    | Format   | Description                                                                           | Sample Input                                                       |
 |-----------------------------------------------|----------|---------------------------------------------------------------------------------------|--------------------------------------------------------------------|
+| id                                            | integer  | Identifier for the CX Collection Details record                                        | 75                                                           |
 | channel                                       | string   | The channel through which the interaction occurred                                    | computer                                                           |
 | created_at                                    | datetime | The timestamp when the record was created                                             | 2023-07-31 12:34:56                                                |
 | cx_collection_id                              | integer  | Identifier for the CX Collection                                                      | 148                                                                |
