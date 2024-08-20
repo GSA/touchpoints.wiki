@@ -2,7 +2,7 @@
 
 `0.334.0`
 
-* increase max pagination for cx_responses api response (global pagination override)
+* increase max pagination for cx_responses api response to 5,000 (global pagination of 500 override)
 
 `0.333.0`
 
