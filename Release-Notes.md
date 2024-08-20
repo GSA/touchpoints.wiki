@@ -1,3 +1,79 @@
+### August 15, 2024
+
+`0.334.0`
+
+* increase max pagination for cx_responses api response (global pagination override)
+
+`0.333.0`
+
+* increase max pagination for cx_responses api response
+
+`0.332.0`
+
+* introduce USWDS style modal
+  * forms are currently set to 'legacy', but new forms get the new styling (non-`legacy`)
+
+### August 5, 2024 
+
+`0.331.0`
+
+* send account deactivation reminders
+* filter digital services by submitted status
+
+`0.330.0`
+
+* ensure domains are unique including the www (eg: do not allow www.gsa.gov and gsa.gov)
+* show active websites in the dendrogram
+
+### August 2, 2024
+
+`0.329.0`
+
+* add UI guidance for the A-11 form
+
+### August 1, 2024
+
+`0.328.0`
+
+* fix a-11 questions (select by answer column rather than position order 1-4)
+
+
+`0.327.0`
+
+* refactor form questions
+* start to load gulp assets in embedded forms
+* CX field updates
+* fix datepicker when embedded (by loading USWDS.js)
+
+### July 29, 2024
+
+`0.326.0`
+
+* load USWDS and modal
+* reactivate cron tasks
+
+`0.325.0`
+
+* form manager can add tags to forms. tags are available via the API
+
+`0.324.0`
+
+* service manager can delete CX uploads
+
+### July 25, 2024
+
+`0.322.0`
+
+* update service fields when downloading
+* admin can reactivate user with a click
+* accessibility updates
+
+`0.321.0`
+
+`0.320.0`
+
+`0.319.0`
+
 ### Tuesday July 16, 2024
 
 `0.318.0`
