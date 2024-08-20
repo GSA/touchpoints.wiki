@@ -105,8 +105,9 @@ rspec
 ## Updating USWDS
 Touchpoints employs a customized version of USWDS for styling. Upgrading to a new version of USWDS requires the following steps:
 1. Run `yarn upgrade @uswds/uswds --latest --exact` to get the latest version of USWDS.
-2. Run `npx gulp updateUswds` to update all of our project's assets to the new version of USWDS. This update includes
+2. Run `npx gulp updateUswds` to update all assets for the Touchpoints app to the new version of USWDS. This update includes
    a step that generates CSS from the USWDS SASS files along with our project customizations. See [uswds-compiler documentation](https://designsystem.digital.gov/documentation/getting-started/developers/phase-two-compile/#introducing-uswds-compile-2)
    for more details.
+3. Run `npx gulp buildWidgetAssets` to update all assets for the Touchpoints widget to the new version of USWDS.
 
 
