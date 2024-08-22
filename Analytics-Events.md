@@ -18,7 +18,7 @@ document.addEventListener('onTouchpointsModalOpen', function() {
     // Emit events to DAP or GTM (choose one)
     //
     // 1. Emit event to DAP directly
-    // gas('dap_event', 'touchpoints', 'onTouchpointsModalOpen')
+    // gas4('dap_event', 'touchpoints', 'onTouchpointsModalOpen')
     //
     // or...
     //
