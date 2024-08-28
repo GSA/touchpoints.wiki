@@ -1,3 +1,23 @@
+### Tuesday, August 27, 2024
+
+`0.337.0`
+
+* remove CxCollectionDetail.service relationship. Look up the service via CxCollection
+* run nightly jobs
+* show organizational form approval
+* add return path on email
+
+`0.336.0`
+
+* fix cx volume count in csv
+* fix issue where embedded touchpoints form interferes with existing USWDS elements on a page
+* ensure banner logo is 80px tall (was 60px high on touchpoints-hosted form)
+
+`0.335.0`
+
+* add AXE accessibility scans
+* Org does not allow special chars or more than 10 letters for an abbreviation
+
 ### August 15, 2024
 
 `0.334.0`
