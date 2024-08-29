@@ -26,8 +26,8 @@ document.addEventListener('onTouchpointsModalOpen', function() {
     // this method requires additional setup in GTM
     // dataLayer.push({
     //     'event': 'dap_event',
-    //     'eventCategory': 'touchpoints',
-    //     'eventAction': 'onTouchpointsModalOpen'
+    //     'event_category': 'touchpoints',
+    //     'event_action': 'onTouchpointsModalOpen'
     // });
 });
 ```
