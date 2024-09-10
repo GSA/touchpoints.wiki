@@ -1,3 +1,40 @@
+### Monday, September 9, 2024
+
+`0.344.0`
+
+* ensure digital service accounts filter applies to the export csv
+* update cx collections filter
+* increase the contrast of the form responses chart
+
+### September 5, 2024
+
+`0.343.0`
+
+* introduce Submission.spam_score
+* update vcap services
+
+`0.342.0`
+
+* export Service Stages to csv
+
+`0.341.0`
+
+* set user inactivity to 90 days (up from 30)
+
+`0.340.0`
+
+* send email for inactive forms every 30 days (30 - 360 days)
+* sort forms by status
+* update .fba-visible class on updated form
+
+`0.339.0`
+
+* update email return paths
+
+`0.338.0`
+
+* don't show required text for only 1 question
+
 ### Tuesday, August 27, 2024
 
 `0.337.0`
