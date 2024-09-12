@@ -56,10 +56,10 @@ Touchpoints product docs are loosely based on what our team calls `The Product C
 
 In practice, to gauge whether these artifacts are valuable, ask:
 
-1. do they facilitate higher order conversations?
-1. do they allow for the capturing of product thought? (from broad-vision, to detailed product copy change)
-1. does it serve as a map? _providing context AND driving action?_
-1. are they easy to update?
+1. Do they facilitate higher order conversations?
+1. Do they allow for the capturing of product thought? (from broad-vision, to detailed product copy change)
+1. Does it serve as a map? _providing context AND driving action?_
+1. Are they easy to update?
 
 ***
 
