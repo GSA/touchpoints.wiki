@@ -6,7 +6,7 @@
 
 * [Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#extended-account-deactivation-period)
 * [Improved Accessibility](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#improved-accessibility)
-* [Exporting Forms](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#exporting-froms)
+* [Exporting Forms](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#exporting-forms)
 * [Tagging (spam) Responses](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#tagging-spam-responses)
 
 
