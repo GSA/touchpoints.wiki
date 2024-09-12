@@ -3,12 +3,11 @@
  This wiki page will contain information on Touchpoint's lates updates and announcements. The information here will also be emailed to Touchpoint's users.
 
 # 2024 - What's New?
-August
-July
-June 
-May
 
-## August 
+[September Updates](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#septemberupdates)
+
+
+## September Updates
 
 ### Latest Update
 
