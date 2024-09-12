@@ -6,9 +6,11 @@
 
 * [Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#extended-account-deactivation-period)
 * [Improved Accessibility](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#improved-accessibility)
+* [Exporting Forms](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#exporting-froms)
+* [Tagging (spam) Responses](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#tagging-spam-responses)
 
 
-## September - Latest Updates
+## Latest Updates
 
 ### Extended Account Deactivation Period
 
@@ -26,4 +28,18 @@ We’ve updated the Touchpoints modal widget to enhance accessibility, especiall
 
 To further enhance accessibility, we’ve introduced AXE, a tool that automatically checks each page in the application for Section 508 compliance. This helps us to identify and fix accessibility issues earlier in the development process.
 
+### Exporting Forms 
 
+> [!NOTE] 
+>#### Exporting forms with more than 1,000 responses: 
+
+When you click the export csv button within the “Responses” tab, Touchpoints will initiate an asynchronous job. This process will take a few minutes, and you will receive an email with a link to download the export report. Please note the link will expire after 30 minutes of the initiation of the export. 
+
+> [!NOTE] 
+>#### Exporting forms with more than 300,000 responses: 
+
+API is encouraged for forms with a high volume of responses. Please [visit our wiki for more information](https://github.com/GSA/touchpoints/wiki/API). 
+
+### Tagging (spam) Responses:
+
+Although we can’t prevent spam submissions, we encourage you to manage spam responses by using the tagging feature within the “Responses” Tab. Please visit [our wiki for more instructions on tagging responses.](https://github.com/GSA/touchpoints/wiki/Tagging-responses)
