@@ -4,17 +4,20 @@
 
 # 2024 - What's New?
 
-[September](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#septemberupdates)
+[Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#september---latest-updates)
+[Accessibility Enhancements](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#september---latest-updates)
 
 
 ## September - Latest Updates
 
-### Latest Updates
+### Extended Account Deactivation Period
 
 > [!IMPORTANT]
 > **Extended Account Deactivation Period:** 
 
 Touchpoints users now have 90 days (up from 30 days) before their account is deactivated due to inactivity.  You  will receive a reminder email to login to prevent account deactivation 14 and 7 days prior to account deactivation. If your account becomes deactivated, just email us at [feedback-analytics@gsa.gov](mailto:feedback-analytics@gsa.gov) to have it reactivated.
+
+### Improved Accessibility
 
 > [!IMPORTANT]
 > **Improved Accessibility:** 
