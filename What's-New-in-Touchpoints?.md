@@ -4,8 +4,8 @@
 
 # 2024 - What's New?
 
-[Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#september---latest-updates)
-[Accessibility Enhancements](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#september---latest-updates)
+* [Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#extended-account-deactivation-period)
+* [Improved Accessibility](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#improved-accessibility)
 
 
 ## September - Latest Updates
