@@ -65,3 +65,5 @@ In practice, to gauge whether these artifacts are valuable, ask:
 
 # We want to hear from you:
 Your feedback is incredibly important to us. We're committed to improving Touchpoints based on what our customers need. We're eager to learn how you're utilizing the data from Touchpoints to enhance your services. Your input is valuable to us, so please don't hesitate to reach out.
+
+Email us: [feedback-analytics@gsa.gov](feedback-analytics@gsa.gov)
