@@ -1,14 +1,14 @@
-Touchpoints can be delivered to users in a few different ways:
+A Touchpoints form can be delivered to users in a few different ways:
 
 1. On the [Touchpoints website](https://touchpoints.app.cloud.gov)
-1. On your Website
-    1. Blue primary button, when click opens a modal
+1. On your Website:
+    1. Blue primary usa-button, when click opens a modal
     1. A custom element, when clicked, opens a modal
     1. Embedded inline within an existing element
 
 ### On the Touchpoints website
 
-By default, a Touchpoints form is available via the Touchpoints website.
+By default, a Touchpoints form is available via a URL on the Touchpoints website.
 The URL to the form (example: https://touchpoints.app.cloud.gov/touchpoints/40/submit) is shared with a user, who clicks on the link, arrives at the Touchpoints site, and completes the form.
 
 ### On your Website
