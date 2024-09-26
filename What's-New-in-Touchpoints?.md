@@ -18,7 +18,7 @@
 > [!IMPORTANT]
 > **Login.gov User Attributes Update**
 
-Touchpoint’s upgraded its integration with Login.gov to request attributes to all of the email addresses on the user’s login.gov account rather than limiting the attribute to the user’s last successful logged in email. To learn more about login.gov’s user attributes, please visit https://developers.login.gov/attributes/.
+Touchpoints has enhanced its integration with Login.gov. Now, the system can access all email addresses linked to your Login.gov account, rather than just the one from your most recent login. For more information about Login.gov attributes, visit[ Login.gov Attributes](https://developers.login.gov/attributes/).
 
 ### Public Facing U.S Digital Registry Deprecated
 > [!IMPORTANT]
