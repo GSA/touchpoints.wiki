@@ -4,6 +4,8 @@
 
 # 2024 - What's New?
 
+* [Login.gov Integration Update](https://github.com/GSA/touchpoints/wiki/What%27s-New-in-Touchpoints%3F#logingov-integration-update)
+* Public Facing U.S. Digital Registry Deprecated
 * [Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#extended-account-deactivation-period)
 * [Improved Accessibility](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#improved-accessibility)
 * [Exporting Forms](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#exporting-forms)
@@ -11,6 +13,20 @@
 
 
 ## Latest Updates
+### Login.gov Integration Update
+
+> [!IMPORTANT]
+> **Login.gov Integration Update**
+
+Touchpoint’s upgraded its integration with Login.gov to request attributes to all of the email addresses on the user’s login.gov account rather than limiting the attribute to the user’s last successful logged in email. To learn more about login.gov’s user attributes, please visit https://developers.login.gov/attributes/.
+
+### Public Facing U.S Digital Registry Deprecated
+> [!IMPORTANT]
+> **U.S Digital Registry Deprecated As of September 19, 2024** 
+
+The U.S. Digital Registry originated in [OMB Memorandum M-17-06](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-06.pdf). In September 2023, [M-23-22 ](https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf)rescinded the requirement for GSA to maintain a digital registry of all websites and social media handles for agencies.
+
+As of September 19, 2024, [the public-facing Digital Registry search page](https://touchpoints.app.cloud.gov/registry) has been deprecated.
 
 ### Extended Account Deactivation Period
 
