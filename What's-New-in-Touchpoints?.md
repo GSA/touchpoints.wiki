@@ -5,7 +5,7 @@
 # 2024 - What's New?
 
 * [Login.gov Integration Update](https://github.com/GSA/touchpoints/wiki/What%27s-New-in-Touchpoints%3F#logingov-integration-update)
-* Public Facing U.S. Digital Registry Deprecated
+* [Public Facing U.S Digital Registry Deprecated](https://github.com/GSA/touchpoints/wiki/What%27s-New-in-Touchpoints%3F#public-facing-us-digital-registry-deprecated)
 * [Extended Account Deactivation Period](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#extended-account-deactivation-period)
 * [Improved Accessibility](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#improved-accessibility)
 * [Exporting Forms](https://github.com/GSA/touchpoints/wiki/What's-New-in-Touchpoints%3F#exporting-forms)
@@ -16,7 +16,7 @@
 ### Login.gov Integration Update
 
 > [!IMPORTANT]
-> **Login.gov Integration Update**
+> **Login.gov User Attributes Update**
 
 Touchpoint’s upgraded its integration with Login.gov to request attributes to all of the email addresses on the user’s login.gov account rather than limiting the attribute to the user’s last successful logged in email. To learn more about login.gov’s user attributes, please visit https://developers.login.gov/attributes/.
 
@@ -31,14 +31,14 @@ As of September 19, 2024, [the public-facing Digital Registry search page](https
 ### Extended Account Deactivation Period
 
 > [!IMPORTANT]
-> **Extended Account Deactivation Period:** 
+> **Extended Account Deactivation Period to 90 days:** 
 
 Touchpoints users now have 90 days (up from 30 days) before their account is deactivated due to inactivity.  You  will receive a reminder email to login to prevent account deactivation 14 and 7 days prior to account deactivation. If your account becomes deactivated, just email us at [feedback-analytics@gsa.gov](mailto:feedback-analytics@gsa.gov) to have it reactivated.
 
 ### Improved Accessibility
 
 > [!IMPORTANT]
-> **Improved Accessibility:** 
+> **Accessibility Enhancements:** 
 
 We’ve updated the Touchpoints modal widget to enhance accessibility, especially for users navigating with a keyboard. The new modal is based on the standard USWDS modal component, replacing our previous custom-built version.
 
