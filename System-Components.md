@@ -65,7 +65,7 @@ The Touchpoints web application leverages several components; listed below.
     }
   ]
 }</code><br />
-Configuration changes require the help of a cloud.gov admin.
+The configuration can only be changed by a cloud.gov admin.
 </td>
     </tr>
 </table>
