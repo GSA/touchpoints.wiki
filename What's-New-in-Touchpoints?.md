@@ -18,15 +18,15 @@
 > [!IMPORTANT]
 > **Login.gov User Attributes Update**
 
-Touchpoints has enhanced its integration with Login.gov. Now, the system can access all email addresses linked to your Login.gov account, rather than just the one from your most recent login. For more information about Login.gov attributes, visit[ Login.gov Attributes](https://developers.login.gov/attributes/).
+Dozens of users over the years have run into issues logging into Touchpoints when they also have a personal (non .gov/.mil) email address. Thus, Touchpoints has updated its integration with Login.gov. Now, the system selects your .gov/.mil email from all email addresses linked to your Login.gov account, rather than just the one from your most recent login. (The additional emails are not stored.) 
 
 ### Public Facing U.S Digital Registry Deprecated
 > [!IMPORTANT]
 > **U.S Digital Registry Deprecated As of September 19, 2024** 
 
-The U.S. Digital Registry originated in [OMB Memorandum M-17-06](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-06.pdf). In September 2023, [M-23-22 ](https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf)rescinded the requirement for GSA to maintain a digital registry of all websites and social media handles for agencies.
-
 As of September 19, 2024, [the public-facing Digital Registry search page](https://touchpoints.app.cloud.gov/registry) has been deprecated.
+
+The U.S. Digital Registry originated in [OMB Memorandum M-17-06](https://www.whitehouse.gov/wp-content/uploads/legacy_drupal_files/omb/memoranda/2017/m-17-06.pdf). In September 2023, [M-23-22 ](https://www.whitehouse.gov/wp-content/uploads/2023/09/M-23-22-Delivering-a-Digital-First-Public-Experience.pdf)rescinded the requirement for GSA to maintain a digital registry of all websites and social media handles for agencies.
 
 ### Extended Account Deactivation Period
 
