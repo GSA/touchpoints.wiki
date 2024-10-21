@@ -21,11 +21,10 @@ The product backlog for Touchpoints lives in [Trello](https://trello.com/b/1MN1I
 
 Upcoming work may include:
 
-* improve USWDS modal accessibility
-* instrumenting DAP events
+* enhanced spam prevention and identification
+* revisiting sentiment and topical analysis
 * API write features (to ingest CX Data Collections)
 * Visualizing service maps
-* additions to support Performance.gov goal and objective reporting
 * Dashboarding (eg: a Trend analysis, or comparative reports between same Agency, across times)
 
 ### Delivered features
@@ -33,18 +32,26 @@ Upcoming work may include:
 * Forms
   * A-11 form template
   * Thumbs/up down buttons
+  * migrated custom modal to USWDS modal for improved accessibility
+  * enabled additional [Analytic Events](https://github.com/GSA/touchpoints/wiki/Analytics-Events) that can be used with [DAP](https://digital.gov/guides/dap/)
 * Responses
   * Email notifications
   * lightweight stateful tracking (received, acknowledged, dispatched, responded)
 * Digital Registry:
   * Consolidated separate US Digital Registry app into Touchpoints (including Social Media Accounts and Mobile Apps)
   * Websites
-    * Basic request to the Site Scanning API
+    * Basic UI, passing the website domain to the Site Scanning API and displaying results
 * Data Collections:
   * CX quarterly reporting
-  * OMB CSCRM Data Collection
-  * Annual Performance Goal Tracking (data collection)
+    * ingesting transactional response records (in addition to Summary totals only)
+  * OMB CSCRM Data Collection (v1 and v2)
 
+### Deprecated features
+
+* Digital Registry:
+  * The public Registry search page was deprecated in Sept 2024.
+* Data Collections:
+  * Annual Performance Goal Tracking (data collection)
 
 ### Explored work
 
