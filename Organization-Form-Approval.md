@@ -29,6 +29,7 @@ draft --> publish --> archive
 graph TD;
 
 draft --> submitForReview --> approve --> publish --> archive
+OrganizationFormApprover --> |approves| --> approve
 
 ```
 
