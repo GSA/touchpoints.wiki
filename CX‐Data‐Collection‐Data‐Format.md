@@ -30,7 +30,7 @@ Asterisk * indicates The positive and negative indicator questions (`C-P`) value
 
 The first row of your csv should look like:
 
-`question_1, positive_effectiveness, positive_ease, positive_efficiency positive_transparency, positive_humanity, positive_employee, positive_other, negative_effectiveness, negative_ease, negative_efficiency, negative_transparency, negative_humanity, negative_employee, negative_other, question_4 `
+`external_id, question_1, positive_effectiveness, positive_ease, positive_efficiency, positive_transparency, positive_humanity, positive_employee, positive_other, negative_effectiveness, negative_ease, negative_efficiency, negative_transparency, negative_humanity, negative_employee, negative_other, question_4 `
 
 If your dataset does not conform to this basic checklist here, please reach out to your HISP Portfolio Manager for support.
 
