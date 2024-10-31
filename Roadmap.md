@@ -66,3 +66,8 @@ This turned out not to be a major pain point for users, and these PRA workflow f
 
 Touchpoints does still provide fields for an OMB Approval Number and Expiration Date, which are the result of the ICR (Information Collection Request) process.
 
+### Deprecated work
+
+* The public Digital Registry search was deprecated in September 2024
+* Performance.gov Goals, Objectives, and Milestones were deprecated in October 2024
+
