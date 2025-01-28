@@ -1,3 +1,18 @@
+### Tuesday, January 28, 2025
+
+`0.367.0`
+
+* Form Manager can select one or more Submissions and mark as flagged or archived - "bulk-select" or "batch-select"
+* Form Manager can specify `start` and `end` date for export. Replaces the dropdown where user selects by Fiscal Year.
+* Form Manager can assign a Form to a Service Stage
+* Update to Ruby 3.3.4
+
+# January 13, 2025
+
+`0.366.0`
+
+* capture Submission.query_string - eg: visiting ../touchpoints/:id?customParam=goes-here is captured with the response
+
 ### Monday, September 9, 2024
 
 `0.344.0`
