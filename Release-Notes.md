@@ -7,11 +7,59 @@
 * Form Manager can assign a Form to a Service Stage
 * Update to Ruby 3.3.4
 
-# January 13, 2025
+### January 13, 2025
 
 `0.366.0`
 
 * capture Submission.query_string - eg: visiting ../touchpoints/:id?customParam=goes-here is captured with the response
+
+### January 8, 2025
+
+`0.365.0`
+
+* fix: where a submission that had tags could not be updated
+
+`0.364.0`
+
+* update Submission status UI so status can be updated with a single click
+* replace long dropdown boxes in /admin screens with a combobox element
+
+### January 7, 2025
+
+`0.363.0`
+
+* update a submission's tags without (re)validating the rest of the submission
+
+### January 6, 2025
+
+`0.362.0`
+
+* fix: time translation error
+
+### December 31, 2024
+
+`0.361.0`
+
+* valid each submission based on the specific question types and provided values
+* update gems
+
+### December 20, 2024
+
+`0.360.0`
+
+* add rate limiting for submission responses, by ip, at 10/min
+
+`0.359.0`
+
+* set a Form's short_uuid at the time of creation, rather than deriving it every time it is used. This allows for Form's to be indexed by it as well.
+
+### November 22, 2024
+
+`0.358.0`
+
+* ensure Form responses are ordered when coming out of the API
+
+
 
 ### Monday, September 9, 2024
 
