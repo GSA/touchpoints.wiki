@@ -1,3 +1,24 @@
+### Friday, Feb 14, 2025
+
+`0.371.0`
+
+### Tuesday, Feb 11, 2025
+
+`0.370.0`
+
+* update gems
+
+`0.369.0`
+
+* render the form embed button as a `<button>`, rather than a link `<a>`
+* handle CX Collection Uploads csv files that have a BOM (byte-order-mark)
+* fix: use the start of the day (midnight) and the end of day (11:59pm) when selecting start and end of day values for Form export
+
+### Tuesday, January 28, 2025
+`0.368.0`
+
+* refactor question ordering - improves scenarios where created questions may initially render out of order
+
 ### Tuesday, January 28, 2025
 
 `0.367.0`
