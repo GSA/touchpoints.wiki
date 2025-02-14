@@ -2,6 +2,12 @@
 
 `0.371.0`
 
+* enables a response to be marked as spam
+* implements soft-delete for a response; moving it to trash
+* this release moves the responses view toward more of an email inbox; where there is an Inbox, and folders (filtered views) for Flagged, Marked as spam, Archived, and Deleted responses
+  * form exports still include Archived responses, but do not include Flagged, Spam, or Deleted records
+* the form responses table has been updated to show a preview of an individual response, rather than showing 1-20 columns (one column for each question). This prevents the table from horizontally scrolling at ~4 or more questions, and again, is more inline with an email inbox.
+
 ### Tuesday, Feb 11, 2025
 
 `0.370.0`
@@ -14,7 +20,8 @@
 * handle CX Collection Uploads csv files that have a BOM (byte-order-mark)
 * fix: use the start of the day (midnight) and the end of day (11:59pm) when selecting start and end of day values for Form export
 
-### Tuesday, January 28, 2025
+### Thursday, January 30, 2025
+
 `0.368.0`
 
 * refactor question ordering - improves scenarios where created questions may initially render out of order
