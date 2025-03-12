@@ -110,4 +110,6 @@ Touchpoints employs a customized version of USWDS for styling. Upgrading to a ne
    for more details.
 3. Run `npx gulp buildWidgetAssets` to update all assets for the Touchpoints widget to the new version of USWDS.
 
-These commands can be run together using `npm run updateUswds`.
+Notes:
+* These commands can be run together using `npm run updateUswds`.
+* `uswds.js` and `uswds-init.js` will be generated, but these 2 files can be ignored or removed because Touchpoints uses the minified versions of these files `uswds.min.js` and `uswds-init.min.js`
