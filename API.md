@@ -14,27 +14,20 @@ and 2 of those API endpoints (Digital Service Accounts and Digital Products) are
 
 To access the Touchpoints API, an api.data.gov API Key is required.
 
-To access staff API's: 
-
 If you have an existing [api.data.gov](https://api.data.gov/signup/) API key, enter it on your Touchpoints [profile](https://touchpoints.app.cloud.gov/profile) page.
 
 #### Using the Test/Development Touchpoints API
 
-There are 2 versions of the API:
 
-1. Version 0 (BETA) - https://api.gsa.gov/test/analytics/touchpoints/v0/*
-1. Version 1 - https://api.gsa.gov/test/analytics/touchpoints/v1/*
+https://api.gsa.gov/test/analytics/touchpoints/v1/*
 
-Requests to api.gsa.gov/test/ are routed to touchpoints-staging.app.cloud.gov app at `/api/v0/` and `/api/v1/` respectively.
+Requests to https://api.gsa.gov/test/ are routed to touchpoints-staging.app.cloud.gov app at `/api/v0/` and `/api/v1/` respectively.
 
 #### Using the Production Touchpoints API
 
-There are 2 versions of the API:
+https://api.gsa.gov/analytics/touchpoints/v1/*
 
-1. Version 0 (BETA) - https://api.gsa.gov/analytics/touchpoints/v0/*
-1. Version 1 - https://api.gsa.gov/analytics/touchpoints/v1/*
-
-Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/api/v0/` and `/api/v1/` respectively.
+Requests through the https://api.gsa.gov gateway are routed to the Touchpoints app at `/api/v1/`.
 
 ## OpenAPI Documentation
 
@@ -57,18 +50,12 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 
 #### Query parameters
 
-* `size` - value can be set between 1 to 500.  defaults to 500
+* `size` - value can be set between 1 to 5000.  defaults to 500
 * `page` - defaults to 1
 * `start_date` - set in YYYY-MM-DD format. defaults to 1 year ago
 * `end_date` - set in YYYY-MM-DD format. defaults to tomorrow
 
 #### Example Requests
-
-For the `/v0` api:
-
-https://api.gsa.gov/analytics/touchpoints/v0/forms.json
-
-For the `/v1` api:
 
 ```
 https://api.gsa.gov/analytics/touchpoints/v1/forms.json - to list forms
