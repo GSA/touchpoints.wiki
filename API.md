@@ -44,15 +44,11 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 * `GET /api/v1/forms/:id` - also returns an array of Responses, or "submissions"
 * `GET /api/v1/service_providers`
 * `GET /api/v1/services`
-* `GET /api/v1/collections`
-* `GET /api/v1/omb_cx_reporting_collections`
 * `GET /api/v1/cx_collections`
 * `GET /api/v1/cx_collection_details`
 * `GET /api/v1/cx_responses` uses `?page[number]=X` and `page[size]=Y` for pagination
-* `GET /api/v1/cscrm_data_collections`
 * `GET /api/v1/websites`
 * `GET /api/v1/personas`
-* `GET /api/v1/goals`
 
 #### API endpoints available for public users and Federal Staff
 
@@ -61,7 +57,7 @@ Requests through the api.gsa.gov gateway are routed to the Touchpoints app at `/
 
 #### Query parameters
 
-* `page_size` - value can be set between 1 to 500.  defaults to 500
+* `size` - value can be set between 1 to 500.  defaults to 500
 * `page` - defaults to 1
 * `start_date` - set in YYYY-MM-DD format. defaults to 1 year ago
 * `end_date` - set in YYYY-MM-DD format. defaults to tomorrow
@@ -75,8 +71,8 @@ https://api.gsa.gov/analytics/touchpoints/v0/forms.json
 For the `/v1` api:
 
 ```
-https://api.gsa.gov/analytics/touchpoints/v1/forms.json
-https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json
+https://api.gsa.gov/analytics/touchpoints/v1/forms.json - to list forms
+https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json - to see a specific form and its responses
 ```
 
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
