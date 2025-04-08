@@ -25,6 +25,11 @@ Click through to see [How to submit a quarterly CX Data Collection](./Data-Colle
 ### Other PRA Guidance
 
 * Start here: https://pra.digital.gov/do-i-need-clearance/
+* [View the A-11 Clearances](https://www.reginfo.gov/public/Forward?SearchTarget=PRA&textfield=3090-0321)
+* [Search A-11 Clearances](https://www.reginfo.gov/public/do/PRAOMBHistory?ombControlNumber=3090-0321) and [here](https://www.reginfo.gov/public/do/PRAICList?ref_nbr=201911-3090-002)
+* [One example Clearance](https://www.reginfo.gov/public/do/PRAViewIC?ref_nbr=201911-3090-002&icID=239723)
+
+
 
 ---
 
