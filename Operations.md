@@ -8,9 +8,10 @@ and the production deployment process.
 
 Touchpoints is currently deployed in at least 3 environments.
 
-1. [Staging](https://touchpoints-staging.app.cloud.gov) - updated multiple times daily. used for continually integrating in-development code
-1. [Demo](https://touchpoints-demo.app.cloud.gov) - a stable, longer-lived environment for Touchpoint's gov customers to test in. Demo may be used to preview a pre-release version of Touchpoints.
 1. [Production](https://touchpoints.app.cloud.gov) - the live site
+1. [Staging](https://touchpoints-staging.app.cloud.gov) - an integration environment for the development team to validate functionality before pushing to production
+1. [Demo](https://touchpoints-demo.app.cloud.gov) - a lightweight copy of Production for Touchpoint's gov customers to test in. Demo and Production always share the same code but feature flags on Demo may be set to expose in-progress features.
+
 
 These environments are managed via [cloud.gov](https://cloud.gov),
 and are currently configured to run on Cloud Foundry, but can run elsewhere with relatively little modification.
@@ -39,34 +40,26 @@ the development process. The steps below represent the flow of code from a devel
 
 ##### How git branches are used
 
-* Code that is releasable lives in the `production` branch on GitHub.
-* Code that is stable lives in the `main` branch.
-* Code that is in-development lives in the `develop` branch.
+* Code that is currently running in production lives in the `production` branch on GitHub.
+* Code whose functionality needs to be validated before pushing to production lives in the `develop` branch.
 * Developers work in feature-branches, created off the `develop` branch.
 
-##### How code flows from feature to develop to main to production
+##### How code flows from feature to develop to production
 
 * LOCAL DEVELOPMENT
-* feature branches are pushed to https://touchpoints-dev-name-of-dev.app.cloud.gov (each Dev has their own Dev environment)
 * feature branches are submitted as Pull Requests and reviewed in GitHub
 * all commits are pushed here, to this Touchpoints code repository
  * upon code commit, CircleCI runs automated tests
  * upon code commit, Snyk runs automated code scans
-* When a feature branch is code reviewed and clicked-through on , it may be merged to `develop`
-* When a story is completed and ready for Acceptance, a Developer pushes the `develop` or `feature` branch to the Staging environment
-  * [ ] green (passing) `main` builds get deployed to [Staging](https://touchpoints-staging.app.cloud.gov) automatically via CircleCI
+* When a feature branch is code reviewed, it may be merged to `develop`
+  * [ ] green (passing) `develop` builds get deployed to [Staging](https://touchpoints-staging.app.cloud.gov) automatically via CircleCI
 * ON STAGING...
 * Product Owner accepts or rejects stories and/or features on the [Staging](https://touchpoints-staging.app.cloud.gov) environment.
-* 👀 CODE REVIEW
-* When stories in `develop` are Accepted by the Product Owner on Staging, they can be merged to `main` with the Team's discretion
-* the `develop` branch is merged to `main` via Pull Request
-  * [ ] green (passing) `main` builds get deployed to [Demo](https://touchpoints-demo.app.cloud.gov) automatically via CircleCI
-* ON DEMO...
-* Users can use the product and share feedback continuously ➰ in a Demo environment
-* CREATING A RELEASE:
-* releases are tagged using semantic versioning. for example: `git tag 0.0.1`
-* 🚢 TO PRODUCTION!
-  * [ ] green (passing) `main` builds can be merged to `production` and then deployed to [Production](https://touchpoints.app.cloud.gov) by coordinating with [Ryan Wold](mailto:ryan.wold@gsa.gov)
+* When stories in `develop` are Accepted by the Product Owner on Staging, they can be merged to `production` with the Team's discretion
+* RELEASE TO PRODUCTION...
+* the `develop` branch is merged to `production` via Pull Request
+  * [ ] green (passing) `production` builds get deployed to [Production](https://touchpoints.app.cloud.gov) automatically via CircleCI
+  * [ ] green (passing) `production` builds are also deployed to [Demo](https://touchpoints-demo.app.cloud.gov) automatically via CircleCI
 
 ### Environment variables
 
