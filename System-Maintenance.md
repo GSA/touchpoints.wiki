@@ -30,6 +30,6 @@ Tasks should be assigned an owner.
 
 ## Ad-hoc
 
-* With each commit to `main`, document [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
+* With each commit to `production`, document [Release Notes](https://github.com/GSA/touchpoints/wiki/Release-Notes)
 * Respond to system issues/outages
 * De-activate users from Login.gov (Login.gov notifies Touchpoints via webhook)
