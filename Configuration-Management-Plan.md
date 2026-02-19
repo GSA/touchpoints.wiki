@@ -95,7 +95,6 @@ we are able to provision and audit the (re-)deployment to servers during routine
 
 The application provisioning code is run through automated testing using RSpec in [CircleCI](https://circleci.com).
 All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/touchpoints which is then automatically deployed to the staging environment. Staging features are verified by the Touchpoints PMO.
-Next, code is merged to the `main` branch and automatically deployed to the Demo environment.
 Then, code is merged to the `production` branch and automatically deployed to the Production environment.
 Code changes may include new features, security fixes, or improvements on existing features, and tests are written as needed for new features in the code or bugs (regression tests).
 
