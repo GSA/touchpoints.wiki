@@ -10,7 +10,6 @@ Stories are tracked in Trello.
 * feature noted in RELEASE NOTES
 * system changes are reflected in [system documentation & Diagrams](./Data-Model)
 * migration steps documented in the main description of the Pull Request
-* push the code to `main` when ready to deploy to Demo
 * push the code to `production` when ready to deploy to Production
 * Story card moved to `☑️ Done` in Trello
 
