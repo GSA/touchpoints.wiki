@@ -94,14 +94,12 @@ we are able to provision and audit the (re-)deployment to servers during routine
 # 4.3 Test Automation
 
 The application provisioning code is run through automated testing using RSpec in [CircleCI](https://circleci.com).
-All tests must pass before code can advance in the development lifecycle (using the develop branch at https://github.com/gsa/touchpoints which is then automatically deployed to the staging environment. Staging features are verified by the Touchpoints PMO.
-Then, code is merged to the `production` branch and automatically deployed to the Production environment.
-Code changes may include new features, security fixes, or improvements on existing features, and tests are written as needed for new features in the code or bugs (regression tests).
+All tests must pass before code can advance in the development lifecycle. Code changes may include new features, security fixes, or improvements on existing features, and tests are written as needed for new features in the code or bugs (regression tests).
 
 # 4.4 Continuous Integration
 
 The iterative nature of agile kanban development requires continuous integration.
-Developers always begin work on stories from fresh branches off the `develop` branch.
+Developers always begin work on stories from fresh branches off the `main` branch.
 This ensures that every new change will work with the most recent updates to the system and that there will be fewer unforeseeable issues.
 The small size of the team means there is minimal overlap in the areas of the code any one developer is working on, so conflicts are relatively rare.
 In the event that a code change affects the System Security Plan (SSP),
@@ -115,11 +113,11 @@ This section identifies these tools and their purpose:
 
 # 6.0 Change Workflow
 
-1. Any change/fix/feature is initiated and discussed, during Touchpoints Sprint Planning which can be tracked here in the [Backlog](https://trello.com/c/cXVOKBc9). Every change will have agreed on prioritization and acceptance criteria before work is started and referenced when a Pull Request for any item that is submitted for review.
+1. Any change/fix/feature is initiated and discussed, during Touchpoints Sprint Planning which can be tracked here in the [Backlog](https://github.com/orgs/GSA/projects/348/views/1). Every change will have agreed on prioritization and acceptance criteria before work is started and referenced when a Pull Request for any item that is submitted for review.
 1. All configuration change requests must be represented in GitHub.
 1. Steps taken from a Pull Request for any change to application within our Production environment consist of the following workflow:
   * A continuous integration (CI) server handles automated tests of the committed changes to application code repositories or remote codebases.
-  * That Pull Request is run in CircleCI to ensure tests pass. If tests pass and a Touchpoints PMO or Developer reviews and approves the Pull Request it can be merged into the `develop` branch.
-  * All changes are deployed from the develop branch to staging environment automatically, and manual testing is performed by the Touchpoints PM.
+  * That Pull Request is run in CircleCI to ensure tests pass. If tests pass and a Touchpoints PMO or Developer reviews and approves the Pull Request it can be merged into the `main` branch.
+  * All changes are deployed from the `main` branch to staging environment automatically, and manual testing is performed by the Touchpoints PM.
   * Proposed changes are then discussed within the Touchpoints PMO, any uptime concerns or timing preferences on deployment to production are communicated.
   * After inter-team communication occurs, code changes can be applied to production. Then, the system is actively monitored and logs are reviewed briefly to ensure there are no visible issues after deployment. If issues exist, changes can be reverted to previous state.
