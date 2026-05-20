@@ -70,4 +70,4 @@ See file definition for
 * Collections
 * OMB CX Reporting Collections
 
-at https://github.com/GSA/touchpoints/tree/develop/docs/models
+at https://github.com/GSA/touchpoints/tree/main/docs/models
