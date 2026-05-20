@@ -69,7 +69,7 @@ Assumes a well-formed [User Story + Acceptance Criteria](https://tech.gsa.gov/gu
 2. Add tests as necessary/valuable — TDD is highly encouraged
 3. Ensure tests pass locally
 4. Push to a `feature branch` for work in progress
-5. Push to `develop` when the story is ready for Acceptance on Staging
+5. Merge to `main` when the story is ready for Acceptance on Staging
 
 ### Definition of Done
 
@@ -78,7 +78,7 @@ A story is complete when:
 * Feature is implemented
 * Automated test/spec is written exercising the behavior described in the Acceptance Criteria
 * Code is pushed to a `feature-branch` when WIP
-* Code is pushed to `develop` when ready for Acceptance on Staging
+* Code is merged to `main` when ready for Acceptance on Staging
 * Story card is moved to 👀 **Review/Acceptance** in Trello
 * After acceptance, the story card is moved to **Deploy to Production** in Trello
 * Feature is noted in [Release Notes](./Release-Notes)
