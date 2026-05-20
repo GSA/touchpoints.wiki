@@ -9,7 +9,7 @@ and the production deployment process.
 Touchpoints is currently deployed in at least 3 environments.
 
 1. [Production](https://touchpoints.app.cloud.gov) - the live site
-1. [Staging](https://touchpoints-staging.app.cloud.gov) - an integration environment for the development team to validate functionality before pushing to production
+1. [Staging](https://touchpoints-staging.app.cloud.gov) - an integration environment for the development team and product owner to validate functionality before pushing to production
 1. [Demo](https://touchpoints-demo.app.cloud.gov) - a lightweight copy of Production for Touchpoint's gov customers to test in. Demo and Production always share the same code but feature flags on Demo may be set to expose in-progress features.
 
 
@@ -40,26 +40,32 @@ the development process. The steps below represent the flow of code from a devel
 
 ##### How git branches are used
 
-* Code that is currently running in production lives in the `production` branch on GitHub.
-* Code whose functionality needs to be validated before pushing to production lives in the `develop` branch.
-* Developers work in feature-branches, created off the `develop` branch.
+Touchpoints follows a version of [GitHub Flow](https://githubflow.github.io/). 
 
-##### How code flows from feature to develop to production
+Key points:
+* There is a single long-lived branch named `main`.
+* Developers work in feature branches, created off of `main`.
+* `main` is to be treated as always deployable. Developers should not merge anything to `main` that they would be uncomfortable being deployed immediately to production.
+* Notwithstanding the previous point, we are not doing continuous deployment. Code that is merged to `main` will generally be verified in staging before it is pushed to production.
+* The [Staging](https://touchpoints-staging.app.cloud.gov) environment always reflects the HEAD of `main`.
+* The [Production](https://touchpoints.app.cloud.gov) environment always reflects the latest release tag applied to `main`.
+
+##### How code flows from a developer's machine to production deployment
 
 * LOCAL DEVELOPMENT
-* feature branches are submitted as Pull Requests and reviewed in GitHub
-* all commits are pushed here, to this Touchpoints code repository
- * upon code commit, CircleCI runs automated tests
- * upon code commit, Snyk runs automated code scans
-* When a feature branch is code reviewed, it may be merged to `develop`
-  * [ ] green (passing) `develop` builds get deployed to [Staging](https://touchpoints-staging.app.cloud.gov) automatically via CircleCI
+* Feature branches are submitted as Pull Requests and reviewed in GitHub.
+* All commits are pushed here, to this Touchpoints code repository.
+* Upon creation of PR, CircleCI runs automated tests.
+* Upon creation of PR, CodeQL runs automated code scans.
+* When a feature branch is code reviewed, it may be merged to `main`.
+* Green (passing) `main` builds get deployed to [Staging](https://touchpoints-staging.app.cloud.gov) automatically via CircleCI.
 * ON STAGING...
-* Product Owner accepts or rejects stories and/or features on the [Staging](https://touchpoints-staging.app.cloud.gov) environment.
-* When stories in `develop` are Accepted by the Product Owner on Staging, they can be merged to `production` with the Team's discretion
+* The Product Owner reviews the changes on [Staging](https://touchpoints-staging.app.cloud.gov). 
+* If fixes are required, the process starts over from LOCAL DEVELOPMENT. 
+* Once the Product Owner is happy, `main` is tagged with a release tag.
 * RELEASE TO PRODUCTION...
-* the `develop` branch is merged to `production` via Pull Request
-  * [ ] green (passing) `production` builds get deployed to [Production](https://touchpoints.app.cloud.gov) automatically via CircleCI
-  * [ ] green (passing) `production` builds are also deployed to [Demo](https://touchpoints-demo.app.cloud.gov) automatically via CircleCI
+* Pushing a release tag triggers a deployment to [Production](https://touchpoints.app.cloud.gov) automatically via CircleCI.
+* Pushing a release tag also triggers a deployment to [Demo](https://touchpoints-demo.app.cloud.gov) automatically via CircleCI.
 
 ### Environment variables
 
