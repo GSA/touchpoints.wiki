@@ -67,6 +67,7 @@
 * [Developer Guide](Developer-Guide)
 * [Release Notes](Release-Notes)
 * [Configuration Management Plan](Configuration-Management-Plan)
+* [Operations](Operations)
 
 ## Operations & Compliance
 * [Compliance](Compliance)
