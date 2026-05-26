@@ -34,7 +34,8 @@ Requests through the https://api.gsa.gov gateway are routed to the Touchpoints a
 #### API endpoints available for Federal Staff
 
 * `GET /api/v1/forms`
-* `GET /api/v1/forms/:id` - also returns an array of Responses, or "submissions"
+* `GET /api/v1/forms/:id`
+* `GET /api/v1/forms/:id/responses` uses `?page[number]=X` and `page[size]=Y` for pagination
 * `GET /api/v1/service_providers`
 * `GET /api/v1/services`
 * `GET /api/v1/cx_collections`
@@ -59,7 +60,8 @@ Requests through the https://api.gsa.gov gateway are routed to the Touchpoints a
 
 ```
 https://api.gsa.gov/analytics/touchpoints/v1/forms.json - to list forms
-https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json - to see a specific form and its responses
+https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID.json - to see a specific form
+https://api.gsa.gov/analytics/touchpoints/v1/forms/FORM-SHORT-UUID/responses.json - to see a specific form's responses
 ```
 
 In production, the API_KEY should be passed using the header `X-Api-Key` as described [here](https://api.data.gov/docs/api-key/).
