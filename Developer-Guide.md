@@ -102,6 +102,13 @@ rspec
 - Copy the file ./pre-commit to your .git/hooks/ folder within the project to ensure changed files adhere to project standards, prior to commit.
 - To get a commit through without running that pre-commit hook, use the --no-verify option.
 
+## Regenerating the API documentation
+Touchpoints uses Rswag to generate its OpenAPI-based API documentation. To update the OpenAPI files, run:
+
+```
+RSWAG_DRY_RUN=0 bundle exec rake rswag:specs:swaggerize
+```
+
 ## Updating USWDS
 Touchpoints employs a customized version of USWDS for styling. Upgrading to a new version of USWDS requires the following steps:
 1. Run `yarn upgrade @uswds/uswds --latest --exact` to get the latest version of USWDS.
