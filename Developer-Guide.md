@@ -109,6 +109,14 @@ Touchpoints uses Rswag to generate its OpenAPI-based API documentation. To updat
 RSWAG_DRY_RUN=0 bundle exec rake rswag:specs:swaggerize
 ```
 
+For cleaner documentation, manually edit the resulting `openapi.yml` after it has been generated. Remove the following line from the `servers` section:
+
+```
+- url: http://localhost:3000/api/v1
+```
+
+See [this PR comment](https://github.com/GSA/touchpoints/pull/2091/changes#r3560567826) for an explanation.
+
 ## Updating USWDS
 Touchpoints employs a customized version of USWDS for styling. Upgrading to a new version of USWDS requires the following steps:
 1. Run `yarn upgrade @uswds/uswds --latest --exact` to get the latest version of USWDS.
