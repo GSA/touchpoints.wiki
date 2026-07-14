@@ -54,7 +54,7 @@ When you click the export csv button within the “Responses” tab, Touchpoints
 > [!NOTE] 
 >#### Exporting forms with more than 300,000 responses: 
 
-API is encouraged for forms with a high volume of responses. Please [visit our wiki for more information](https://github.com/GSA/touchpoints/wiki/API). 
+API is encouraged for forms with a high volume of responses. Please [visit our documentation site for more information](https://touchpoints.digital.gov/api-overview/). 
 
 ### Tagging (spam) Responses:
 
