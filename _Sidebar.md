@@ -21,7 +21,7 @@
 * [Analytics Events](Analytics-Events)
 * [Organization Form Approval](Organization-Form-Approval)
 * [Tagging Responses](Tagging-responses)
-* [Reporting: Form Reports](Reporting:-Form-reports)
+* [Response Fields](Response-fields)
 
 ## Data Collections
 * [Data Collections](Data-Collections)
@@ -60,7 +60,6 @@
 * [Service Worker](Service-Worker)
 * [Design](Design)
 * [Languages](Languages)
-* [Location Codes](Location-Codes)
 
 ## Software Development
 * [Software Development Process](Software-Development-Process)
