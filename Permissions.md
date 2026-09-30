@@ -1,45 +1,43 @@
 Users in Touchpoints have varying levels of permissions:
 
-1. Globally, a user is either an `Admin` or not
-1. Every user belongs to an Organization, and user may be made an `Organization Manager`
+1. At the top level, there is the `Admin` role, which is limited to members of the Touchpoints team.
+1. Still at the global level, there are some roles that grant a user permissions over all resources of a certain type. Resource types are, for instance, Forms, Services, Websites, etc.
+1. Users and resources each belong to a single Organization. There are some roles that grant a user permissions over all resources of a certain type that belong to the user's Organization.
+1. At the lowest level, users can have various roles per-resource (exp. Form Manager, Website Contact).
 
-### Roles
+### How roles are granted
+1. Global and per-organization roles can only be assigned by a Touchpoints `Admin`.
+2. Per-resource roles can generally be granted by non-`Admin` users who have the necessary global, per-organization or per-resource roles. 
 
-Roles based on a User's `admin` flag
+### Roles by resource type
 
-* `Admin` - access to all aspects of Touchpoints System
+#### Roles that span all resources
 
-#### Permissions related to Forms and their Responses
+* `Admin` - global, access to all aspects of Touchpoints System
 
-* `Form Manager` - access to all aspects of a Form and its Responses
-* `Response Viewer` - read-only access to a Form and its Responses
+#### Roles related to Forms and their Responses
 
-#### Permissions related to the U.S. Digital Registry
+* `Form Manager` - per-resource, access to all aspects of a form and its responses
+* `Response Viewer` - per-resource, read-only access to a form and its responses
+* `Organizational Data Admin` - per-organization, has API access to all form responses for all forms that belong to the organization (eg: CDO/CTO/CIOs, for FOIA purposes)
+* `Organizational Form Approver` - per-organization, responsible for approving all forms that belong to an organization
 
-* `Registry Manager` - can manage all aspects of the U.S. Digital Registry, including Websites, Mobile Applications, and Social Media Accounts
-* `Organizational Website Manager` - a user with a User record with the `organizational_website_manager` flag - can edit and update all Website records for an organization
-* `Website Manager` - a user with an email matching the listed `Website Manager` field for a Website, can edit and update the Website.
+#### Roles related to the Digital Registry
 
-#### Permissions related to Data Collections
+* `Registry Manager` - global, can manage everything under [/admin/registry](https://touchpoints.app.cloud.gov/admin/registry)
+* `Organizational Website Manager` - per-organization, can edit all Website records for an organization
+* `Website Contact` - per-resource, can edit the record for a Website
 
-* `Performance Manager` - access to all CX Data Collections
-* `CSCRM Data Collection Manager` - access to all CSCRM Data Collections
+#### Roles related to Services
 
-#### Permissions related to Services
+* `Service Manager` - global, can manage everything under [/admin/service_providers](https://touchpoints.app.cloud.gov/admin/service_providers) and [/admin/services](https://touchpoints.app.cloud.gov/admin/services)
+* `Service Contact` - per-resource, can edit the record for a Service
 
-In this context, a Service is a public service like: Applying to receive an Education Loan, VA Health Services, Issuing a Passport
+#### Roles related to Data Collections & Performance
 
-* `Service Manager` - a user with a User record with the `service_manager` flag - can edit and update all Service records across organizations
+* `Performance Manager` - global, can manage everything under [/admin/performance](https://touchpoints.app.cloud.gov/admin/performance)
 
-#### How do Personas map to Roles & Permissions?
-
-* Admin has `admin` flag set
-* Form Manager and Response Viewer can login, but do not have `admin` flag set
-* Form Manager can login and has `FormManager` role in a `UserRole` record
-* Response Viewer can login and has `ResponseViewer` role in a `UserRole` record
-* Public users do not login
-
-#### Organizational considerations for organizing CX and feedback
+### Organizational considerations for organizing CX and feedback
 
 An organization may choose to have a single form for many websites or sections of sites, and add all the users to it.
 
@@ -66,6 +64,3 @@ This creates a less coordination-cost between the website(s) and Touchpoints for
 
 
 ---
-
-For more detailed information on how each Persona can use Touchpoints, see
-the [Use Cases](./Use-Cases).
