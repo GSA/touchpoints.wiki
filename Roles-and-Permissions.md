@@ -24,9 +24,11 @@ Users in Touchpoints have varying levels of permissions:
 
 #### Roles related to the Digital Registry
 
-* `Registry Manager` - global, can manage everything under [/admin/registry](https://touchpoints.app.cloud.gov/admin/registry)
+* `Registry Manager` - global, can manage all mobile products and social media accounts
 * `Organizational Website Manager` - per-organization, can edit all Website records for an organization
 * `Website Contact` - per-resource, can edit the record for a Website
+* `Mobile Product Contact` - per-resource, can edit the record for a Mobile Product
+* `Social Media Account Contact` - per-resource, can edit the record for a Social Media Account
 
 #### Roles related to Services
 
