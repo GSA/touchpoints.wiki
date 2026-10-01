@@ -6,7 +6,7 @@ Users in Touchpoints have varying levels of permissions:
 1. At the lowest level, users can have various roles per-resource (exp. Form Manager, Website Contact).
 
 ### How roles are granted
-1. Global and per-organization roles can only be assigned by a Touchpoints `Admin`.
+1. Global and per-organization roles can only be assigned by a Touchpoints `Admin`. If you need such a role, request it by sending an email to [feedback-analytics@gsa.gov](mailto:feedback-analytics@gsa.gov).
 2. Per-resource roles can generally be granted by non-`Admin` users who have the necessary global, per-organization or per-resource roles. 
 
 ### Roles by resource type
