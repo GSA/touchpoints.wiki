@@ -37,7 +37,7 @@
 * [Login.gov Integration](Login.gov-Integration)
 * [User Authentication](User-Authentication)
 * [OAuth Providers](OAuth-Providers)
-* [Permissions](Permissions)
+* [Permissions and Roles](Permissions-and-Roles)
 * [Managing Personas](Managing-Personas)
 * [Deactivating User Accounts](Deactivating-User-Accounts)
 
